@@ -151,14 +151,14 @@
    ],
    "read": {
     "file": "books/Kummer_Papers_on_the_Theory_of_Numbers_original_and_English.epub",
-    "bytes": 2459949,
-    "sha256": "35f08e77db145e97cc6b32fa1ac278696565a0c8edaa1d9064be959a77857dc5"
+    "bytes": 2459920,
+    "sha256": "5c76d4ca7c7bda0b6d6574508de35f57de672461e1a9fee2024c5467bdc355d0"
    },
    "listen": {
     "file": "books/Kummer_Papers_on_the_Theory_of_Numbers_English_to_listen_to.epub",
     "hours": 49,
-    "bytes": 639053,
-    "sha256": "e34192d3e2745f2fa976d23c773f39cc37df0eba6cdb59b6f1dc2dab965e62d9"
+    "bytes": 639028,
+    "sha256": "6a30be57843b0533d49215c36b165a071d5e630a5e812a7c2399c58bcdcbd87e"
    },
    "cover": "covers/kummer.jpg",
    "source": "https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/kummer",
