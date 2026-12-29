@@ -16,14 +16,14 @@
    ],
    "read": {
     "file": "books/Dedekind_Continuity_and_Numbers_original_and_English.epub",
-    "bytes": 410181,
-    "sha256": "530a1ca4485acd8c6492b9df3016d9b0210a2f9e24f039ed85f22087a0efe82b"
+    "bytes": 420510,
+    "sha256": "5532fa4792d00fffd7a88cbf80c9ff8aa43f8d34e82541ed2d46882c58232510"
    },
    "listen": {
     "file": "books/Dedekind_Continuity_and_Numbers_English_to_listen_to.epub",
     "hours": 4,
-    "bytes": 210201,
-    "sha256": "1f9b9d6ec805a81874dd66b91d1a718b9aac4e823f2e69019d6daeac312f1465"
+    "bytes": 210221,
+    "sha256": "9a359b22e797712b5baf08a2c603621f6ef043450554b51292ae1a436032713f"
    },
    "cover": "covers/dedekind-booklets.jpg",
    "source": "https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/dedekind",
@@ -44,14 +44,14 @@
    ],
    "read": {
     "file": "books/Cantor_Papers_1867-1899_original_and_English.epub",
-    "bytes": 1433192,
-    "sha256": "652beabe1e36fc14ccc40fd91ffd1b5496e5ea0c46c8f6d4a4fca9c72be5b7da"
+    "bytes": 1433286,
+    "sha256": "1caecc54c4c76d13dbb3e1bc1b1ca16434fcdf3ffec766f000a3709415ffbe6d"
    },
    "listen": {
     "file": "books/Cantor_Papers_1867-1899_English_to_listen_to.epub",
     "hours": 23,
-    "bytes": 428502,
-    "sha256": "22e62907e600123132351a30298159a666f5c599ef743ecc3e245ad512d5b837"
+    "bytes": 428595,
+    "sha256": "9bafd46aed1756f26293a249fb83bd956cba97a863f8d4d792381a1bc333a45f"
    },
    "cover": "covers/cantor.jpg",
    "source": "https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/cantor",
@@ -70,14 +70,14 @@
    ],
    "read": {
     "file": "books/Galois_Works_and_Manuscripts_original_and_English.epub",
-    "bytes": 671059,
-    "sha256": "00b79ef7139702a0279c812395766626adee95bccd5c875b8f2c5413bf11749f"
+    "bytes": 671143,
+    "sha256": "b0163a47ef9134f013cd6f8e9c72f017ebe81853d040c0c2c34a5bc17fcdec3a"
    },
    "listen": {
     "file": "books/Galois_Works_and_Manuscripts_English_to_listen_to.epub",
     "hours": 4,
-    "bytes": 187932,
-    "sha256": "bc5f4d716775a7ccae5e65312dbcb2b2a773e30572a1af47dee1a75aaa0e35ba"
+    "bytes": 187960,
+    "sha256": "bf8e9d72a3637fdb6da45a5f7c947a1e6c9cf0f69abd530add5794e7f785ffaf"
    },
    "cover": "covers/galois.jpg",
    "source": "https://github.com/KokunoYumeto/evariste-galois-en",
@@ -97,14 +97,14 @@
    ],
    "read": {
     "file": "books/Dedekind_Ideals_Fields_Modules_1863-1905_original_and_English.epub",
-    "bytes": 2771679,
-    "sha256": "bf09e77ee494b6d6f1833c327ec435e77c726a23ef4a5ec104cf349f61d5910c"
+    "bytes": 2772325,
+    "sha256": "b23748af226a2b1d2ac8e126f6f8108f743bc7b3c3f3162c67379449a7059707"
    },
    "listen": {
     "file": "books/Dedekind_Ideals_Fields_Modules_1863-1905_English_to_listen_to.epub",
     "hours": 55,
-    "bytes": 761327,
-    "sha256": "4aac0abbec7e293fb66d712cb23cfac2065553b8caadf2d998c9975fe9e82689"
+    "bytes": 762818,
+    "sha256": "aac5ff46a6cd0d0750c89043bf461121abdae23702b40df86cf902193ee3e5bb"
    },
    "cover": "covers/dedekind-ideals.jpg",
    "source": "https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/dedekind-ideals",
@@ -123,14 +123,14 @@
    ],
    "read": {
     "file": "books/Dedekind_Papers_and_Reviews_1852-1912_original_and_English.epub",
-    "bytes": 604321,
-    "sha256": "9ccd727405d73ba6822a442c9df44a92d5f812047d5eae11844932439336aece"
+    "bytes": 604383,
+    "sha256": "4f086141122cabca4cc1c726837d6f25eeabc08402be97a768ad39980a775099"
    },
    "listen": {
     "file": "books/Dedekind_Papers_and_Reviews_1852-1912_English_to_listen_to.epub",
     "hours": 9,
-    "bytes": 211993,
-    "sha256": "6279196428cffee74e1e2cf6123f0e8a7e1c8409abae2ac005b4b9417c51617a"
+    "bytes": 211985,
+    "sha256": "20834ec668dc4e6ae1285de8b39d66d8ff70782146f965f1a2e2091203007e6e"
    },
    "cover": "covers/dedekind-papers.jpg",
    "source": "https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/dedekind-papers",
@@ -151,14 +151,14 @@
    ],
    "read": {
     "file": "books/Kummer_Papers_on_the_Theory_of_Numbers_original_and_English.epub",
-    "bytes": 2440978,
-    "sha256": "d7d0756959a81c6917007d1d8a98209cf057b4778d9ab102b9880cd7185301d2"
+    "bytes": 2441073,
+    "sha256": "a5113c152f075feda19683670dd4c7845772e6e073407976567700b58d1cadbf"
    },
    "listen": {
     "file": "books/Kummer_Papers_on_the_Theory_of_Numbers_English_to_listen_to.epub",
     "hours": 49,
-    "bytes": 638986,
-    "sha256": "ddfecff97f945e2e193fa2752e2cbf59f1d9800f0c8717366f05a189730405a8"
+    "bytes": 639053,
+    "sha256": "44bea6da19a68305bfc12b6ea9e42df48f8369eb4bc46bc62e8cc43089123f8a"
    },
    "cover": "covers/kummer.jpg",
    "source": "https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/kummer",
@@ -178,14 +178,14 @@
    ],
    "read": {
     "file": "books/Frobenius_Mathematical_Papers_1871-1917_original_and_English.epub",
-    "bytes": 5869528,
-    "sha256": "2292e5ad31fa14fe39b2374f7bcf28b797a648a75639ec578aedcadd98ec6242"
+    "bytes": 5869639,
+    "sha256": "afb676ea57a2b9def2e1265c2bfc8b749ce611ede2f425075d760b6d0cd4ff59"
    },
    "listen": {
     "file": "books/Frobenius_Mathematical_Papers_1871-1917_English_to_listen_to.epub",
-    "hours": 128,
-    "bytes": 1446425,
-    "sha256": "97cc4b200e7faa4b783635baa23dedb726ac22f8de2ee5991b72a0cdcd328a06"
+    "hours": 129,
+    "bytes": 1449607,
+    "sha256": "cbb10238c02919c283df6d1838107b161efb43981c7cc6d76e4dfbe6eaa0a21c"
    },
    "cover": "covers/frobenius.jpg",
    "source": "https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/frobenius",
@@ -204,18 +204,98 @@
    ],
    "read": {
     "file": "books/Klein_Fricke_Elliptic_Modular_Functions_original_and_English.epub",
-    "bytes": 15321637,
-    "sha256": "ba8e8083bb632e919c3d5c0369de8557f0b937f8dea188b14e16cc5d97386eca"
+    "bytes": 15321728,
+    "sha256": "e4692f1a9c489c75a0153853dec31c623399ddef6dd25510ee26961f6bdbeca0"
    },
    "listen": {
     "file": "books/Klein_Fricke_Elliptic_Modular_Functions_English_to_listen_to.epub",
     "hours": 75,
-    "bytes": 1464873,
-    "sha256": "94ae21122c040d3cb7514ac6edc1a7d9d2697496739fe61b6c4aff354431cc0d"
+    "bytes": 1465008,
+    "sha256": "043208d3e1bb2a24dd3d59369da3861ae3423612bc1c0f97d0ecad7163741e7a"
    },
    "cover": "covers/klein-fricke.jpg",
    "source": "https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/klein-fricke",
    "hexagon": "2612.07233"
+  },
+  {
+   "key": "steinitz",
+   "author": "Ernst Steinitz",
+   "title": "Mathematical Papers",
+   "original_title": "Mathematische Abhandlungen, 1894–1928",
+   "years": "1894–1928",
+   "about": "Fields, polyhedra, series: 23 papers.",
+   "languages": [
+    "English",
+    "German"
+   ],
+   "read": {
+    "file": "books/Steinitz_Mathematical_Papers_original_and_English.epub",
+    "bytes": 2394431,
+    "sha256": "1ce5b083eb62c89ccab2893181e26022f0cd8ee22fe215231f8f4d152651016d"
+   },
+   "listen": {
+    "file": "books/Steinitz_Mathematical_Papers_English_to_listen_to.epub",
+    "hours": 43,
+    "bytes": 668109,
+    "sha256": "ba07d9881a2b9c3e8f08e5a9e89e6a6d55ff8975c6e7484096abe36429920ea9"
+   },
+   "cover": "covers/steinitz.jpg",
+   "source": "https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/steinitz",
+   "hexagon": "2612.05885"
+  },
+  {
+   "key": "eisenstein",
+   "author": "Gotthold Eisenstein",
+   "title": "Mathematical Papers",
+   "original_title": "Mathematische Abhandlungen, 1844–1852",
+   "years": "1843–1852",
+   "about": "All his papers.",
+   "languages": [
+    "English",
+    "German",
+    "French",
+    "Latin"
+   ],
+   "read": {
+    "file": "books/Eisenstein_Mathematical_Papers_original_and_English.epub",
+    "bytes": 2431865,
+    "sha256": "5cd6421c3889350243819d757e11ad0ba33529e62f02c6440100b74db1232c4b"
+   },
+   "listen": {
+    "file": "books/Eisenstein_Mathematical_Papers_English_to_listen_to.epub",
+    "hours": 44,
+    "bytes": 614556,
+    "sha256": "670f4f1414151142b4efc9c58930aa23f66eafbd336c54adf53e492cf57455a3"
+   },
+   "cover": "covers/eisenstein.jpg",
+   "source": "https://github.com/KokunoYumeto/eisenstein-mathematical-papers",
+   "hexagon": "2612.04506"
+  },
+  {
+   "key": "abel",
+   "author": "Niels Henrik Abel",
+   "title": "Complete Works",
+   "original_title": "Œuvres complètes, both volumes of the edition of Ludwig Sylow and Sophus Lie, Christiania 1881",
+   "years": "1826–1829",
+   "about": "The complete works.",
+   "languages": [
+    "English",
+    "French"
+   ],
+   "read": {
+    "file": "books/Abel_Complete_Works_original_and_English.epub",
+    "bytes": 2392663,
+    "sha256": "9a61b667fee7b4d5c352e1ed87485bff863f3fc1529b9d051213e02593f9ee2f"
+   },
+   "listen": {
+    "file": "books/Abel_Complete_Works_English_to_listen_to.epub",
+    "hours": 56,
+    "bytes": 620175,
+    "sha256": "9b9321a3dda89b5c8a4ffeb8efeba310dcdc212134a4c63954a7fa3b582b487f"
+   },
+   "cover": "covers/abel.jpg",
+   "source": "https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/abel",
+   "hexagon": "2612.06395"
   }
  ]
 }
