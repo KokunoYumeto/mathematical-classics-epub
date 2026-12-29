@@ -280,14 +280,14 @@
    ],
    "read": {
     "file": "books/al-Tusi_On_the_Cutting_Figure_Arabic_and_English.epub",
-    "bytes": 3198148,
-    "sha256": "d6a3a27172995ead732544210be1caf5f3c7b3ef523af38b0b3cbe0a8c2bc068"
+    "bytes": 3198324,
+    "sha256": "3004d13ffe9e05150176bae0b269fb7427f4855758306e66e378b515aa2c5804"
    },
    "listen": {
     "file": "books/al-Tusi_On_the_Cutting_Figure_English_to_listen_to.epub",
     "hours": 7,
-    "bytes": 184101,
-    "sha256": "df397369dfda2d890baecc7640446e176161b62720af0978006ebdb3ec8a9614"
+    "bytes": 184138,
+    "sha256": "e4752a92bfd1baffa5060f46a59ea9a9dce4814ea1af7f6e7ea49615c971d5f6"
    },
    "cover": "covers/al-tusi.jpg",
    "source": "https://github.com/KokunoYumeto/arabic-mathematical-classics",
@@ -862,14 +862,14 @@
    ],
    "read": {
     "file": "books/Landau_Distribution_of_Primes_1909_original_and_English.epub",
-    "bytes": 2097771,
-    "sha256": "ba0bb852628a92c13b9c1d2529a3477b93dc7a25a2108406289e4cc4424833e1"
+    "bytes": 2097472,
+    "sha256": "fcdb916cf2582cb4fb852e9ee592bf46316f6a5216124f2be3a8abd77ad5a087"
    },
    "listen": {
     "file": "books/Landau_Distribution_of_Primes_1909_English_to_listen_to.epub",
     "hours": 43,
-    "bytes": 589422,
-    "sha256": "2e49dba20c73c3107dafb535dd8cea0cab57910c55950f6c04da55f15e5fa6e0"
+    "bytes": 589419,
+    "sha256": "b0050d77a90ce1691909d12cb8a9e5545724ee5639d1194e867e3482552fc31e"
    },
    "cover": "covers/landau-handbuch.jpg",
    "source": "https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/landau",
@@ -1310,14 +1310,14 @@
    ],
    "read": {
     "file": "books/Picard_Treatise_on_Analysis_I_original_and_English.epub",
-    "bytes": 1295459,
-    "sha256": "f5210d0ee491eaf20fccbf7dd804f1a2070d1c15de23c420801c3292d501e553"
+    "bytes": 1295712,
+    "sha256": "a6a5d82ed4d5889e255075000a731fb061005680e0af6ee9e7f430edb5c1df6d"
    },
    "listen": {
     "file": "books/Picard_Treatise_on_Analysis_I_English_to_listen_to.epub",
     "hours": 18,
-    "bytes": 366304,
-    "sha256": "c9f878b9dabcd9f67bdb9af412b526df4fe336fefd77a836b6f795ce810717a8"
+    "bytes": 366303,
+    "sha256": "270ef32e1aadf14bd40780495e6294534f86335288eab2855dec20b17b7bfb67"
    },
    "cover": "covers/picard-1.jpg",
    "source": "https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/picard",
@@ -1336,14 +1336,14 @@
    ],
    "read": {
     "file": "books/Poincare_Works_I_original_and_English.epub",
-    "bytes": 1887894,
-    "sha256": "14cbd0f872a2524e7ad310c625011c17c844993b7c2e5fccf7459e10a1205b35"
+    "bytes": 1888093,
+    "sha256": "12d4ac31f66df33efc77f1ec3c8799645784e5b566d155b4dc572b1df6a469f4"
    },
    "listen": {
     "file": "books/Poincare_Works_I_English_to_listen_to.epub",
     "hours": 21,
-    "bytes": 409438,
-    "sha256": "8e2f24c04cfe25bbc427b1dfdc54df31087cb2932b285ff7e3628a17e3b82794"
+    "bytes": 409439,
+    "sha256": "57a94c415375d5b9918a4230f0ae2de21da7483c3ad1d250b7e2621db43af31a"
    },
    "cover": "covers/poincare-1.jpg",
    "source": "https://github.com/KokunoYumeto/poincare-oeuvres-tome-1",
