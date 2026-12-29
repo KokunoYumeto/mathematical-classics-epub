@@ -146,14 +146,14 @@
    ],
    "read": {
     "file": "books/Seki_Hatsubi_Sanpo_1674_Kanbun_and_English.epub",
-    "bytes": 359123,
-    "sha256": "77d4b3084a2df2aaab62f3939e2ef66ec5e2c2fd876734552effe408adcc9811"
+    "bytes": 360680,
+    "sha256": "2a821b3e35227ac1dbf9a0c09d5293447aebf04597237b74d9e2e342185cbbf7"
    },
    "listen": {
     "file": "books/Seki_Hatsubi_Sanpo_1674_English_to_listen_to.epub",
     "hours": 1,
-    "bytes": 126826,
-    "sha256": "7fc991d14bb822dd65fef56397004c1bc74b2de8b71b2a73f400ee1232b8c365"
+    "bytes": 126907,
+    "sha256": "e4259e95adcb5f1d5ce3fb3b9858fd198a47a2e095195033da87bf9a266998d3"
    },
    "cover": "covers/seki.jpg",
    "source": "https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/seki",
@@ -172,14 +172,14 @@
    ],
    "read": {
     "file": "books/Choi_Seok-jeong_Gusuryak_original_and_English.epub",
-    "bytes": 616669,
-    "sha256": "06b834a2180624cd4bb60072c423331fad6072d30a1aaa4c7529de378f5eac4c"
+    "bytes": 617657,
+    "sha256": "0f65bbd92e2c5ac37c2ea85aad6678e3188641b554e0ecfb1992119df2f28e74"
    },
    "listen": {
     "file": "books/Choi_Seok-jeong_Gusuryak_English_to_listen_to.epub",
     "hours": 6,
-    "bytes": 194288,
-    "sha256": "77cf15f1f05cb478bcdcd25d1c601728c82a90b56717ab6e44ac5273a24db8f2"
+    "bytes": 194420,
+    "sha256": "0c74cdce7cc4898d652e31c29fef936ec8f50ce051344ab17b3a23c4fcb0094c"
    },
    "cover": "covers/gusuryak.jpg",
    "source": "https://github.com/KokunoYumeto/gusuryak",
@@ -198,14 +198,14 @@
    ],
    "read": {
     "file": "books/Brahmagupta_Two_Books_of_Astronomy_Sanskrit_and_English.epub",
-    "bytes": 771137,
-    "sha256": "60b8cd32f9510dddedf00b9e6d6dca5acde04fa5c10bd899956c9382c0c98347"
+    "bytes": 857631,
+    "sha256": "c3c734011e5d71a02bbdac781bb617728533b1bb9874a8b4519366ea4a5a27ef"
    },
    "listen": {
     "file": "books/Brahmagupta_Two_Books_of_Astronomy_English_to_listen_to.epub",
     "hours": 6,
-    "bytes": 193463,
-    "sha256": "d63546cecc7411df880b06a84bb3ace49755ec8408c3ac4d587d841a0cbc6f0b"
+    "bytes": 194273,
+    "sha256": "91bce2ab5659fefbe8f0a9fa9c9e75fa5dda7c520ec66a43e5bdf9e06d3a46fc"
    },
    "cover": "covers/brahmagupta.jpg",
    "source": "https://github.com/KokunoYumeto/brahmagupta",
@@ -1116,7 +1116,7 @@
   {
    "key": "kronecker",
    "author": "Leopold Kronecker",
-   "title": "Outlines of an Arithmetic Theory of Algebraic Quantities, with the Dissertation On Complex Units",
+   "title": "Outlines of an Arithmetical Theory of Algebraic Quantities, with the Dissertation On Complex Units",
    "original_title": "Grundzüge einer arithmetischen Theorie der algebraischen Grössen, 1882; De unitatibus complexis, 1845",
    "years": "1845 and 1882",
    "about": "Algebraic numbers and functions as quantities that arise from a given domain, written for Kummer’s jubilee; with the dissertation on complex units.",
@@ -1127,14 +1127,14 @@
    ],
    "read": {
     "file": "books/Kronecker_Arithmetic_Theory_of_Algebraic_Quantities_original_and_English.epub",
-    "bytes": 754459,
-    "sha256": "eea923f7625302bdd013b70155eb9215337c704d23a499839590f3d6130477f6"
+    "bytes": 769786,
+    "sha256": "938ddb1ee130b7558e8d2efee71286c3e43cbeebb1fab8d90cdc772705d6fb09"
    },
    "listen": {
     "file": "books/Kronecker_Arithmetic_Theory_of_Algebraic_Quantities_English_to_listen_to.epub",
     "hours": 10,
-    "bytes": 327823,
-    "sha256": "e573010959afd04238908432df90f6430872168e5e90f9fb9355316ee0686754"
+    "bytes": 335659,
+    "sha256": "1d98f5f831ff103cd1ea13a188084e63413fc5939e06523c56369985f7a375f1"
    },
    "cover": "covers/kronecker.jpg",
    "source": "https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/kronecker",
@@ -1310,14 +1310,14 @@
    ],
    "read": {
     "file": "books/Picard_Treatise_on_Analysis_I_original_and_English.epub",
-    "bytes": 1295712,
-    "sha256": "a6a5d82ed4d5889e255075000a731fb061005680e0af6ee9e7f430edb5c1df6d"
+    "bytes": 1302817,
+    "sha256": "e7fa4ece2bd90340c854a9c57d47c58c6e84478dbd754383bea058effd879514"
    },
    "listen": {
     "file": "books/Picard_Treatise_on_Analysis_I_English_to_listen_to.epub",
     "hours": 18,
-    "bytes": 366303,
-    "sha256": "270ef32e1aadf14bd40780495e6294534f86335288eab2855dec20b17b7bfb67"
+    "bytes": 366520,
+    "sha256": "686169b711bbef47c713157e04a7390d04cde9d6f588d40262e305348cd2d1fc"
    },
    "cover": "covers/picard-1.jpg",
    "source": "https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/picard",
@@ -1336,14 +1336,14 @@
    ],
    "read": {
     "file": "books/Poincare_Works_I_original_and_English.epub",
-    "bytes": 1888093,
-    "sha256": "12d4ac31f66df33efc77f1ec3c8799645784e5b566d155b4dc572b1df6a469f4"
+    "bytes": 1890032,
+    "sha256": "a3e6b53da595cde5ed348b3dc769f0af566a27653bb714aea26f2bd59b0b61a2"
    },
    "listen": {
     "file": "books/Poincare_Works_I_English_to_listen_to.epub",
     "hours": 21,
-    "bytes": 409439,
-    "sha256": "57a94c415375d5b9918a4230f0ae2de21da7483c3ad1d250b7e2621db43af31a"
+    "bytes": 409464,
+    "sha256": "f794a0f61b71a931d331fa5187ae512b491f12df0011898b827113f9aca4777c"
    },
    "cover": "covers/poincare-1.jpg",
    "source": "https://github.com/KokunoYumeto/poincare-oeuvres-tome-1",
@@ -1491,14 +1491,14 @@
    ],
    "read": {
     "file": "books/Hensel_p-adic_Numbers_original_and_English.epub",
-    "bytes": 1488788,
-    "sha256": "d7c96ed51ce07674813ce519bf31346620c9f4a80a5895d3bfde584dce552286"
+    "bytes": 1491468,
+    "sha256": "37f94d7880cc56e74bd733019a09947eee1ea52e374c64fc8514a853d982ace9"
    },
    "listen": {
     "file": "books/Hensel_p-adic_Numbers_English_to_listen_to.epub",
     "hours": 25,
-    "bytes": 504979,
-    "sha256": "f96a5166219a6de42d9b9d7e60733e203ce232f049944f5bbeed16bce5aaebe5"
+    "bytes": 505061,
+    "sha256": "e49d7158395a9fc9f5e7cecdc031e36a7c57e0094a85a814e0f147e470cf3507"
    },
    "cover": "covers/hensel-papers.jpg",
    "source": "https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/hensel-papers",
@@ -1543,14 +1543,14 @@
    ],
    "read": {
     "file": "books/Floquet_Periodic_Coefficients_original_and_English.epub",
-    "bytes": 532372,
-    "sha256": "7508c5fae8693bece90b326dc9e8d386a98d3be05b4a3bd8cad3970e96e23217"
+    "bytes": 533095,
+    "sha256": "b667378ebb5b49dd06e7b5edfb80a30b28d98f9dea4636d60ae74cf0e614061d"
    },
    "listen": {
     "file": "books/Floquet_Periodic_Coefficients_English_to_listen_to.epub",
     "hours": 5,
-    "bytes": 280982,
-    "sha256": "11d7566cae27d02d34332fd76d02580c4c9103826f43847e27c918cda6b83608"
+    "bytes": 280984,
+    "sha256": "1bbf23ecc6d31c7bd5e0eb25619a7ffb9deb42d5346270166ab698032680d1d3"
    },
    "cover": "covers/floquet-papers.jpg",
    "source": "https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/floquet-papers",
@@ -1569,14 +1569,14 @@
    ],
    "read": {
     "file": "books/Landau_Four_Papers_original_and_English.epub",
-    "bytes": 337642,
-    "sha256": "2772cf83c43513c7577e3970745454d2733c14f775d25fa1d440d10a3a34099b"
+    "bytes": 338330,
+    "sha256": "f392d34be0bc5d4667b613995fd3365e45c9415541693cb2d973bbed696c7c45"
    },
    "listen": {
     "file": "books/Landau_Four_Papers_English_to_listen_to.epub",
     "hours": 4,
-    "bytes": 144191,
-    "sha256": "97a95efd0393d48dcb445ae1b74635b5806869cd0221e85e9ccbed1bf1f538ef"
+    "bytes": 144026,
+    "sha256": "e54c66ab09d4194910b1ce4051702e0053187d20f5ab13f39d43fa71eceba0e4"
    },
    "cover": "covers/landau-papers.jpg",
    "source": "https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/landau-papers",
@@ -1595,14 +1595,14 @@
    ],
    "read": {
     "file": "books/Lindelof_Three_Papers_original_and_English.epub",
-    "bytes": 357372,
-    "sha256": "363de30f710cf3b0a4249cf76d9624d28f77f16bfdc5458a47c5544f63a95ff1"
+    "bytes": 359016,
+    "sha256": "6bb33b6bdeeda6f4a47b89ed4639e472cb636e307e3deaa7045e73f1e9c81c64"
    },
    "listen": {
     "file": "books/Lindelof_Three_Papers_English_to_listen_to.epub",
     "hours": 2,
-    "bytes": 206487,
-    "sha256": "911e37c9266126f5bf2bf0ebd0c85d5b5a04fdbe8a1bf755c57dce6750b37cf5"
+    "bytes": 206488,
+    "sha256": "ed119d86bbf916d1aa7c48594d938a9a47da731d909da4b4d0323a89ea6cff09"
    },
    "cover": "covers/lindelof-papers.jpg",
    "source": "https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/lindelof-papers",
