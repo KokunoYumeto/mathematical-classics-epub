@@ -1,0 +1,221 @@
+{
+ "title": "Mathematical classics for the telephone",
+ "base": "https://kokunoyumeto.github.io/mathematical-classics-epub/",
+ "formula_words": "Every formula of the English text has its spoken words: attribute alttext of <math>, or data-alttext of the span class \"fx\" around a formula that is cut into several pieces.",
+ "books": [
+  {
+   "key": "dedekind-booklets",
+   "author": "Richard Dedekind",
+   "title": "Continuity and Irrational Numbers; What Are Numbers and What Should They Be?",
+   "original_title": "Stetigkeit und irrationale Zahlen (1872); Was sind und was sollen die Zahlen? (1888)",
+   "years": "1872 and 1888",
+   "about": "What a cut in the numbers is, and what the whole numbers are. The easiest book to begin with.",
+   "languages": [
+    "English",
+    "German"
+   ],
+   "read": {
+    "file": "books/Dedekind_Continuity_and_Numbers_original_and_English.epub",
+    "bytes": 410181,
+    "sha256": "530a1ca4485acd8c6492b9df3016d9b0210a2f9e24f039ed85f22087a0efe82b"
+   },
+   "listen": {
+    "file": "books/Dedekind_Continuity_and_Numbers_English_to_listen_to.epub",
+    "hours": 4,
+    "bytes": 210201,
+    "sha256": "1f9b9d6ec805a81874dd66b91d1a718b9aac4e823f2e69019d6daeac312f1465"
+   },
+   "cover": "covers/dedekind-booklets.jpg",
+   "source": "https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/dedekind",
+   "hexagon": "2612.06352"
+  },
+  {
+   "key": "cantor",
+   "author": "Georg Cantor",
+   "title": "Papers 1867–1899",
+   "original_title": "Abhandlungen 1867–1899",
+   "years": "1867–1899",
+   "about": "The papers in which set theory was made, with the diagonal argument and the letters of 1899.",
+   "languages": [
+    "English",
+    "German",
+    "French",
+    "Latin"
+   ],
+   "read": {
+    "file": "books/Cantor_Papers_1867-1899_original_and_English.epub",
+    "bytes": 1433192,
+    "sha256": "652beabe1e36fc14ccc40fd91ffd1b5496e5ea0c46c8f6d4a4fca9c72be5b7da"
+   },
+   "listen": {
+    "file": "books/Cantor_Papers_1867-1899_English_to_listen_to.epub",
+    "hours": 23,
+    "bytes": 428502,
+    "sha256": "22e62907e600123132351a30298159a666f5c599ef743ecc3e245ad512d5b837"
+   },
+   "cover": "covers/cantor.jpg",
+   "source": "https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/cantor",
+   "hexagon": "2612.06599"
+  },
+  {
+   "key": "galois",
+   "author": "Évariste Galois",
+   "title": "Works and Manuscripts",
+   "original_title": "Œuvres mathématiques, 1897, et Manuscrits, 1908",
+   "years": "1897 and 1908",
+   "about": "The five papers, the letter on the eve of the duel, the memoir on equations, and the manuscripts.",
+   "languages": [
+    "English",
+    "French"
+   ],
+   "read": {
+    "file": "books/Galois_Works_and_Manuscripts_original_and_English.epub",
+    "bytes": 671059,
+    "sha256": "00b79ef7139702a0279c812395766626adee95bccd5c875b8f2c5413bf11749f"
+   },
+   "listen": {
+    "file": "books/Galois_Works_and_Manuscripts_English_to_listen_to.epub",
+    "hours": 4,
+    "bytes": 187932,
+    "sha256": "bc5f4d716775a7ccae5e65312dbcb2b2a773e30572a1af47dee1a75aaa0e35ba"
+   },
+   "cover": "covers/galois.jpg",
+   "source": "https://github.com/KokunoYumeto/evariste-galois-en",
+   "hexagon": "2612.06221"
+  },
+  {
+   "key": "dedekind-ideals",
+   "author": "Richard Dedekind",
+   "title": "Ideals, Fields and Modules",
+   "original_title": "Ideale, Körper, Moduln, 1863–1905",
+   "years": "1863–1905",
+   "about": "Ideals, fields and modules: the theory of algebraic numbers in his own words.",
+   "languages": [
+    "English",
+    "German",
+    "French"
+   ],
+   "read": {
+    "file": "books/Dedekind_Ideals_Fields_Modules_1863-1905_original_and_English.epub",
+    "bytes": 2771679,
+    "sha256": "bf09e77ee494b6d6f1833c327ec435e77c726a23ef4a5ec104cf349f61d5910c"
+   },
+   "listen": {
+    "file": "books/Dedekind_Ideals_Fields_Modules_1863-1905_English_to_listen_to.epub",
+    "hours": 55,
+    "bytes": 761327,
+    "sha256": "4aac0abbec7e293fb66d712cb23cfac2065553b8caadf2d998c9975fe9e82689"
+   },
+   "cover": "covers/dedekind-ideals.jpg",
+   "source": "https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/dedekind-ideals",
+   "hexagon": "2612.07170"
+  },
+  {
+   "key": "dedekind-papers",
+   "author": "Richard Dedekind",
+   "title": "Papers and Reviews",
+   "original_title": "Abhandlungen und Besprechungen, 1852–1912",
+   "years": "1852–1912",
+   "about": "The early papers and the reviews.",
+   "languages": [
+    "English",
+    "German"
+   ],
+   "read": {
+    "file": "books/Dedekind_Papers_and_Reviews_1852-1912_original_and_English.epub",
+    "bytes": 604321,
+    "sha256": "9ccd727405d73ba6822a442c9df44a92d5f812047d5eae11844932439336aece"
+   },
+   "listen": {
+    "file": "books/Dedekind_Papers_and_Reviews_1852-1912_English_to_listen_to.epub",
+    "hours": 9,
+    "bytes": 211993,
+    "sha256": "6279196428cffee74e1e2cf6123f0e8a7e1c8409abae2ac005b4b9417c51617a"
+   },
+   "cover": "covers/dedekind-papers.jpg",
+   "source": "https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/dedekind-papers",
+   "hexagon": ""
+  },
+  {
+   "key": "kummer",
+   "author": "Ernst Eduard Kummer",
+   "title": "Papers on the Theory of Numbers",
+   "original_title": "Arbeiten zur Zahlentheorie, 1837–1874",
+   "years": "1837–1874",
+   "about": "The ideal numbers, Fermat’s theorem for regular primes, the laws of reciprocity, and the letters to Kronecker.",
+   "languages": [
+    "English",
+    "German",
+    "Latin",
+    "French"
+   ],
+   "read": {
+    "file": "books/Kummer_Papers_on_the_Theory_of_Numbers_original_and_English.epub",
+    "bytes": 2440978,
+    "sha256": "d7d0756959a81c6917007d1d8a98209cf057b4778d9ab102b9880cd7185301d2"
+   },
+   "listen": {
+    "file": "books/Kummer_Papers_on_the_Theory_of_Numbers_English_to_listen_to.epub",
+    "hours": 49,
+    "bytes": 638986,
+    "sha256": "ddfecff97f945e2e193fa2752e2cbf59f1d9800f0c8717366f05a189730405a8"
+   },
+   "cover": "covers/kummer.jpg",
+   "source": "https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/kummer",
+   "hexagon": ""
+  },
+  {
+   "key": "frobenius",
+   "author": "Georg Frobenius",
+   "title": "Mathematical Papers",
+   "original_title": "Mathematische Abhandlungen, 1871–1917",
+   "years": "1871–1917",
+   "about": "Group characters, matrices, bilinear forms: 104 papers, with Dedekind’s letters.",
+   "languages": [
+    "English",
+    "German",
+    "French"
+   ],
+   "read": {
+    "file": "books/Frobenius_Mathematical_Papers_1871-1917_original_and_English.epub",
+    "bytes": 5869528,
+    "sha256": "2292e5ad31fa14fe39b2374f7bcf28b797a648a75639ec578aedcadd98ec6242"
+   },
+   "listen": {
+    "file": "books/Frobenius_Mathematical_Papers_1871-1917_English_to_listen_to.epub",
+    "hours": 128,
+    "bytes": 1446425,
+    "sha256": "97cc4b200e7faa4b783635baa23dedb726ac22f8de2ee5991b72a0cdcd328a06"
+   },
+   "cover": "covers/frobenius.jpg",
+   "source": "https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/frobenius",
+   "hexagon": "2612.07470"
+  },
+  {
+   "key": "klein-fricke",
+   "author": "Felix Klein and Robert Fricke",
+   "title": "Lectures on the Theory of Elliptic Modular Functions",
+   "original_title": "Vorlesungen über die Theorie der elliptischen Modulfunctionen, 1890 and 1892",
+   "years": "1890 and 1892",
+   "about": "Modular functions, with 96 drawings in color.",
+   "languages": [
+    "English",
+    "German"
+   ],
+   "read": {
+    "file": "books/Klein_Fricke_Elliptic_Modular_Functions_original_and_English.epub",
+    "bytes": 15321637,
+    "sha256": "ba8e8083bb632e919c3d5c0369de8557f0b937f8dea188b14e16cc5d97386eca"
+   },
+   "listen": {
+    "file": "books/Klein_Fricke_Elliptic_Modular_Functions_English_to_listen_to.epub",
+    "hours": 75,
+    "bytes": 1464873,
+    "sha256": "94ae21122c040d3cb7514ac6edc1a7d9d2697496739fe61b6c4aff354431cc0d"
+   },
+   "cover": "covers/klein-fricke.jpg",
+   "source": "https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/klein-fricke",
+   "hexagon": "2612.07233"
+  }
+ ]
+}
