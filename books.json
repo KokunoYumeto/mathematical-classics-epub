@@ -766,6 +766,190 @@
    "cover": "covers/weierstrass.jpg",
    "source": "https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/weierstrass",
    "hexagon": "2612.06363"
+  },
+  {
+   "key": "steiner",
+   "author": "Jacob Steiner",
+   "title": "Collected Works",
+   "original_title": "Gesammelte Werke, 1881–1882",
+   "years": "1826–1868",
+   "about": "Geometry without coordinates: conic sections from pencils of rays, constructions with a ruler and one circle, the figure of greatest area. With all 275 drawings.",
+   "languages": [
+    "English",
+    "German",
+    "French",
+    "Italian"
+   ],
+   "read": {
+    "file": "books/Steiner_Collected_Works_original_and_English.epub",
+    "bytes": 4613429,
+    "sha256": "bd696a2bfdf8d9871fcb124015c132ae9860a5e2ac82d3fa29dc5b4754ad5851"
+   },
+   "listen": {
+    "file": "books/Steiner_Collected_Works_English_to_listen_to.epub",
+    "hours": 56,
+    "bytes": 824534,
+    "sha256": "b123419462bbb8c3a84c790e89a61c62ab2b210055083264f9826382644be895"
+   },
+   "cover": "covers/steiner.jpg",
+   "source": "https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/steiner-werke",
+   "hexagon": ""
+  },
+  {
+   "key": "poincare-papers",
+   "author": "Henri Poincaré",
+   "title": "Papers on Fuchsian Functions, Uniformization and the Arithmetic of Curves, 1887–1912",
+   "original_title": "Sept mémoires, 1887–1912",
+   "years": "1887–1912",
+   "about": "Seven papers, each the beginning of a subject: arithmetic groups, uniformization, rational points on curves, and a theorem he believed and could not prove.",
+   "languages": [
+    "English",
+    "French"
+   ],
+   "read": {
+    "file": "books/Poincare_Seven_Papers_original_and_English.epub",
+    "bytes": 1376402,
+    "sha256": "e6ec744f744d66714fbd813ad1c464d79275ab33dffc53eb5e8ae757ad743438"
+   },
+   "listen": {
+    "file": "books/Poincare_Seven_Papers_English_to_listen_to.epub",
+    "hours": 16,
+    "bytes": 471376,
+    "sha256": "dde9fb95c9148e4d6ae3845c8e30134d1d2dd87af5c2ae8f91265f4e649bf1e4"
+   },
+   "cover": "covers/poincare-papers.jpg",
+   "source": "https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/poincare-papers",
+   "hexagon": ""
+  },
+  {
+   "key": "hensel-papers",
+   "author": "Kurt Hensel",
+   "title": "Papers on p-adic Numbers, 1897–1904, and Theory of Algebraic Numbers, 1908",
+   "original_title": "Abhandlungen 1897–1904 und Theorie der algebraischen Zahlen, 1908",
+   "years": "1897–1908",
+   "about": "How the p-adic numbers were found: four papers, and the book of 1908.",
+   "languages": [
+    "English",
+    "German"
+   ],
+   "read": {
+    "file": "books/Hensel_p-adic_Numbers_original_and_English.epub",
+    "bytes": 1488715,
+    "sha256": "9212a095f76de827914bb3db01484fb065f5b6404352161335be041b7296bb0d"
+   },
+   "listen": {
+    "file": "books/Hensel_p-adic_Numbers_English_to_listen_to.epub",
+    "hours": 25,
+    "bytes": 504967,
+    "sha256": "8ce5ea3ef3c404be262d4924f9a1f34b28e4694530bc6edecc2eb982403df27e"
+   },
+   "cover": "covers/hensel-papers.jpg",
+   "source": "https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/hensel-papers",
+   "hexagon": ""
+  },
+  {
+   "key": "hecke-papers",
+   "author": "Erich Hecke",
+   "title": "Papers on Zeta Functions and Modular Forms, 1917–1928",
+   "original_title": "Zwölf Abhandlungen, 1917–1928",
+   "years": "1917–1928",
+   "about": "Zeta functions of number fields, the characters named after him, and modular forms.",
+   "languages": [
+    "English",
+    "German"
+   ],
+   "read": {
+    "file": "books/Hecke_Zeta_Functions_and_Modular_Forms_original_and_English.epub",
+    "bytes": 926489,
+    "sha256": "55e3a8a5d8dc522d749ff20da9225fba0305ff9444c09120ce5a38af460fea75"
+   },
+   "listen": {
+    "file": "books/Hecke_Zeta_Functions_and_Modular_Forms_English_to_listen_to.epub",
+    "hours": 11,
+    "bytes": 371041,
+    "sha256": "dc050ef00062c882e0522765f4228da637f645d7c99738a5f20675f18db0d988"
+   },
+   "cover": "covers/hecke-papers.jpg",
+   "source": "https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/hecke-papers",
+   "hexagon": ""
+  },
+  {
+   "key": "floquet-papers",
+   "author": "Gaston Floquet",
+   "title": "Papers on Linear Differential Equations with Periodic Coefficients, 1883–1884",
+   "original_title": "Trois mémoires, 1883 et 1884",
+   "years": "1883 and 1884",
+   "about": "What the solutions of a differential equation do when its coefficients come back after a period.",
+   "languages": [
+    "English",
+    "French"
+   ],
+   "read": {
+    "file": "books/Floquet_Periodic_Coefficients_original_and_English.epub",
+    "bytes": 532349,
+    "sha256": "0f85502d740a39bec40a1c77aba1a582b4a71d76fc8dbf5a2f3d7dfd0cbcfaa5"
+   },
+   "listen": {
+    "file": "books/Floquet_Periodic_Coefficients_English_to_listen_to.epub",
+    "hours": 5,
+    "bytes": 280977,
+    "sha256": "2ea6f797c0e6b9336d25bc2fe27c2f609372aaa574076a0a92f53493a45729d0"
+   },
+   "cover": "covers/floquet-papers.jpg",
+   "source": "https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/floquet-papers",
+   "hexagon": ""
+  },
+  {
+   "key": "landau-papers",
+   "author": "Edmund Landau",
+   "title": "Four Papers on Prime Numbers, Prime Ideals and Class Numbers, 1903–1918",
+   "original_title": "Vier Abhandlungen, 1903–1918",
+   "years": "1903–1918",
+   "about": "The prime ideal theorem, the class numbers, and the address with his four problems on the prime numbers.",
+   "languages": [
+    "English",
+    "German"
+   ],
+   "read": {
+    "file": "books/Landau_Four_Papers_original_and_English.epub",
+    "bytes": 337625,
+    "sha256": "23e9739576b80891825f8821dd36f1f44d66176da507bb58623f7eff279a9141"
+   },
+   "listen": {
+    "file": "books/Landau_Four_Papers_English_to_listen_to.epub",
+    "hours": 4,
+    "bytes": 144195,
+    "sha256": "67cd008b4f19ef239086a0ecf82a46eb90ef9ee93b93cd14f665924aad7c0d42"
+   },
+   "cover": "covers/landau-papers.jpg",
+   "source": "https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/landau-papers",
+   "hexagon": ""
+  },
+  {
+   "key": "lindelof-papers",
+   "author": "Ernst Lindelöf",
+   "title": "Three Papers on Differential Equations and the Growth of Analytic Functions, 1894 and 1908",
+   "original_title": "Trois mémoires, 1894 et 1908",
+   "years": "1894 and 1908",
+   "about": "Why a differential equation has one solution and no other, and how fast an analytic function can grow.",
+   "languages": [
+    "English",
+    "French"
+   ],
+   "read": {
+    "file": "books/Lindelof_Three_Papers_original_and_English.epub",
+    "bytes": 357333,
+    "sha256": "058aa9977a6dbfce9dcb2e41b8413e4429d1a4dafa874c5e67b280f9679e8507"
+   },
+   "listen": {
+    "file": "books/Lindelof_Three_Papers_English_to_listen_to.epub",
+    "hours": 2,
+    "bytes": 206472,
+    "sha256": "c25d897090507367bcbed06548f6d441b922306ef8d07390b6e5b07d46d234df"
+   },
+   "cover": "covers/lindelof-papers.jpg",
+   "source": "https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/lindelof-papers",
+   "hexagon": ""
   }
  ]
 }
