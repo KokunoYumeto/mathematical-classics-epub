@@ -296,6 +296,112 @@
    "cover": "covers/abel.jpg",
    "source": "https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/abel",
    "hexagon": "2612.06395"
+  },
+  {
+   "key": "hausdorff",
+   "author": "Felix Hausdorff",
+   "title": "Principles of Set Theory",
+   "original_title": "Grundzüge der Mengenlehre, 1914",
+   "years": "1914",
+   "about": "Set theory, topological and metric spaces: the book from which generations learned them.",
+   "languages": [
+    "English",
+    "German"
+   ],
+   "read": {
+    "file": "books/Hausdorff_Set_Theory_1914_original_and_English.epub",
+    "bytes": 1760569,
+    "sha256": "0d70d86ca3a7179a2871d989284d84b39eaf9afca86f7870e89f7f4e932574fb"
+   },
+   "listen": {
+    "file": "books/Hausdorff_Set_Theory_1914_English_to_listen_to.epub",
+    "hours": 26,
+    "bytes": 502482,
+    "sha256": "9787508da585f1d1861903bd7a65e6da709cd6810021fe5512b5e2575d63f1d5"
+   },
+   "cover": "covers/hausdorff.jpg",
+   "source": "https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/hausdorff",
+   "hexagon": "2612.06467"
+  },
+  {
+   "key": "enriques",
+   "author": "Federigo Enriques",
+   "title": "Algebraic Surfaces",
+   "original_title": "Le superficie algebriche, 1949",
+   "years": "1949",
+   "about": "The classification of algebraic surfaces, his last book, with a commentary.",
+   "languages": [
+    "English",
+    "Italian"
+   ],
+   "read": {
+    "file": "books/Enriques_Algebraic_Surfaces_original_and_English.epub",
+    "bytes": 2306863,
+    "sha256": "8d70a1c867e07ab31afc99948ff6cbae2362bdfd47409e31953cca3b8e98cc27"
+   },
+   "listen": {
+    "file": "books/Enriques_Algebraic_Surfaces_English_to_listen_to.epub",
+    "hours": 48,
+    "bytes": 1065450,
+    "sha256": "5f9de271bc2e61d03346e49370bf7dc1041956494c466890542941a000960274"
+   },
+   "cover": "covers/enriques.jpg",
+   "source": "https://github.com/KokunoYumeto/enriques-superficie-algebriche",
+   "hexagon": "2612.03254"
+  },
+  {
+   "key": "riemann",
+   "author": "Bernhard Riemann",
+   "title": "Collected Mathematical Works and Scientific Remains",
+   "original_title": "Gesammelte mathematische Werke und wissenschaftlicher Nachlass",
+   "years": "1851–1866",
+   "about": "Surfaces, zeta, Abelian functions, the hypotheses of geometry: the collected works.",
+   "languages": [
+    "English",
+    "German",
+    "French",
+    "Latin"
+   ],
+   "read": {
+    "file": "books/Riemann_Works_original_and_English.epub",
+    "bytes": 2344214,
+    "sha256": "64eee15dd54e62b7fc4d0d2b28eebd0a6f3794b268ab50626a665d4516ba3943"
+   },
+   "listen": {
+    "file": "books/Riemann_Works_English_to_listen_to.epub",
+    "hours": 37,
+    "bytes": 668444,
+    "sha256": "04546bd2b4ab09a501307829b2a1173f3d521359c0a9cc2e3cc09c82deb8a0ee"
+   },
+   "cover": "covers/riemann.jpg",
+   "source": "https://github.com/KokunoYumeto/riemann-collected-works",
+   "hexagon": "2612.05001"
+  },
+  {
+   "key": "noether",
+   "author": "Emmy Noether",
+   "title": "Selected Mathematical Papers",
+   "original_title": "Mathematische Abhandlungen, 1907–1930",
+   "years": "1907–1930",
+   "about": "Rings, modules, representations: 33 papers.",
+   "languages": [
+    "English",
+    "German"
+   ],
+   "read": {
+    "file": "books/Noether_Papers_original_and_English.epub",
+    "bytes": 1596197,
+    "sha256": "209a1b3385bf773541b0c2079451464e3ab70045eb81f7538f5c31bc3dd0878e"
+   },
+   "listen": {
+    "file": "books/Noether_Papers_English_to_listen_to.epub",
+    "hours": 30,
+    "bytes": 469748,
+    "sha256": "85f0b4cafbbb3c0fd2fdaebaecbd41c27f4d66a96a2c6cb349c10174d90a93f8"
+   },
+   "cover": "covers/noether.jpg",
+   "source": "https://github.com/KokunoYumeto/emmy-noether",
+   "hexagon": "2612.03292"
   }
  ]
 }
