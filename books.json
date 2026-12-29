@@ -172,14 +172,14 @@
    ],
    "read": {
     "file": "books/Choi_Seok-jeong_Gusuryak_original_and_English.epub",
-    "bytes": 617657,
-    "sha256": "0f65bbd92e2c5ac37c2ea85aad6678e3188641b554e0ecfb1992119df2f28e74"
+    "bytes": 618560,
+    "sha256": "c0842e8c039133e50a0618751c4a9565ba97eae0d57fa87e71ce21ef0b7aaf85"
    },
    "listen": {
     "file": "books/Choi_Seok-jeong_Gusuryak_English_to_listen_to.epub",
     "hours": 6,
-    "bytes": 194420,
-    "sha256": "0c74cdce7cc4898d652e31c29fef936ec8f50ce051344ab17b3a23c4fcb0094c"
+    "bytes": 194456,
+    "sha256": "672490b42c8356fb4bab28555fa8ab906994683337b92d60f8aa8c9b12b0a453"
    },
    "cover": "covers/gusuryak.jpg",
    "source": "https://github.com/KokunoYumeto/gusuryak",
@@ -198,14 +198,14 @@
    ],
    "read": {
     "file": "books/Brahmagupta_Two_Books_of_Astronomy_Sanskrit_and_English.epub",
-    "bytes": 857631,
-    "sha256": "c3c734011e5d71a02bbdac781bb617728533b1bb9874a8b4519366ea4a5a27ef"
+    "bytes": 859713,
+    "sha256": "37b0d7b64296f4a4b84bdda6bcf88ebb2169f5529f3144874c27aaf86527dc0c"
    },
    "listen": {
     "file": "books/Brahmagupta_Two_Books_of_Astronomy_English_to_listen_to.epub",
     "hours": 6,
-    "bytes": 194273,
-    "sha256": "91bce2ab5659fefbe8f0a9fa9c9e75fa5dda7c520ec66a43e5bdf9e06d3a46fc"
+    "bytes": 194279,
+    "sha256": "2daf442becbc74f418c4893eb3342c6c9d81388a5b9907452bf51876594182a8"
    },
    "cover": "covers/brahmagupta.jpg",
    "source": "https://github.com/KokunoYumeto/brahmagupta",
