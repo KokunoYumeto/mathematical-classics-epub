@@ -16,8 +16,8 @@
    ],
    "read": {
     "file": "books/Dedekind_Continuity_and_Numbers_original_and_English.epub",
-    "bytes": 420976,
-    "sha256": "5bdc0220ac7e555da04b6375c70c73f7f99a4c93fc7aadbba95d36d6c5308884"
+    "bytes": 420988,
+    "sha256": "867610fd1dede1e4b930bee1c126bb4053451e96a27b120e046040f1c06c97ae"
    },
    "listen": {
     "file": "books/Dedekind_Continuity_and_Numbers_English_to_listen_to.epub",
@@ -44,8 +44,8 @@
    ],
    "read": {
     "file": "books/Cantor_Papers_1867-1899_original_and_English.epub",
-    "bytes": 1436200,
-    "sha256": "fc0e0ac8d0bb916f018eda19ea31c6350f79a61df198a113550c63eb5ef32eed"
+    "bytes": 1436212,
+    "sha256": "d8508173b9e008becc3c01d35fb4ce10dcaace46096c5d485a25c1d4d852ad2e"
    },
    "listen": {
     "file": "books/Cantor_Papers_1867-1899_English_to_listen_to.epub",
@@ -70,8 +70,8 @@
    ],
    "read": {
     "file": "books/Galois_Works_and_Manuscripts_original_and_English.epub",
-    "bytes": 671575,
-    "sha256": "29e31b2b2c770b788d539c2e67155811716d57a345e9cbdd9746c371249049f6"
+    "bytes": 671588,
+    "sha256": "3c073de39a61c8234255e7b72a02af4ce35b4b649005b15020f12cd3900b96eb"
    },
    "listen": {
     "file": "books/Galois_Works_and_Manuscripts_English_to_listen_to.epub",
@@ -97,8 +97,8 @@
    ],
    "read": {
     "file": "books/Dedekind_Ideals_Fields_Modules_1863-1905_original_and_English.epub",
-    "bytes": 2785539,
-    "sha256": "f2255942fe749150db6d5735a0365e557869c1be427f955aef97cbc283a3cbef"
+    "bytes": 2785551,
+    "sha256": "b392c1b4d8d249ae0fa162f2ebf7c317fbbbd458a6a3e95fd34a88aa1e9968de"
    },
    "listen": {
     "file": "books/Dedekind_Ideals_Fields_Modules_1863-1905_English_to_listen_to.epub",
@@ -123,8 +123,8 @@
    ],
    "read": {
     "file": "books/Dedekind_Papers_and_Reviews_1852-1912_original_and_English.epub",
-    "bytes": 606792,
-    "sha256": "d49b532f4c91edbec3dda5a0147e28237a411ed5938305aea1e26086c40f5c78"
+    "bytes": 606804,
+    "sha256": "c24975c292073c73a82f3adfd00c5de1a97121a43607ad52463be37956a0c9c0"
    },
    "listen": {
     "file": "books/Dedekind_Papers_and_Reviews_1852-1912_English_to_listen_to.epub",
@@ -151,8 +151,8 @@
    ],
    "read": {
     "file": "books/Kummer_Papers_on_the_Theory_of_Numbers_original_and_English.epub",
-    "bytes": 2459937,
-    "sha256": "5a9f26a601aa0b5fff56707485070386bad44d96a7421a945a543a4a92ef421e"
+    "bytes": 2459949,
+    "sha256": "35f08e77db145e97cc6b32fa1ac278696565a0c8edaa1d9064be959a77857dc5"
    },
    "listen": {
     "file": "books/Kummer_Papers_on_the_Theory_of_Numbers_English_to_listen_to.epub",
@@ -178,8 +178,8 @@
    ],
    "read": {
     "file": "books/Frobenius_Mathematical_Papers_1871-1917_original_and_English.epub",
-    "bytes": 5925522,
-    "sha256": "59855fa23a1ace118b330ddff4a80d89f66107da25645f8429b7f1647fa4c861"
+    "bytes": 5925534,
+    "sha256": "8fb06d8948aaabc5200601b231ad39b4bdc4bc2a0103d8cf7bde39b27098d327"
    },
    "listen": {
     "file": "books/Frobenius_Mathematical_Papers_1871-1917_English_to_listen_to.epub",
@@ -204,8 +204,8 @@
    ],
    "read": {
     "file": "books/Klein_Fricke_Elliptic_Modular_Functions_original_and_English.epub",
-    "bytes": 15336421,
-    "sha256": "f4c0bc598f8c845c3602e8b1e4eeb3ab1b801b98a7891c31ee1e57c2b33dc073"
+    "bytes": 15336432,
+    "sha256": "61159c3606efdc7907105fb0ba92d2bd2505369559400703df7249780cb230a7"
    },
    "listen": {
     "file": "books/Klein_Fricke_Elliptic_Modular_Functions_English_to_listen_to.epub",
@@ -230,8 +230,8 @@
    ],
    "read": {
     "file": "books/Steinitz_Mathematical_Papers_original_and_English.epub",
-    "bytes": 2403314,
-    "sha256": "45d716353bcdfca95382c2ec39b6af0932cd6dbd6e3198b8cf0e5f0b568eef6a"
+    "bytes": 2403353,
+    "sha256": "a539e6c22ef3defcccd6f445453d9a174ee1027576bce93cca13308edfc87fff"
    },
    "listen": {
     "file": "books/Steinitz_Mathematical_Papers_English_to_listen_to.epub",
@@ -258,8 +258,8 @@
    ],
    "read": {
     "file": "books/Eisenstein_Mathematical_Papers_original_and_English.epub",
-    "bytes": 2452650,
-    "sha256": "c3b7eac926978e8fe8196c5137ceb022a71a00ee9a5464d2b338f394a31d749d"
+    "bytes": 2452663,
+    "sha256": "e9c3a76dbaad35b235e2da5c666a993b54a62c3060a5ee6532914e73ea6b25e1"
    },
    "listen": {
     "file": "books/Eisenstein_Mathematical_Papers_English_to_listen_to.epub",
@@ -284,8 +284,8 @@
    ],
    "read": {
     "file": "books/Abel_Complete_Works_original_and_English.epub",
-    "bytes": 2412775,
-    "sha256": "377e226336e250bed284d49e1490b0fa981bf11b08129ec5c5b57760493f6d9c"
+    "bytes": 2412788,
+    "sha256": "423dfff4e2406040cae9ba6d092905cf2d421af2f301270f68502d1df4e64367"
    },
    "listen": {
     "file": "books/Abel_Complete_Works_English_to_listen_to.epub",
@@ -310,8 +310,8 @@
    ],
    "read": {
     "file": "books/Hausdorff_Set_Theory_1914_original_and_English.epub",
-    "bytes": 1766126,
-    "sha256": "b80f0b77f9bed70412d8327eb1843240584058082c2f6d2f9b912fd53880fb1e"
+    "bytes": 1766138,
+    "sha256": "dc3aa389cfc151d4afde8ad43301eefb85e60cf099b06eaa8bb58af0f6e5979e"
    },
    "listen": {
     "file": "books/Hausdorff_Set_Theory_1914_English_to_listen_to.epub",
@@ -336,8 +336,8 @@
    ],
    "read": {
     "file": "books/Enriques_Algebraic_Surfaces_original_and_English.epub",
-    "bytes": 2318544,
-    "sha256": "fc41d529f89755b22fe659a4e8c7d3c72c3b906543a50d77e3e234ba7090d888"
+    "bytes": 2318556,
+    "sha256": "1cc8e44dbc95bede313b9c4cac75755c42fb863b0a4a31fbb0ca56b414a980c3"
    },
    "listen": {
     "file": "books/Enriques_Algebraic_Surfaces_English_to_listen_to.epub",
@@ -364,8 +364,8 @@
    ],
    "read": {
     "file": "books/Riemann_Works_original_and_English.epub",
-    "bytes": 2351744,
-    "sha256": "bb0aa35183a903693eabdaaa5102cdae338672918285eecf1eeae14ea5868137"
+    "bytes": 2351756,
+    "sha256": "3c2705618173b8a2afcfd19a9fde6e7bf80e51a8e1328fcae9e07a959a1ef03f"
    },
    "listen": {
     "file": "books/Riemann_Works_English_to_listen_to.epub",
@@ -390,8 +390,8 @@
    ],
    "read": {
     "file": "books/Noether_Papers_original_and_English.epub",
-    "bytes": 1605690,
-    "sha256": "3bef09f1c85d724f18b536cfba7602025c1252c52cd2fdbd9f61aa6b52a54392"
+    "bytes": 1605700,
+    "sha256": "81bd36b129c9c09195faf830216e7d3f4c334101af8707cf0ced35dc52016fb7"
    },
    "listen": {
     "file": "books/Noether_Papers_English_to_listen_to.epub",
@@ -416,8 +416,8 @@
    ],
    "read": {
     "file": "books/Kneser_Calculus_of_Variations_original_and_English.epub",
-    "bytes": 1113778,
-    "sha256": "f04080fa41a4c9f359aaf12e65947cc6d2386fc2e91f4bb3e02b34c3828d3eef"
+    "bytes": 1113790,
+    "sha256": "ac995db60fd24784b57a228b81386029b3c705f8aab9d68543b66b3e0cd529a6"
    },
    "listen": {
     "file": "books/Kneser_Calculus_of_Variations_English_to_listen_to.epub",
@@ -442,8 +442,8 @@
    ],
    "read": {
     "file": "books/Bianchi_Continuous_Groups_original_and_English.epub",
-    "bytes": 1695930,
-    "sha256": "d85807ed35e77adaf68f0937f72a30cf46978f634f54a4cca16dc74ba5ed2e08"
+    "bytes": 1695942,
+    "sha256": "d9190ac59718f82a696cec2a155f62d6f8fba70b1c7eb4b8a826fa52a73900c9"
    },
    "listen": {
     "file": "books/Bianchi_Continuous_Groups_English_to_listen_to.epub",
@@ -468,8 +468,8 @@
    ],
    "read": {
     "file": "books/Bianchi_Differential_Geometry_original_and_English.epub",
-    "bytes": 3878355,
-    "sha256": "4399e52ffc5987e1ad78c1b2e61aae2e667f9f3a312b8eca092ca9304845f220"
+    "bytes": 3878367,
+    "sha256": "7c7f04ffa3065d85f64c9184e6fc3916c381ed516e6fe13e86bc92b51da21f0e"
    },
    "listen": {
     "file": "books/Bianchi_Differential_Geometry_English_to_listen_to.epub",
@@ -494,8 +494,8 @@
    ],
    "read": {
     "file": "books/Weber_Algebra_original_and_English.epub",
-    "bytes": 5472955,
-    "sha256": "fe0661bfa9f6dce6a41f8393e5d0720fe00dee05c3f7cf483b3dd754f1873867"
+    "bytes": 5472966,
+    "sha256": "e21cc3e9d6d8ee5a87f1090f5f75ea978e1b26547700422be4399ded7749211f"
    },
    "listen": {
     "file": "books/Weber_Algebra_English_to_listen_to.epub",
