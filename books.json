@@ -16,14 +16,14 @@
    ],
    "read": {
     "file": "books/Dedekind_Continuity_and_Numbers_original_and_English.epub",
-    "bytes": 420510,
-    "sha256": "5532fa4792d00fffd7a88cbf80c9ff8aa43f8d34e82541ed2d46882c58232510"
+    "bytes": 420976,
+    "sha256": "5bdc0220ac7e555da04b6375c70c73f7f99a4c93fc7aadbba95d36d6c5308884"
    },
    "listen": {
     "file": "books/Dedekind_Continuity_and_Numbers_English_to_listen_to.epub",
     "hours": 4,
-    "bytes": 210221,
-    "sha256": "9a359b22e797712b5baf08a2c603621f6ef043450554b51292ae1a436032713f"
+    "bytes": 210222,
+    "sha256": "29dc32c0dffd6a4a1c65a6034ce6dba33e488de8f997f2aa87d221fefc8bff01"
    },
    "cover": "covers/dedekind-booklets.jpg",
    "source": "https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/dedekind",
@@ -44,14 +44,14 @@
    ],
    "read": {
     "file": "books/Cantor_Papers_1867-1899_original_and_English.epub",
-    "bytes": 1433286,
-    "sha256": "1caecc54c4c76d13dbb3e1bc1b1ca16434fcdf3ffec766f000a3709415ffbe6d"
+    "bytes": 1436174,
+    "sha256": "d53316f1a9384e84595d55e878b2b23f487b936fc0db72ac1d8077c205ced9ad"
    },
    "listen": {
     "file": "books/Cantor_Papers_1867-1899_English_to_listen_to.epub",
     "hours": 23,
-    "bytes": 428595,
-    "sha256": "9bafd46aed1756f26293a249fb83bd956cba97a863f8d4d792381a1bc333a45f"
+    "bytes": 428596,
+    "sha256": "b36cd522611eab2f7ffa2806b27b39a70ec747acae786a3399df51b1528247d6"
    },
    "cover": "covers/cantor.jpg",
    "source": "https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/cantor",
@@ -70,14 +70,14 @@
    ],
    "read": {
     "file": "books/Galois_Works_and_Manuscripts_original_and_English.epub",
-    "bytes": 671143,
-    "sha256": "b0163a47ef9134f013cd6f8e9c72f017ebe81853d040c0c2c34a5bc17fcdec3a"
+    "bytes": 671547,
+    "sha256": "1b0b3a7f304b53757dda96bb567c1660dcedf167eb320a330538cb27024a7cc8"
    },
    "listen": {
     "file": "books/Galois_Works_and_Manuscripts_English_to_listen_to.epub",
     "hours": 4,
-    "bytes": 187960,
-    "sha256": "bf8e9d72a3637fdb6da45a5f7c947a1e6c9cf0f69abd530add5794e7f785ffaf"
+    "bytes": 187962,
+    "sha256": "17fd94eef055cc0c816f5bd38335f1f02cadd6c2d6c5989cf79a82a1bb5a4517"
    },
    "cover": "covers/galois.jpg",
    "source": "https://github.com/KokunoYumeto/evariste-galois-en",
@@ -97,14 +97,14 @@
    ],
    "read": {
     "file": "books/Dedekind_Ideals_Fields_Modules_1863-1905_original_and_English.epub",
-    "bytes": 2772325,
-    "sha256": "b23748af226a2b1d2ac8e126f6f8108f743bc7b3c3f3162c67379449a7059707"
+    "bytes": 2785520,
+    "sha256": "508283289a80238268985376b88485dd729baccdc0f9e50b3777b1fe31efbff9"
    },
    "listen": {
     "file": "books/Dedekind_Ideals_Fields_Modules_1863-1905_English_to_listen_to.epub",
     "hours": 55,
     "bytes": 762818,
-    "sha256": "aac5ff46a6cd0d0750c89043bf461121abdae23702b40df86cf902193ee3e5bb"
+    "sha256": "a891d51bb167ef8fa971cdcb8b6fbaf34c222c7d6c78f7404d9507e29de66af1"
    },
    "cover": "covers/dedekind-ideals.jpg",
    "source": "https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/dedekind-ideals",
@@ -123,14 +123,14 @@
    ],
    "read": {
     "file": "books/Dedekind_Papers_and_Reviews_1852-1912_original_and_English.epub",
-    "bytes": 604383,
-    "sha256": "4f086141122cabca4cc1c726837d6f25eeabc08402be97a768ad39980a775099"
+    "bytes": 606766,
+    "sha256": "99ab65967fca9551dd7d3de712cdd9fb69f60923f930953e5b17d8840136305b"
    },
    "listen": {
     "file": "books/Dedekind_Papers_and_Reviews_1852-1912_English_to_listen_to.epub",
     "hours": 9,
     "bytes": 211985,
-    "sha256": "20834ec668dc4e6ae1285de8b39d66d8ff70782146f965f1a2e2091203007e6e"
+    "sha256": "8604a16901610ede14e261e87aba23a3f13745bcc54e3dfbb2d3b9ad73991929"
    },
    "cover": "covers/dedekind-papers.jpg",
    "source": "https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/dedekind-papers",
@@ -151,14 +151,14 @@
    ],
    "read": {
     "file": "books/Kummer_Papers_on_the_Theory_of_Numbers_original_and_English.epub",
-    "bytes": 2441073,
-    "sha256": "a5113c152f075feda19683670dd4c7845772e6e073407976567700b58d1cadbf"
+    "bytes": 2459911,
+    "sha256": "352882981f85cfd70511284ea9ccf5a240ee35a1b21010b728ae00e4003677a4"
    },
    "listen": {
     "file": "books/Kummer_Papers_on_the_Theory_of_Numbers_English_to_listen_to.epub",
     "hours": 49,
     "bytes": 639053,
-    "sha256": "44bea6da19a68305bfc12b6ea9e42df48f8369eb4bc46bc62e8cc43089123f8a"
+    "sha256": "e34192d3e2745f2fa976d23c773f39cc37df0eba6cdb59b6f1dc2dab965e62d9"
    },
    "cover": "covers/kummer.jpg",
    "source": "https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/kummer",
@@ -178,14 +178,14 @@
    ],
    "read": {
     "file": "books/Frobenius_Mathematical_Papers_1871-1917_original_and_English.epub",
-    "bytes": 5869639,
-    "sha256": "afb676ea57a2b9def2e1265c2bfc8b749ce611ede2f425075d760b6d0cd4ff59"
+    "bytes": 5925522,
+    "sha256": "59855fa23a1ace118b330ddff4a80d89f66107da25645f8429b7f1647fa4c861"
    },
    "listen": {
     "file": "books/Frobenius_Mathematical_Papers_1871-1917_English_to_listen_to.epub",
     "hours": 129,
     "bytes": 1449607,
-    "sha256": "cbb10238c02919c283df6d1838107b161efb43981c7cc6d76e4dfbe6eaa0a21c"
+    "sha256": "bee73c72847be9d851eeab4c9fbe7050b3b0cc977e74277f9b54c1b4799e2c8a"
    },
    "cover": "covers/frobenius.jpg",
    "source": "https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/frobenius",
@@ -204,14 +204,14 @@
    ],
    "read": {
     "file": "books/Klein_Fricke_Elliptic_Modular_Functions_original_and_English.epub",
-    "bytes": 15321728,
-    "sha256": "e4692f1a9c489c75a0153853dec31c623399ddef6dd25510ee26961f6bdbeca0"
+    "bytes": 15336394,
+    "sha256": "58ee500348e2cb6dc9f717f8fa19f890cfc8c6d44a8e7829dcbb4cf9dddd5e28"
    },
    "listen": {
     "file": "books/Klein_Fricke_Elliptic_Modular_Functions_English_to_listen_to.epub",
     "hours": 75,
     "bytes": 1465008,
-    "sha256": "043208d3e1bb2a24dd3d59369da3861ae3423612bc1c0f97d0ecad7163741e7a"
+    "sha256": "485f72c3a6243b6e4ec05f6b6e0ddb3888aef874874c7f915026d939323fd7ee"
    },
    "cover": "covers/klein-fricke.jpg",
    "source": "https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/klein-fricke",
@@ -230,14 +230,14 @@
    ],
    "read": {
     "file": "books/Steinitz_Mathematical_Papers_original_and_English.epub",
-    "bytes": 2394431,
-    "sha256": "1ce5b083eb62c89ccab2893181e26022f0cd8ee22fe215231f8f4d152651016d"
+    "bytes": 2403314,
+    "sha256": "45d716353bcdfca95382c2ec39b6af0932cd6dbd6e3198b8cf0e5f0b568eef6a"
    },
    "listen": {
     "file": "books/Steinitz_Mathematical_Papers_English_to_listen_to.epub",
     "hours": 43,
     "bytes": 668109,
-    "sha256": "ba07d9881a2b9c3e8f08e5a9e89e6a6d55ff8975c6e7484096abe36429920ea9"
+    "sha256": "c38a0c7dfbda6d9dd1dbfb3ee8d9f3a3f10cf0c5926f3799d9f6a60c1613fa3c"
    },
    "cover": "covers/steinitz.jpg",
    "source": "https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/steinitz",
@@ -258,14 +258,14 @@
    ],
    "read": {
     "file": "books/Eisenstein_Mathematical_Papers_original_and_English.epub",
-    "bytes": 2431865,
-    "sha256": "5cd6421c3889350243819d757e11ad0ba33529e62f02c6440100b74db1232c4b"
+    "bytes": 2452624,
+    "sha256": "6632e53f33f08c3e422a4152ab793769dc2868107667bb1f06bb2c28a09d70c1"
    },
    "listen": {
     "file": "books/Eisenstein_Mathematical_Papers_English_to_listen_to.epub",
     "hours": 44,
     "bytes": 614556,
-    "sha256": "670f4f1414151142b4efc9c58930aa23f66eafbd336c54adf53e492cf57455a3"
+    "sha256": "ab0269f4822218e5619b7123f70f9ac9638f8d311abdfb7297f7e7eaf8fb7e08"
    },
    "cover": "covers/eisenstein.jpg",
    "source": "https://github.com/KokunoYumeto/eisenstein-mathematical-papers",
@@ -284,14 +284,14 @@
    ],
    "read": {
     "file": "books/Abel_Complete_Works_original_and_English.epub",
-    "bytes": 2392663,
-    "sha256": "9a61b667fee7b4d5c352e1ed87485bff863f3fc1529b9d051213e02593f9ee2f"
+    "bytes": 2412750,
+    "sha256": "e54aeebebf34782730c7d69e3193fcaabd0fae3900625ad54956494a55355bf2"
    },
    "listen": {
     "file": "books/Abel_Complete_Works_English_to_listen_to.epub",
     "hours": 56,
-    "bytes": 620175,
-    "sha256": "9b9321a3dda89b5c8a4ffeb8efeba310dcdc212134a4c63954a7fa3b582b487f"
+    "bytes": 620176,
+    "sha256": "fd223726d3ebf4850b70d4d900212a78f4fce02643bef61cc8c5d13cf9487f81"
    },
    "cover": "covers/abel.jpg",
    "source": "https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/abel",
@@ -310,14 +310,14 @@
    ],
    "read": {
     "file": "books/Hausdorff_Set_Theory_1914_original_and_English.epub",
-    "bytes": 1760569,
-    "sha256": "0d70d86ca3a7179a2871d989284d84b39eaf9afca86f7870e89f7f4e932574fb"
+    "bytes": 1766100,
+    "sha256": "fd7f97dc3cd8dc88618d17f74164b8dfa9fd59c34f55e014e77eaf11fddaf3fd"
    },
    "listen": {
     "file": "books/Hausdorff_Set_Theory_1914_English_to_listen_to.epub",
     "hours": 26,
     "bytes": 502482,
-    "sha256": "9787508da585f1d1861903bd7a65e6da709cd6810021fe5512b5e2575d63f1d5"
+    "sha256": "097dcc82d56c35d29f1058aa9bffa094fcfe48d21efd5c63dea715f081af98c1"
    },
    "cover": "covers/hausdorff.jpg",
    "source": "https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/hausdorff",
@@ -336,14 +336,14 @@
    ],
    "read": {
     "file": "books/Enriques_Algebraic_Surfaces_original_and_English.epub",
-    "bytes": 2306863,
-    "sha256": "8d70a1c867e07ab31afc99948ff6cbae2362bdfd47409e31953cca3b8e98cc27"
+    "bytes": 2318816,
+    "sha256": "39fd750bea82f8d5d3c968184649e638044d732075c001b7db895cf89ae27b52"
    },
    "listen": {
     "file": "books/Enriques_Algebraic_Surfaces_English_to_listen_to.epub",
     "hours": 48,
     "bytes": 1065450,
-    "sha256": "5f9de271bc2e61d03346e49370bf7dc1041956494c466890542941a000960274"
+    "sha256": "38e05f4284d2da092d6d7813e8eb1d34122860b3d5ed6592b1d8fc1b83e00de0"
    },
    "cover": "covers/enriques.jpg",
    "source": "https://github.com/KokunoYumeto/enriques-superficie-algebriche",
@@ -364,14 +364,14 @@
    ],
    "read": {
     "file": "books/Riemann_Works_original_and_English.epub",
-    "bytes": 2344214,
-    "sha256": "64eee15dd54e62b7fc4d0d2b28eebd0a6f3794b268ab50626a665d4516ba3943"
+    "bytes": 2351744,
+    "sha256": "bb0aa35183a903693eabdaaa5102cdae338672918285eecf1eeae14ea5868137"
    },
    "listen": {
     "file": "books/Riemann_Works_English_to_listen_to.epub",
     "hours": 37,
-    "bytes": 668444,
-    "sha256": "04546bd2b4ab09a501307829b2a1173f3d521359c0a9cc2e3cc09c82deb8a0ee"
+    "bytes": 668445,
+    "sha256": "f34219ef933218030593aa15c3e1183393fb465e1a8d181b93c733e749999acf"
    },
    "cover": "covers/riemann.jpg",
    "source": "https://github.com/KokunoYumeto/riemann-collected-works",
@@ -390,18 +390,96 @@
    ],
    "read": {
     "file": "books/Noether_Papers_original_and_English.epub",
-    "bytes": 1596197,
-    "sha256": "209a1b3385bf773541b0c2079451464e3ab70045eb81f7538f5c31bc3dd0878e"
+    "bytes": 1605690,
+    "sha256": "3bef09f1c85d724f18b536cfba7602025c1252c52cd2fdbd9f61aa6b52a54392"
    },
    "listen": {
     "file": "books/Noether_Papers_English_to_listen_to.epub",
     "hours": 30,
-    "bytes": 469748,
-    "sha256": "85f0b4cafbbb3c0fd2fdaebaecbd41c27f4d66a96a2c6cb349c10174d90a93f8"
+    "bytes": 469747,
+    "sha256": "8eacee6c5904ab10accdbf14cd4d78c1fcc6cb76b374f08be1e96dd0d54576e0"
    },
    "cover": "covers/noether.jpg",
    "source": "https://github.com/KokunoYumeto/emmy-noether",
    "hexagon": "2612.03292"
+  },
+  {
+   "key": "kneser",
+   "author": "Adolf Kneser",
+   "title": "Textbook of the Calculus of Variations",
+   "original_title": "Lehrbuch der Variationsrechnung, 1900",
+   "years": "1900",
+   "about": "The calculus of variations, with fields of extremals and the envelope theorem.",
+   "languages": [
+    "English",
+    "German"
+   ],
+   "read": {
+    "file": "books/Kneser_Calculus_of_Variations_original_and_English.epub",
+    "bytes": 1113778,
+    "sha256": "880566e1bfd3eab79d477badfbd863ee4d705e594d2db04747ce4043a54079cf"
+   },
+   "listen": {
+    "file": "books/Kneser_Calculus_of_Variations_English_to_listen_to.epub",
+    "hours": 16,
+    "bytes": 348631,
+    "sha256": "b198d37978cbdc29a3d57e7e9a22830638328bdc526e97bc1bd144f47892c5b5"
+   },
+   "cover": "covers/kneser.jpg",
+   "source": "https://github.com/KokunoYumeto/kneser-lehrbuch-der-variationsrechnung",
+   "hexagon": "2612.03253"
+  },
+  {
+   "key": "bianchi-gruppi",
+   "author": "Luigi Bianchi",
+   "title": "Lectures on the Theory of Finite Continuous Groups of Transformations",
+   "original_title": "Lezioni sulla teoria dei gruppi continui finiti di trasformazioni",
+   "years": "1903",
+   "about": "Lie’s continuous groups, read to students in Pisa.",
+   "languages": [
+    "English",
+    "Italian"
+   ],
+   "read": {
+    "file": "books/Bianchi_Continuous_Groups_original_and_English.epub",
+    "bytes": 1695931,
+    "sha256": "b95b262fbff4e57bcc2045405a53ecfbfd496c419f2126b3a6236484aa2aed30"
+   },
+   "listen": {
+    "file": "books/Bianchi_Continuous_Groups_English_to_listen_to.epub",
+    "hours": 22,
+    "bytes": 509902,
+    "sha256": "705bba17b1b23baf3757ed4f81c241759fdbd89ce8371c4a9f72bcbea365384e"
+   },
+   "cover": "covers/bianchi-gruppi.jpg",
+   "source": "https://github.com/KokunoYumeto/bianchi-lezioni",
+   "hexagon": "2612.06533"
+  },
+  {
+   "key": "bianchi-lezioni",
+   "author": "Luigi Bianchi",
+   "title": "Lectures on Differential Geometry",
+   "original_title": "Lezioni di geometria differenziale, 1902–1909",
+   "years": "1902–1909",
+   "about": "Differential geometry: curves, surfaces, spaces of constant curvature.",
+   "languages": [
+    "English",
+    "Italian"
+   ],
+   "read": {
+    "file": "books/Bianchi_Differential_Geometry_original_and_English.epub",
+    "bytes": 3878355,
+    "sha256": "4399e52ffc5987e1ad78c1b2e61aae2e667f9f3a312b8eca092ca9304845f220"
+   },
+   "listen": {
+    "file": "books/Bianchi_Differential_Geometry_English_to_listen_to.epub",
+    "hours": 74,
+    "bytes": 901179,
+    "sha256": "03bccc71e5bc8005b63d8f4dbaea57ad0c3b957c9c6c8db46f6fa2f30cf4d0ba"
+   },
+   "cover": "covers/bianchi-lezioni.jpg",
+   "source": "https://github.com/KokunoYumeto/bianchi-lezioni",
+   "hexagon": "2612.02556"
   }
  ]
 }
