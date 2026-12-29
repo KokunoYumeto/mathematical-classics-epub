@@ -2,7 +2,7 @@
 
 **[Open the page on your phone](https://kokunoyumeto.github.io/mathematical-classics-epub/)**
 
-Works of Richard Dedekind, Georg Cantor, Évariste Galois, Ernst Eduard Kummer, Georg Frobenius, Felix Klein and Robert Fricke, Ernst Steinitz, Gotthold Eisenstein, Niels Henrik Abel, Felix Hausdorff, Federigo Enriques, Bernhard Riemann, Emmy Noether, Adolf Kneser, Luigi Bianchi in the original language and in English, as EPUB files. The text and the formulas flow with the size of the letters. The English comes first, then the original, then the glossary and the lists of misprints; every paragraph leads to the same one in the other language.
+Works of Richard Dedekind, Georg Cantor, Évariste Galois, Ernst Eduard Kummer, Georg Frobenius, Felix Klein and Robert Fricke, Ernst Steinitz, Gotthold Eisenstein, Niels Henrik Abel, Felix Hausdorff, Federigo Enriques, Bernhard Riemann, Emmy Noether, Adolf Kneser, Luigi Bianchi, Heinrich Weber in the original language and in English, as EPUB files. The text and the formulas flow with the size of the letters. The English comes first, then the original, then the glossary and the lists of misprints; every paragraph leads to the same one in the other language.
 
 | Book | To read | To be read aloud | Where it comes from |
 |---|---|---|---|
@@ -24,6 +24,7 @@ Works of Richard Dedekind, Georg Cantor, Évariste Galois, Ernst Eduard Kummer, 
 | Adolf Kneser, *Textbook of the Calculus of Variations*, 1900 | [1.1 MB](books/Kneser_Calculus_of_Variations_original_and_English.epub) | [0.3 MB, about 16 hours](books/Kneser_Calculus_of_Variations_English_to_listen_to.epub) | [source](https://github.com/KokunoYumeto/kneser-lehrbuch-der-variationsrechnung) · [Hexagon 2612.03253](https://hexagonmath.org/2612.03253) |
 | Luigi Bianchi, *Lectures on the Theory of Finite Continuous Groups of Transformations*, 1903 | [1.7 MB](books/Bianchi_Continuous_Groups_original_and_English.epub) | [0.5 MB, about 22 hours](books/Bianchi_Continuous_Groups_English_to_listen_to.epub) | [source](https://github.com/KokunoYumeto/bianchi-lezioni) · [Hexagon 2612.06533](https://hexagonmath.org/2612.06533) |
 | Luigi Bianchi, *Lectures on Differential Geometry*, 1902–1909 | [3.9 MB](books/Bianchi_Differential_Geometry_original_and_English.epub) | [0.9 MB, about 74 hours](books/Bianchi_Differential_Geometry_English_to_listen_to.epub) | [source](https://github.com/KokunoYumeto/bianchi-lezioni) · [Hexagon 2612.02556](https://hexagonmath.org/2612.02556) |
+| Heinrich Weber, *Textbook of Algebra*, 1895–1908 | [5.5 MB](books/Weber_Algebra_original_and_English.epub) | [1.3 MB, about 99 hours](books/Weber_Algebra_English_to_listen_to.epub) | [source](https://github.com/KokunoYumeto/weber-lehrbuch-der-algebra) · [Hexagon 2612.06081](https://hexagonmath.org/2612.06081) |
 
 **Read** is the whole book with the formulas in MathML. Every formula of the English text also carries its spoken words (`alttext`), so that a screen reader or a program that reads aloud can use them. Capital and small letters are told apart where a paper uses both. **To be read aloud** is the English text with every formula written out in words. The words were made by a program, the Speech Rule Engine, with rules for each author; nobody has listened to all of them.
 

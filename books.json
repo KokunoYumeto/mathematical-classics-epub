@@ -44,8 +44,8 @@
    ],
    "read": {
     "file": "books/Cantor_Papers_1867-1899_original_and_English.epub",
-    "bytes": 1436174,
-    "sha256": "d53316f1a9384e84595d55e878b2b23f487b936fc0db72ac1d8077c205ced9ad"
+    "bytes": 1436200,
+    "sha256": "fc0e0ac8d0bb916f018eda19ea31c6350f79a61df198a113550c63eb5ef32eed"
    },
    "listen": {
     "file": "books/Cantor_Papers_1867-1899_English_to_listen_to.epub",
@@ -70,8 +70,8 @@
    ],
    "read": {
     "file": "books/Galois_Works_and_Manuscripts_original_and_English.epub",
-    "bytes": 671547,
-    "sha256": "1b0b3a7f304b53757dda96bb567c1660dcedf167eb320a330538cb27024a7cc8"
+    "bytes": 671575,
+    "sha256": "29e31b2b2c770b788d539c2e67155811716d57a345e9cbdd9746c371249049f6"
    },
    "listen": {
     "file": "books/Galois_Works_and_Manuscripts_English_to_listen_to.epub",
@@ -97,8 +97,8 @@
    ],
    "read": {
     "file": "books/Dedekind_Ideals_Fields_Modules_1863-1905_original_and_English.epub",
-    "bytes": 2785520,
-    "sha256": "508283289a80238268985376b88485dd729baccdc0f9e50b3777b1fe31efbff9"
+    "bytes": 2785539,
+    "sha256": "f2255942fe749150db6d5735a0365e557869c1be427f955aef97cbc283a3cbef"
    },
    "listen": {
     "file": "books/Dedekind_Ideals_Fields_Modules_1863-1905_English_to_listen_to.epub",
@@ -123,8 +123,8 @@
    ],
    "read": {
     "file": "books/Dedekind_Papers_and_Reviews_1852-1912_original_and_English.epub",
-    "bytes": 606766,
-    "sha256": "99ab65967fca9551dd7d3de712cdd9fb69f60923f930953e5b17d8840136305b"
+    "bytes": 606792,
+    "sha256": "d49b532f4c91edbec3dda5a0147e28237a411ed5938305aea1e26086c40f5c78"
    },
    "listen": {
     "file": "books/Dedekind_Papers_and_Reviews_1852-1912_English_to_listen_to.epub",
@@ -151,8 +151,8 @@
    ],
    "read": {
     "file": "books/Kummer_Papers_on_the_Theory_of_Numbers_original_and_English.epub",
-    "bytes": 2459911,
-    "sha256": "352882981f85cfd70511284ea9ccf5a240ee35a1b21010b728ae00e4003677a4"
+    "bytes": 2459937,
+    "sha256": "5a9f26a601aa0b5fff56707485070386bad44d96a7421a945a543a4a92ef421e"
    },
    "listen": {
     "file": "books/Kummer_Papers_on_the_Theory_of_Numbers_English_to_listen_to.epub",
@@ -204,8 +204,8 @@
    ],
    "read": {
     "file": "books/Klein_Fricke_Elliptic_Modular_Functions_original_and_English.epub",
-    "bytes": 15336394,
-    "sha256": "58ee500348e2cb6dc9f717f8fa19f890cfc8c6d44a8e7829dcbb4cf9dddd5e28"
+    "bytes": 15336421,
+    "sha256": "f4c0bc598f8c845c3602e8b1e4eeb3ab1b801b98a7891c31ee1e57c2b33dc073"
    },
    "listen": {
     "file": "books/Klein_Fricke_Elliptic_Modular_Functions_English_to_listen_to.epub",
@@ -258,8 +258,8 @@
    ],
    "read": {
     "file": "books/Eisenstein_Mathematical_Papers_original_and_English.epub",
-    "bytes": 2452624,
-    "sha256": "6632e53f33f08c3e422a4152ab793769dc2868107667bb1f06bb2c28a09d70c1"
+    "bytes": 2452650,
+    "sha256": "c3b7eac926978e8fe8196c5137ceb022a71a00ee9a5464d2b338f394a31d749d"
    },
    "listen": {
     "file": "books/Eisenstein_Mathematical_Papers_English_to_listen_to.epub",
@@ -284,8 +284,8 @@
    ],
    "read": {
     "file": "books/Abel_Complete_Works_original_and_English.epub",
-    "bytes": 2412750,
-    "sha256": "e54aeebebf34782730c7d69e3193fcaabd0fae3900625ad54956494a55355bf2"
+    "bytes": 2412775,
+    "sha256": "377e226336e250bed284d49e1490b0fa981bf11b08129ec5c5b57760493f6d9c"
    },
    "listen": {
     "file": "books/Abel_Complete_Works_English_to_listen_to.epub",
@@ -310,8 +310,8 @@
    ],
    "read": {
     "file": "books/Hausdorff_Set_Theory_1914_original_and_English.epub",
-    "bytes": 1766100,
-    "sha256": "fd7f97dc3cd8dc88618d17f74164b8dfa9fd59c34f55e014e77eaf11fddaf3fd"
+    "bytes": 1766126,
+    "sha256": "b80f0b77f9bed70412d8327eb1843240584058082c2f6d2f9b912fd53880fb1e"
    },
    "listen": {
     "file": "books/Hausdorff_Set_Theory_1914_English_to_listen_to.epub",
@@ -336,8 +336,8 @@
    ],
    "read": {
     "file": "books/Enriques_Algebraic_Surfaces_original_and_English.epub",
-    "bytes": 2318816,
-    "sha256": "39fd750bea82f8d5d3c968184649e638044d732075c001b7db895cf89ae27b52"
+    "bytes": 2318544,
+    "sha256": "fc41d529f89755b22fe659a4e8c7d3c72c3b906543a50d77e3e234ba7090d888"
    },
    "listen": {
     "file": "books/Enriques_Algebraic_Surfaces_English_to_listen_to.epub",
@@ -417,7 +417,7 @@
    "read": {
     "file": "books/Kneser_Calculus_of_Variations_original_and_English.epub",
     "bytes": 1113778,
-    "sha256": "880566e1bfd3eab79d477badfbd863ee4d705e594d2db04747ce4043a54079cf"
+    "sha256": "f04080fa41a4c9f359aaf12e65947cc6d2386fc2e91f4bb3e02b34c3828d3eef"
    },
    "listen": {
     "file": "books/Kneser_Calculus_of_Variations_English_to_listen_to.epub",
@@ -442,8 +442,8 @@
    ],
    "read": {
     "file": "books/Bianchi_Continuous_Groups_original_and_English.epub",
-    "bytes": 1695931,
-    "sha256": "b95b262fbff4e57bcc2045405a53ecfbfd496c419f2126b3a6236484aa2aed30"
+    "bytes": 1695930,
+    "sha256": "d85807ed35e77adaf68f0937f72a30cf46978f634f54a4cca16dc74ba5ed2e08"
    },
    "listen": {
     "file": "books/Bianchi_Continuous_Groups_English_to_listen_to.epub",
@@ -480,6 +480,32 @@
    "cover": "covers/bianchi-lezioni.jpg",
    "source": "https://github.com/KokunoYumeto/bianchi-lezioni",
    "hexagon": "2612.02556"
+  },
+  {
+   "key": "weber",
+   "author": "Heinrich Weber",
+   "title": "Textbook of Algebra",
+   "original_title": "Lehrbuch der Algebra, 1895–1908",
+   "years": "1895–1908",
+   "about": "The algebra of its century in three volumes: Galois, class fields, elliptic functions.",
+   "languages": [
+    "English",
+    "German"
+   ],
+   "read": {
+    "file": "books/Weber_Algebra_original_and_English.epub",
+    "bytes": 5472955,
+    "sha256": "fe0661bfa9f6dce6a41f8393e5d0720fe00dee05c3f7cf483b3dd754f1873867"
+   },
+   "listen": {
+    "file": "books/Weber_Algebra_English_to_listen_to.epub",
+    "hours": 99,
+    "bytes": 1311900,
+    "sha256": "277e668f707dfa54a051b7c3fd1c91a555743c044d3698f04a249e109c691d65"
+   },
+   "cover": "covers/weber.jpg",
+   "source": "https://github.com/KokunoYumeto/weber-lehrbuch-der-algebra",
+   "hexagon": "2612.06081"
   }
  ]
 }
