@@ -334,14 +334,14 @@
    ],
    "read": {
     "file": "books/Cantor_Papers_1867-1899_original_and_English.epub",
-    "bytes": 1434764,
-    "sha256": "ae00f06c2303cb740391ad9c10ac43aa10f09c7dcc9bdb9f6afc4e4ef0b676d6"
+    "bytes": 1438293,
+    "sha256": "fdf0dcaba8c311de4f24b599add96c3cffcc2219bbbec124b7c8ca3c27adaacb"
    },
    "listen": {
     "file": "books/Cantor_Papers_1867-1899_English_to_listen_to.epub",
     "hours": 23,
-    "bytes": 428000,
-    "sha256": "7539e4d1de51a454cbe734e9878eaf92169199c2940ad1579344af12f30f383c"
+    "bytes": 428913,
+    "sha256": "4e5271d24408e1943c01e670ea04edb207e26fa9de91df4421881d6b76ed8b73"
    },
    "cover": "covers/cantor.jpg",
    "source": "https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/cantor",
@@ -468,14 +468,14 @@
    ],
    "read": {
     "file": "books/Frobenius_Mathematical_Papers_1871-1917_original_and_English.epub",
-    "bytes": 5926246,
-    "sha256": "a643337dcb09e4dba2f3884e99b5102a50e0743d182737658261bd4b19874a4e"
+    "bytes": 5930381,
+    "sha256": "9eb15f64defb4801fbed043462623327d9f5e523ac2428f8afdbd6cfacb7a8f9"
    },
    "listen": {
     "file": "books/Frobenius_Mathematical_Papers_1871-1917_English_to_listen_to.epub",
     "hours": 129,
-    "bytes": 1449941,
-    "sha256": "06233ce5bed96422002fdec9236863b86f1cca16ca77513515c680ad9a830099"
+    "bytes": 1451265,
+    "sha256": "ba3a425a33860d85e605db45980674efd71590fb72ca5a7eb36454c5f3a1258b"
    },
    "cover": "covers/frobenius.jpg",
    "source": "https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/frobenius",
@@ -600,14 +600,14 @@
    ],
    "read": {
     "file": "books/Hausdorff_Set_Theory_1914_original_and_English.epub",
-    "bytes": 1769639,
-    "sha256": "b5d7f9dccd3c39164975d10816a2c510ad192ed12ede68a4b6f3376c8b3a0ba7"
+    "bytes": 1770162,
+    "sha256": "db94f642fe29643e5189cdc224668df3ffdb93bbef112fb417f458b87c4da107"
    },
    "listen": {
     "file": "books/Hausdorff_Set_Theory_1914_English_to_listen_to.epub",
     "hours": 26,
-    "bytes": 503971,
-    "sha256": "1b1bdb9d3c688fa52c6ec7727aafbee75a1163969b7cc2610cd1331c925fdbff"
+    "bytes": 504097,
+    "sha256": "97faa2c4cd0713b1f56db627dccf02a71bca7678f038418e9284c8592bf087e2"
    },
    "cover": "covers/hausdorff.jpg",
    "source": "https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/hausdorff",
@@ -706,14 +706,14 @@
    ],
    "read": {
     "file": "books/Kneser_Calculus_of_Variations_original_and_English.epub",
-    "bytes": 1115213,
-    "sha256": "ca73f351ded52ecdacb30281ded739592a978e022ad8030ea0a101c5f3ac907f"
+    "bytes": 1116734,
+    "sha256": "5e095cebb949e86ccb839a16df773248a2b89fd97121e3872c40a00ea8693e22"
    },
    "listen": {
     "file": "books/Kneser_Calculus_of_Variations_English_to_listen_to.epub",
     "hours": 16,
-    "bytes": 349258,
-    "sha256": "743f19235622c8189423ee013462e93cde76ab079316444d1ad944b9a3824ad3"
+    "bytes": 349603,
+    "sha256": "a648c64908ab9aaee2419fb47cc78d87a71a9d1da306470ee2336565dd3e087e"
    },
    "cover": "covers/kneser.jpg",
    "source": "https://github.com/KokunoYumeto/kneser-lehrbuch-der-variationsrechnung",
@@ -1439,14 +1439,14 @@
    ],
    "read": {
     "file": "books/Steiner_Collected_Works_original_and_English.epub",
-    "bytes": 4671351,
-    "sha256": "31f9595ee70f131633447c38b4628957b967f523fc902bb07384b5ee359edb2e"
+    "bytes": 6509988,
+    "sha256": "2dd90a10b2a4bfeedab400643675edddbdbe37c0057304fd021ed0330a167b5f"
    },
    "listen": {
     "file": "books/Steiner_Collected_Works_English_to_listen_to.epub",
     "hours": 57,
-    "bytes": 848450,
-    "sha256": "de32bc22c2aaad848aadaac1a7dab96e421fcb3b4f64dbe04711ef6888bea8b8"
+    "bytes": 848946,
+    "sha256": "fe3a78be37b9edab6c18720ffb9b51651dc22cd509ead4e1ba7aecf3cdf81210"
    },
    "cover": "covers/steiner.jpg",
    "source": "https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/steiner-werke",
@@ -1465,14 +1465,14 @@
    ],
    "read": {
     "file": "books/Poincare_Seven_Papers_original_and_English.epub",
-    "bytes": 1378279,
-    "sha256": "8f4f721a1975a39559071c56ead27b6087cc6c781bee557206add34133872f1f"
+    "bytes": 1528924,
+    "sha256": "9d8f2af5a96fc9b0c12ec4f183192a3411af708689a0e76d9bcbc4b9d9a2b899"
    },
    "listen": {
     "file": "books/Poincare_Seven_Papers_English_to_listen_to.epub",
     "hours": 16,
-    "bytes": 472210,
-    "sha256": "2b38c646f7688a1e5a992dc8a8339375dc2ab55dacccdd3d1df37a31781a5664"
+    "bytes": 472282,
+    "sha256": "3b26dac0868f9488e8c1a4e06f9fe91dd82d964205cf1335969777ef656ac0b4"
    },
    "cover": "covers/poincare-papers.jpg",
    "source": "https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/poincare-papers",
@@ -1517,14 +1517,14 @@
    ],
    "read": {
     "file": "books/Hecke_Zeta_Functions_and_Modular_Forms_original_and_English.epub",
-    "bytes": 926553,
-    "sha256": "c9aacb6f72202cc33aa80e71a8dcb85fcf899a9c82fec55ba509a0680607d28e"
+    "bytes": 930618,
+    "sha256": "d0a19713969077607673abfe68ad6e7bd191b9e8a155b2b885445d7af15f7a1a"
    },
    "listen": {
     "file": "books/Hecke_Zeta_Functions_and_Modular_Forms_English_to_listen_to.epub",
     "hours": 11,
-    "bytes": 371064,
-    "sha256": "23f4a8cb84b321215bf0730c91507dbb4b400a94e765bb325bdb32020a7a9f0c"
+    "bytes": 371094,
+    "sha256": "c62edec3da2fcc7e11a5ad0827dea13166bf75e85267682f18c5467c3f003682"
    },
    "cover": "covers/hecke-papers.jpg",
    "source": "https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/hecke-papers",
@@ -1595,17 +1595,122 @@
    ],
    "read": {
     "file": "books/Lindelof_Three_Papers_original_and_English.epub",
-    "bytes": 359016,
-    "sha256": "6bb33b6bdeeda6f4a47b89ed4639e472cb636e307e3deaa7045e73f1e9c81c64"
+    "bytes": 359126,
+    "sha256": "382ff30e6a8269d1242a8b30596448ed4888328d62cec103433c294a3ae23aa5"
    },
    "listen": {
     "file": "books/Lindelof_Three_Papers_English_to_listen_to.epub",
     "hours": 2,
-    "bytes": 206488,
-    "sha256": "ed119d86bbf916d1aa7c48594d938a9a47da731d909da4b4d0323a89ea6cff09"
+    "bytes": 206506,
+    "sha256": "c5a5f7902551093384dcc88bf80813da3cc0161562dfe32be34a02da5c98b938"
    },
    "cover": "covers/lindelof-papers.jpg",
    "source": "https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/lindelof-papers",
+   "hexagon": ""
+  },
+  {
+   "key": "minkowski-papers",
+   "author": "Hermann Minkowski",
+   "title": "Papers on the Geometry of Numbers and on Convex Bodies",
+   "original_title": "Zwanzig Abhandlungen, 1891–1911",
+   "years": "1891–1911",
+   "about": "What a convex body in a lattice of points says about whole numbers, and the theory of convex bodies that grew from it: twenty papers.",
+   "languages": [
+    "English",
+    "German",
+    "French"
+   ],
+   "read": {
+    "file": "books/Minkowski_Twenty_Papers_original_and_English.epub",
+    "bytes": 1724807,
+    "sha256": "2915a5bd7a59ef9e038fb785e9cca6da8a23a2fb28856fd5176c7cb64c9198ff"
+   },
+   "listen": {
+    "file": "books/Minkowski_Twenty_Papers_English_to_listen_to.epub",
+    "hours": 25,
+    "bytes": 513830,
+    "sha256": "dcba9fb017755027860156a73cabeb83c1190fc83a879abf070a02384ca3a86e"
+   },
+   "cover": "covers/minkowski-papers.jpg",
+   "source": "https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/minkowski-papers",
+   "hexagon": ""
+  },
+  {
+   "key": "schottky-papers",
+   "author": "Friedrich Schottky and Heinrich Jung",
+   "title": "Papers on Conformal Mapping, Schottky Groups and Abelian Functions",
+   "original_title": "Acht Abhandlungen, 1877–1912",
+   "years": "1877–1912",
+   "about": "Functions that come back unchanged under reflections in circles, the groups named after him, and theta functions: eight papers, the last three with Jung.",
+   "languages": [
+    "English",
+    "German"
+   ],
+   "read": {
+    "file": "books/Schottky_Jung_Eight_Papers_original_and_English.epub",
+    "bytes": 848043,
+    "sha256": "3e3df5dae8bb020d80a63e69d5024c65b5d2b7754d2f5dc4e6d374f1b8085861"
+   },
+   "listen": {
+    "file": "books/Schottky_Jung_Eight_Papers_English_to_listen_to.epub",
+    "hours": 11,
+    "bytes": 338458,
+    "sha256": "a9121fa8cfe925190c4fb900c0d319ac33e709141f56afa53fb178a4781ffe4c"
+   },
+   "cover": "covers/schottky-papers.jpg",
+   "source": "https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/schottky-papers",
+   "hexagon": ""
+  },
+  {
+   "key": "weierstrass-papers",
+   "author": "Karl Weierstrass",
+   "title": "Papers on the Theory of Functions and on Bilinear Forms",
+   "original_title": "Elf Abhandlungen, 1856–1886",
+   "years": "1856–1886",
+   "about": "A continuous function without a derivative, approximation by polynomials, elementary divisors, and the book of 1886. The paper of 1872 stands here in German, with a link to its English translation.",
+   "languages": [
+    "English",
+    "German"
+   ],
+   "read": {
+    "file": "books/Weierstrass_Eleven_Papers_original_and_English.epub",
+    "bytes": 1014799,
+    "sha256": "20d4a8afa959267ac1eaa57c45b97b7096093fbc17626c77145793b95ed6e88d"
+   },
+   "listen": {
+    "file": "books/Weierstrass_Eleven_Papers_English_to_listen_to.epub",
+    "hours": 16,
+    "bytes": 362864,
+    "sha256": "172136a48b2eff0e6eaf4e6e0bf2931a27531e47b5315dddff848365dac5bd88"
+   },
+   "cover": "covers/weierstrass-papers.jpg",
+   "source": "https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/weierstrass-papers",
+   "hexagon": ""
+  },
+  {
+   "key": "hermite-papers",
+   "author": "Charles Hermite",
+   "title": "Papers and Letters on Numbers, Forms and Functions",
+   "original_title": "Seize mémoires et lettres, 1843–1873",
+   "years": "1843–1873",
+   "about": "The letters to Jacobi on numbers, Hermitian forms, the equation of the fifth degree, and the proof that e is transcendental.",
+   "languages": [
+    "English",
+    "French"
+   ],
+   "read": {
+    "file": "books/Hermite_Sixteen_Papers_and_Letters_original_and_English.epub",
+    "bytes": 1011486,
+    "sha256": "cfa01b3f6c0382d8530d06d71df0831af2dfa532982eb42c03da54a021df8586"
+   },
+   "listen": {
+    "file": "books/Hermite_Sixteen_Papers_and_Letters_English_to_listen_to.epub",
+    "hours": 16,
+    "bytes": 309728,
+    "sha256": "9e976a620fbc341617334b190156e570a7d5e96c74912b1631e273104345980e"
+   },
+   "cover": "covers/hermite-papers.jpg",
+   "source": "https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/hermite-papers",
    "hexagon": ""
   }
  ]
