@@ -198,18 +198,44 @@
    ],
    "read": {
     "file": "books/Brahmagupta_Two_Books_of_Astronomy_Sanskrit_and_English.epub",
-    "bytes": 859713,
-    "sha256": "37b0d7b64296f4a4b84bdda6bcf88ebb2169f5529f3144874c27aaf86527dc0c"
+    "bytes": 859387,
+    "sha256": "971b2a7b08f58ef7d473ead5f3d2f9607e845f06935e45be52fa15f81ca66d64"
    },
    "listen": {
     "file": "books/Brahmagupta_Two_Books_of_Astronomy_English_to_listen_to.epub",
     "hours": 6,
-    "bytes": 194279,
-    "sha256": "2daf442becbc74f418c4893eb3342c6c9d81388a5b9907452bf51876594182a8"
+    "bytes": 194288,
+    "sha256": "8769fa37f5ba96c8d059838a3a1e09da63124cf4c20924a0385af20110045556"
    },
    "cover": "covers/brahmagupta.jpg",
    "source": "https://github.com/KokunoYumeto/brahmagupta",
    "hexagon": "2612.07900"
+  },
+  {
+   "key": "nilakantha",
+   "author": "Nīlakaṇṭha Somayāji",
+   "title": "Commentary on the Āryabhaṭīya",
+   "original_title": "आर्यभटीयभाष्यम्, early 16th century",
+   "years": "early 16th century",
+   "about": "Why every rule of Āryabhaṭa is right: figures cut apart and laid together again, a series without end, the Sines from their differences, and the circles of the planets, told in Kerala in the early sixteenth century.",
+   "languages": [
+    "English",
+    "Sanskrit"
+   ],
+   "read": {
+    "file": "books/Nilakantha_Commentary_on_the_Aryabhatiya_Sanskrit_and_English.epub",
+    "bytes": 1231457,
+    "sha256": "a43f6d69c45fb28ae640bd485ef80dc63dbdb4886e2147b60065a33d8efeebac"
+   },
+   "listen": {
+    "file": "books/Nilakantha_Commentary_on_the_Aryabhatiya_English_to_listen_to.epub",
+    "hours": 24,
+    "bytes": 513218,
+    "sha256": "b6f96f604ce3513fc920959274a4689fffbd4122347b8a1c92cba6649a11a2d9"
+   },
+   "cover": "covers/nilakantha.jpg",
+   "source": "https://github.com/KokunoYumeto/nilakantha",
+   "hexagon": ""
   },
   {
    "key": "al-khwarizmi",
@@ -1711,6 +1737,59 @@
    },
    "cover": "covers/hermite-papers.jpg",
    "source": "https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/hermite-papers",
+   "hexagon": ""
+  },
+  {
+   "key": "fricke-algebra",
+   "author": "Robert Fricke",
+   "title": "Textbook of Algebra, Volumes I to III",
+   "original_title": "Lehrbuch der Algebra, 1924–1928",
+   "years": "1924–1928",
+   "about": "The theory of equations with Galois, the equations of degree five and six, and those of degree seven with Klein’s group, solved by modular and other automorphic functions, and algebraic numbers with the class equations: three volumes in one book.",
+   "languages": [
+    "English",
+    "German"
+   ],
+   "read": {
+    "file": "books/Fricke_Algebra_original_and_English.epub",
+    "bytes": 6262928,
+    "sha256": "1f556cc00a55e2df9a90631ba3616be30418205ae6352fa4ff48912a8fab8b18"
+   },
+   "listen": {
+    "file": "books/Fricke_Algebra_English_to_listen_to.epub",
+    "hours": 94,
+    "bytes": 1312724,
+    "sha256": "f5854f8fd3fbcc54d0c9194fb5011ac599a49934b2a81b53ed798600f49e9eeb"
+   },
+   "cover": "covers/fricke-algebra.jpg",
+   "source": "https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/fricke-algebra",
+   "hexagon": ""
+  },
+  {
+   "key": "moebius-werke",
+   "author": "August Ferdinand Möbius",
+   "title": "Collected Works, Volumes I to IV",
+   "original_title": "Gesammelte Werke, 1885–1887",
+   "years": "1815–1865",
+   "about": "The barycentric calculus, the relationships of figures, the surface with one side, the statics of forces in space, and the motions of the heavens told without calculus: four volumes in one book, with 479 drawings.",
+   "languages": [
+    "English",
+    "German",
+    "Latin"
+   ],
+   "read": {
+    "file": "books/Moebius_Collected_Works_original_and_English.epub",
+    "bytes": 10579655,
+    "sha256": "ba7e44477e6abc51bcc015bb4060ed54b40b57ca703d437b0d83a9e4eaf0c72c"
+   },
+   "listen": {
+    "file": "books/Moebius_Collected_Works_English_to_listen_to.epub",
+    "hours": 118,
+    "bytes": 1640433,
+    "sha256": "b86772ebf28df527ea9b00b56ab51415b4d9b4c05517aaeff5875409f5ae6f59"
+   },
+   "cover": "covers/moebius-werke.jpg",
+   "source": "https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/moebius-werke",
    "hexagon": ""
   }
  ]
