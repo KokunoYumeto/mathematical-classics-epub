@@ -467,14 +467,14 @@
    ],
    "read": {
     "file": "books/Kummer_Papers_on_the_Theory_of_Numbers_original_and_English.epub",
-    "bytes": 2460263,
-    "sha256": "46e0ebe74b7d1a6dbb9f34ef8b5bdb09224779c133958dd304e776dfd83cbc07"
+    "bytes": 2463330,
+    "sha256": "9576419813c0347d46dfc0be56ddfe0912ccd19a11c930174560b6a5d8ae8d39"
    },
    "listen": {
     "file": "books/Kummer_Papers_on_the_Theory_of_Numbers_English_to_listen_to.epub",
     "hours": 49,
-    "bytes": 639180,
-    "sha256": "cb89b8168bafcde664be55afaa887014deb031c6d88f073cf38df90fc221e1e3"
+    "bytes": 639317,
+    "sha256": "31cbdc3c2b7107ade91dbc149e1300af23ad861efa488e5a5b10ba3d2ec18c74"
    },
    "cover": "covers/kummer.jpg",
    "source": "https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/kummer",
@@ -652,14 +652,14 @@
    ],
    "read": {
     "file": "books/Enriques_Algebraic_Surfaces_original_and_English.epub",
-    "bytes": 2318578,
-    "sha256": "ff45995712b3f0127303111d54398f3a0fc372671af268e2264718096109fc9f"
+    "bytes": 2321427,
+    "sha256": "20e463492a9d74d82c41f79bd857f282a9666ade49bb02a56c3c90f0485ec446"
    },
    "listen": {
     "file": "books/Enriques_Algebraic_Surfaces_English_to_listen_to.epub",
     "hours": 48,
-    "bytes": 1065454,
-    "sha256": "d10e002285742920eb9a0c89db617aaabed7d5417c6ad769fac30d850e8260f3"
+    "bytes": 1066310,
+    "sha256": "9883de3a261673ed0e229422bb93c6c727ab3a2806ded00d2a4e68158f17c0a7"
    },
    "cover": "covers/enriques.jpg",
    "source": "https://github.com/KokunoYumeto/enriques-superficie-algebriche",
@@ -784,14 +784,14 @@
    ],
    "read": {
     "file": "books/Bianchi_Differential_Geometry_original_and_English.epub",
-    "bytes": 3879305,
-    "sha256": "62a39ff7cc2d3b06ff80a6861f3c004d6a2d8ffa396dda0b58b8d076b52f7f0b"
+    "bytes": 3878838,
+    "sha256": "86a6e7c24b13b9a7ac3a84f8aa45bd6c2136cc6c70b7b5fedb2f9e5d42e42996"
    },
    "listen": {
     "file": "books/Bianchi_Differential_Geometry_English_to_listen_to.epub",
     "hours": 74,
-    "bytes": 901570,
-    "sha256": "99c91d8127285e15270a34d1cee56e20ed08f398f64a96e747246417dfeff953"
+    "bytes": 901754,
+    "sha256": "cc0a177f3cf667ae46da560b564534694087a8d9dd5cec15bd6f45c6922d50b0"
    },
    "cover": "covers/bianchi-lezioni.jpg",
    "source": "https://github.com/KokunoYumeto/bianchi-lezioni",
@@ -810,14 +810,14 @@
    ],
    "read": {
     "file": "books/Weber_Algebra_original_and_English.epub",
-    "bytes": 5474883,
-    "sha256": "e60d10cee84ca04f240a5fc8ed853cc6a2be63a6935f810cdf9c4f754bb81451"
+    "bytes": 5475998,
+    "sha256": "292278ffc84aa96b9ff44a2763972accf8cea60362287007da80f9c003efc9a7"
    },
    "listen": {
     "file": "books/Weber_Algebra_English_to_listen_to.epub",
     "hours": 99,
-    "bytes": 1312765,
-    "sha256": "9fdaed9ec495e969db100c3a70e170dbd7d843f0c287ebe7066bb9e5b5d3c0e4"
+    "bytes": 1312886,
+    "sha256": "278172fe7e56ea830061800dbcf07ae17eda73790e005d448ed0d6a7f3f21ae7"
    },
    "cover": "covers/weber.jpg",
    "source": "https://github.com/KokunoYumeto/weber-lehrbuch-der-algebra",
@@ -862,14 +862,14 @@
    ],
    "read": {
     "file": "books/Hecke_Algebraic_Numbers_1923_original_and_English.epub",
-    "bytes": 1220953,
-    "sha256": "c6627e544d1d8ec679d4cdf9b33362d738e3a7631a083b803efbc43e998ac7d1"
+    "bytes": 1221637,
+    "sha256": "5ce824c818a8babea7dd23487ec5c6bdbafde2bb31675a7ec8f735adbf3bf23e"
    },
    "listen": {
     "file": "books/Hecke_Algebraic_Numbers_1923_English_to_listen_to.epub",
     "hours": 14,
-    "bytes": 533636,
-    "sha256": "1f0a4ba40833da649ac6e8f653072369e04c2faaf68b1cdbf19b3110a4e8bf8c"
+    "bytes": 533794,
+    "sha256": "05911edfbaa0540a6f4aee15e3a54cf1f2fc189e66f51fcd7d6181a8172be2ab"
    },
    "cover": "covers/hecke.jpg",
    "source": "https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/hecke",
@@ -888,14 +888,14 @@
    ],
    "read": {
     "file": "books/Landau_Distribution_of_Primes_1909_original_and_English.epub",
-    "bytes": 2097472,
-    "sha256": "fcdb916cf2582cb4fb852e9ee592bf46316f6a5216124f2be3a8abd77ad5a087"
+    "bytes": 2097997,
+    "sha256": "8bd46b536d69563eb098408d5689eeaaf684bcd9c78c8043ee5a90e5d05dc5c0"
    },
    "listen": {
     "file": "books/Landau_Distribution_of_Primes_1909_English_to_listen_to.epub",
     "hours": 43,
-    "bytes": 589419,
-    "sha256": "b0050d77a90ce1691909d12cb8a9e5545724ee5639d1194e867e3482552fc31e"
+    "bytes": 589504,
+    "sha256": "d80b5d58fd42952f80a9206f3e80103a0bffb1cae06d4e19e453e6cfd236e29e"
    },
    "cover": "covers/landau-handbuch.jpg",
    "source": "https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/landau",
@@ -1098,14 +1098,14 @@
    ],
    "read": {
     "file": "books/Dirichlet_Works_I_original_and_English.epub",
-    "bytes": 3674982,
-    "sha256": "587400adca4fd7ac180857f7904ece06b807d12689dbaec7bc291e3125b1c429"
+    "bytes": 3679244,
+    "sha256": "a3c4468a45df8aa12c71a755969f5236e4142db98c4fa8c2f371974fb83cd090"
    },
    "listen": {
     "file": "books/Dirichlet_Works_I_English_to_listen_to.epub",
     "hours": 28,
-    "bytes": 417318,
-    "sha256": "a48fcad1a03a85a57cfe4327b182674126451930037bf9924d33e017554ce166"
+    "bytes": 418010,
+    "sha256": "6635c100f7e6849affe7c6ddf4b935f8c1063d47c72e125574810be7333fafdb"
    },
    "cover": "covers/dirichlet-1.jpg",
    "source": "https://github.com/KokunoYumeto/dirichlet-collected-works",
