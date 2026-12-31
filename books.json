@@ -56,6 +56,32 @@
    "hexagon": "2612.05812"
   },
   {
+   "key": "zu-chongzhi",
+   "author": "Zu Chongzhi",
+   "title": "A New Reckoning of the Heavens",
+   "original_title": "大明曆",
+   "years": "462",
+   "about": "A new astronomical system, handed to the emperor of China in 462, the attack of his favorite on it, and Zu’s answer point by point; with old reports on his life and on his value of pi, between 3.1415926 and 3.1415927.",
+   "languages": [
+    "English",
+    "Chinese"
+   ],
+   "read": {
+    "file": "books/Zu_Chongzhi_A_New_Reckoning_of_the_Heavens_Chinese_and_English.epub",
+    "bytes": 281522,
+    "sha256": "9051a61754b65cf06e23c8feec0d6d18bcec4997596c1f286075847439b41dcc"
+   },
+   "listen": {
+    "file": "books/Zu_Chongzhi_A_New_Reckoning_of_the_Heavens_English_to_listen_to.epub",
+    "hours": 3,
+    "bytes": 164946,
+    "sha256": "919fb0904afce7341c958ccc4975fcdf05bd4bf9745e6cfe5c01d0a67c675e00"
+   },
+   "cover": "covers/zu-chongzhi.jpg",
+   "source": "https://github.com/KokunoYumeto/chinese-mathematical-classics/tree/main/zu-chongzhi",
+   "hexagon": ""
+  },
+  {
    "key": "shushu",
    "author": "Qin Jiushao",
    "title": "Mathematical Treatise in Nine Sections",
@@ -186,6 +212,32 @@
    "hexagon": "2612.10992"
   },
   {
+   "key": "minggatu",
+   "author": "Minggatu",
+   "title": "Swift Methods for Circle-Division and Precise Rates",
+   "original_title": "割圜密率捷法",
+   "years": "1774",
+   "about": "A Mongol astronomer in Beijing finds the reasons for three series that had come from Europe without any, and six more of his own: arc, chord, sine and versed sine, with 28 figures.",
+   "languages": [
+    "English",
+    "Chinese"
+   ],
+   "read": {
+    "file": "books/Minggatu_Swift_Methods_for_Circle_Division_Chinese_and_English.epub",
+    "bytes": 779807,
+    "sha256": "906aaa5ba26e8ec2246cc8ace13e2808c94e02386f708f90bc5953d15f2b8db0"
+   },
+   "listen": {
+    "file": "books/Minggatu_Swift_Methods_for_Circle_Division_English_to_listen_to.epub",
+    "hours": 7,
+    "bytes": 257313,
+    "sha256": "bbc10488bed9e28143c7f11ca0d6da7e035cd605af459cd3966ca3df1f8d0b06"
+   },
+   "cover": "covers/minggatu.jpg",
+   "source": "https://github.com/KokunoYumeto/chinese-mathematical-classics/tree/main/minggatu",
+   "hexagon": ""
+  },
+  {
    "key": "brahmagupta",
    "author": "Brahmagupta",
    "title": "Two Books of Astronomy",
@@ -210,6 +262,32 @@
    "cover": "covers/brahmagupta.jpg",
    "source": "https://github.com/KokunoYumeto/brahmagupta",
    "hexagon": "2612.07900"
+  },
+  {
+   "key": "bhaskara-1",
+   "author": "Bhāskara I",
+   "title": "Commentary on the Āryabhaṭīya",
+   "original_title": "आर्यभटीयभाष्यम्",
+   "years": "629",
+   "about": "The oldest explanation of Āryabhaṭa’s verses that has come down to us: somebody objects, he answers, and then he calculates. Mathematics, the reckoning of time, and the sphere.",
+   "languages": [
+    "English",
+    "Sanskrit"
+   ],
+   "read": {
+    "file": "books/Bhaskara_I_Commentary_on_the_Aryabhatiya_Sanskrit_and_English.epub",
+    "bytes": 1158769,
+    "sha256": "fbc979844f72978579ed97892928c99c261943d50865fdfadfe9cea0ede369f3"
+   },
+   "listen": {
+    "file": "books/Bhaskara_I_Commentary_on_the_Aryabhatiya_English_to_listen_to.epub",
+    "hours": 13,
+    "bytes": 393589,
+    "sha256": "1a7eaa32d166feb0cd8d6546615089b14ad28104b96fd359700c3d7a7f620308"
+   },
+   "cover": "covers/bhaskara-1.jpg",
+   "source": "https://github.com/KokunoYumeto/bhaskara-i",
+   "hexagon": ""
   },
   {
    "key": "nilakantha",
@@ -292,6 +370,84 @@
    "cover": "covers/al-battani.jpg",
    "source": "https://github.com/KokunoYumeto/al-battani",
    "hexagon": "2612.06036"
+  },
+  {
+   "key": "al-biruni",
+   "author": "al-Bīrūnī",
+   "title": "The Canon of Masʿūd",
+   "original_title": "القانون المسعودي",
+   "years": "about 1030",
+   "about": "The whole of astronomy in eleven treatises, with the reason for every calculation: calendars, sines, the sizes and places of the earth, the sun, the moon and the planets, 516 tables and a catalog of 1,029 stars.",
+   "languages": [
+    "English",
+    "Arabic"
+   ],
+   "read": {
+    "file": "books/al-Biruni_The_Canon_of_Masud_Arabic_and_English.epub",
+    "bytes": 8326532,
+    "sha256": "e601ecf642bf9cb1155599e80ef308ae9c5bf8678a5789801ddbd4c054a50eef"
+   },
+   "listen": {
+    "file": "books/al-Biruni_The_Canon_of_Masud_English_to_listen_to.epub",
+    "hours": 35,
+    "bytes": 805396,
+    "sha256": "23e51e1522b6d6a7e2eb7a6649fca4b3f5b4fa24275093c6f1a78cd026f5e404"
+   },
+   "cover": "covers/al-biruni.jpg",
+   "source": "https://github.com/KokunoYumeto/arabic-mathematical-classics/tree/main/biruni-masudi-canon",
+   "hexagon": ""
+  },
+  {
+   "key": "al-kashi",
+   "author": "al-Kāshī",
+   "title": "The Treatise on the Circumference",
+   "original_title": "الرسالة المحيطية",
+   "years": "1424",
+   "about": "Two pi to sixteen decimals, from a polygon with 805,306,368 sides, with all 28 square roots; and decimal fractions, explained to his readers.",
+   "languages": [
+    "English",
+    "Arabic"
+   ],
+   "read": {
+    "file": "books/al-Kashi_The_Treatise_on_the_Circumference_Arabic_and_English.epub",
+    "bytes": 362262,
+    "sha256": "e28be14799ab132a04abca1a5ca68df738f70509aafe19fb3bd5e65f9c0e9a09"
+   },
+   "listen": {
+    "file": "books/al-Kashi_The_Treatise_on_the_Circumference_English_to_listen_to.epub",
+    "hours": 2,
+    "bytes": 146225,
+    "sha256": "91a71703c65710e11e6d7552cdad52c81355f71b17fa9ae76bf4ed409e7fab2a"
+   },
+   "cover": "covers/al-kashi.jpg",
+   "source": "https://github.com/KokunoYumeto/arabic-mathematical-classics/tree/main/kashi-circumference",
+   "hexagon": ""
+  },
+  {
+   "key": "bahra-hasab",
+   "author": "An Ethiopian handbook",
+   "title": "Baḥra Ḥasāb: The Sea of Reckoning",
+   "original_title": "ባሕረ ሐሳብ",
+   "years": "1463 and later",
+   "about": "The Sea of Reckoning: how to find Easter and all the fasts and feasts for any year with a few small numbers, as it was taught in Ethiopia for centuries.",
+   "languages": [
+    "English",
+    "Geʿez"
+   ],
+   "read": {
+    "file": "books/Bahra_Hasab_The_Sea_of_Reckoning_Geez_and_English.epub",
+    "bytes": 211064,
+    "sha256": "6c4e67392aa09ab26c216214d8c88f37700526918f23e098c27e608efee0ba96"
+   },
+   "listen": {
+    "file": "books/Bahra_Hasab_The_Sea_of_Reckoning_English_to_listen_to.epub",
+    "hours": 2,
+    "bytes": 109759,
+    "sha256": "4379c35bb2b95b1e149d1e5709aa6be60d0317eb1b9073cd549b5d2cc2f4c930"
+   },
+   "cover": "covers/bahra-hasab.jpg",
+   "source": "https://github.com/KokunoYumeto/bahra-hasab",
+   "hexagon": ""
   },
   {
    "key": "al-tusi",
@@ -450,7 +606,7 @@
    },
    "cover": "covers/dedekind-papers.jpg",
    "source": "https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/dedekind-papers",
-   "hexagon": ""
+   "hexagon": "2612.09948"
   },
   {
    "key": "kummer",
@@ -478,7 +634,7 @@
    },
    "cover": "covers/kummer.jpg",
    "source": "https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/kummer",
-   "hexagon": ""
+   "hexagon": "2612.10264"
   },
   {
    "key": "frobenius",
