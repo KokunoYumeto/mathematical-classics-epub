@@ -146,14 +146,14 @@
    ],
    "read": {
     "file": "books/Seki_Hatsubi_Sanpo_1674_Kanbun_and_English.epub",
-    "bytes": 360680,
-    "sha256": "2a821b3e35227ac1dbf9a0c09d5293447aebf04597237b74d9e2e342185cbbf7"
+    "bytes": 360982,
+    "sha256": "76263d9a8fc2302a8df84ec59714d27ae231025a72d496543cddf95a4dddbbe3"
    },
    "listen": {
     "file": "books/Seki_Hatsubi_Sanpo_1674_English_to_listen_to.epub",
     "hours": 1,
-    "bytes": 126907,
-    "sha256": "e4259e95adcb5f1d5ce3fb3b9858fd198a47a2e095195033da87bf9a266998d3"
+    "bytes": 126927,
+    "sha256": "72dbd0400d4989bbe3e812731673006d1a538d055376c6f65b40ef5cb0a50cea"
    },
    "cover": "covers/seki.jpg",
    "source": "https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/seki",
