@@ -16,14 +16,14 @@
    ],
    "read": {
     "file": "books/Nine_Chapters_on_the_Mathematical_Art_original_and_English.epub",
-    "bytes": 382753,
-    "sha256": "a97315244b485a3cd484d28f8eb0b6d8997378310e91347389e2b8530bbcc162"
+    "bytes": 393181,
+    "sha256": "459349f0deb3fd25b838fb586b06aebfc3f8ffbdd3223dcd9c8b200cdbcc0cde"
    },
    "listen": {
     "file": "books/Nine_Chapters_on_the_Mathematical_Art_English_to_listen_to.epub",
     "hours": 9,
-    "bytes": 214680,
-    "sha256": "f906fd331bc3b48035078dede4ece53ffd59079d81dd874de1ad9dafd29a7fda"
+    "bytes": 214797,
+    "sha256": "260916c54e30712449fb2a5ae7c7503c64e9586ac1012ff99c462b2ad00ee801"
    },
    "cover": "covers/jiuzhang.jpg",
    "source": "https://github.com/KokunoYumeto/chinese-mathematical-classics/tree/main/jiuzhang-suanshu",
@@ -42,14 +42,14 @@
    ],
    "read": {
     "file": "books/Master_Sun_Mathematical_Classic_original_and_English.epub",
-    "bytes": 171100,
-    "sha256": "8fc2844a24afc59fb24cbeabade096b7b7fe0eda44a7596e5d19bee85d64b5bd"
+    "bytes": 172736,
+    "sha256": "22ce1f53b444e298e857ca83d341efcf226af6c917e5311c4f0e5bddd2c4df85"
    },
    "listen": {
     "file": "books/Master_Sun_Mathematical_Classic_English_to_listen_to.epub",
     "hours": 1,
-    "bytes": 106883,
-    "sha256": "11c4abf32a53c57a46c31d797047389b9c9b9c6ed1f98f6157bc51afef1e8234"
+    "bytes": 107321,
+    "sha256": "b0a6a23a240f5df4a9474c2779c3c68737d2df0e6fc43203c9fd85e7a85e229a"
    },
    "cover": "covers/sunzi.jpg",
    "source": "https://github.com/KokunoYumeto/chinese-mathematical-classics/tree/main/sunzi-suanjing",
@@ -68,14 +68,14 @@
    ],
    "read": {
     "file": "books/Qin_Jiushao_Mathematical_Treatise_in_Nine_Sections_original_and_English.epub",
-    "bytes": 1164169,
-    "sha256": "732dc4b8fff3c67b1a84e20a63a8cfbcae2637f06d23a0e456ccd8409ab8d24d"
+    "bytes": 1165144,
+    "sha256": "6f426f56f02dcf95e0b2a65e8f5ef493f978a1cda775354d9c277bdc1c16cd23"
    },
    "listen": {
     "file": "books/Qin_Jiushao_Mathematical_Treatise_in_Nine_Sections_English_to_listen_to.epub",
     "hours": 14,
-    "bytes": 301574,
-    "sha256": "4614b5eb1d7d0642bbbe142874c088430a8c060dd031bf3c9b44cb6ecd2ce383"
+    "bytes": 300028,
+    "sha256": "ef147ee6b79106a2fdd95356e8f8e9c7a63b23fb819ade0c6e411478b94af0d4"
    },
    "cover": "covers/shushu.jpg",
    "source": "https://github.com/KokunoYumeto/chinese-mathematical-classics/tree/main/shushu-jiuzhang",
@@ -94,14 +94,14 @@
    ],
    "read": {
     "file": "books/Li_Ye_Sea_Mirror_of_Circle_Measurements_original_and_English.epub",
-    "bytes": 925510,
-    "sha256": "3e2471e46c6459bc934eb16fc213872049bdbe57e442f5a99611a539796fcf2a"
+    "bytes": 925935,
+    "sha256": "5c67c038bbb9fb6efc20511219f14c49c6fe8bccca1e906976c6f9eaa4b27007"
    },
    "listen": {
     "file": "books/Li_Ye_Sea_Mirror_of_Circle_Measurements_English_to_listen_to.epub",
     "hours": 10,
-    "bytes": 187711,
-    "sha256": "0cabc81c3f6e31d6822320f029a6008eb572f051d1b11a99d876d1bbf2eefbad"
+    "bytes": 187765,
+    "sha256": "8f2df9812fa432c7f3a8ff151299674f057c6f5529e81943a03b685c4676e110"
    },
    "cover": "covers/ceyuan.jpg",
    "source": "https://github.com/KokunoYumeto/chinese-mathematical-classics/tree/main/ceyuan-haijing",
@@ -120,14 +120,14 @@
    ],
    "read": {
     "file": "books/Zhu_Shijie_Introduction_to_Mathematical_Studies_original_and_English.epub",
-    "bytes": 412726,
-    "sha256": "17af8d2d1d6c0f2949087d11c83bda398063ae7888527d5ab33936e37287876a"
+    "bytes": 414012,
+    "sha256": "3b594540e88ef3b6db61b29aa6a4750183a48003b6c76bbadba392f866cf7f7f"
    },
    "listen": {
     "file": "books/Zhu_Shijie_Introduction_to_Mathematical_Studies_English_to_listen_to.epub",
     "hours": 5,
-    "bytes": 173237,
-    "sha256": "3585056f02e24f51851fc0e4477bb1e6252dbc36b2b4c7ec5ba8520224486b2e"
+    "bytes": 173213,
+    "sha256": "724929b11b2ebd3ec0e9e75cca9b08cacf6d775aa79d64ad34324476491c1a83"
    },
    "cover": "covers/qimeng.jpg",
    "source": "https://github.com/KokunoYumeto/chinese-mathematical-classics/tree/main/suanxue-qimeng",
@@ -172,14 +172,14 @@
    ],
    "read": {
     "file": "books/Choi_Seok-jeong_Gusuryak_original_and_English.epub",
-    "bytes": 618560,
-    "sha256": "c0842e8c039133e50a0618751c4a9565ba97eae0d57fa87e71ce21ef0b7aaf85"
+    "bytes": 618558,
+    "sha256": "be61584707f9730dab897670a81a6f34f17f9df81b5a7d7bde8a4f5161c8a703"
    },
    "listen": {
     "file": "books/Choi_Seok-jeong_Gusuryak_English_to_listen_to.epub",
     "hours": 6,
-    "bytes": 194456,
-    "sha256": "672490b42c8356fb4bab28555fa8ab906994683337b92d60f8aa8c9b12b0a453"
+    "bytes": 194380,
+    "sha256": "35bafe00bcb89a3758c79accae3c2ce9177b9c7ddca213848805db68bcdc29f9"
    },
    "cover": "covers/gusuryak.jpg",
    "source": "https://github.com/KokunoYumeto/gusuryak",
@@ -198,14 +198,14 @@
    ],
    "read": {
     "file": "books/Brahmagupta_Two_Books_of_Astronomy_Sanskrit_and_English.epub",
-    "bytes": 859387,
-    "sha256": "971b2a7b08f58ef7d473ead5f3d2f9607e845f06935e45be52fa15f81ca66d64"
+    "bytes": 859985,
+    "sha256": "eeb34c0d144ba4aab7876eafebd7311f5ee5c6d22c6624d89993b8c101942162"
    },
    "listen": {
     "file": "books/Brahmagupta_Two_Books_of_Astronomy_English_to_listen_to.epub",
     "hours": 6,
-    "bytes": 194288,
-    "sha256": "8769fa37f5ba96c8d059838a3a1e09da63124cf4c20924a0385af20110045556"
+    "bytes": 194287,
+    "sha256": "b6cbbd56c07650470a1e39fde6a06d7dbe53c24d409c7eece5c00cd6367acfd6"
    },
    "cover": "covers/brahmagupta.jpg",
    "source": "https://github.com/KokunoYumeto/brahmagupta",
@@ -224,14 +224,14 @@
    ],
    "read": {
     "file": "books/Nilakantha_Commentary_on_the_Aryabhatiya_Sanskrit_and_English.epub",
-    "bytes": 1231457,
-    "sha256": "a43f6d69c45fb28ae640bd485ef80dc63dbdb4886e2147b60065a33d8efeebac"
+    "bytes": 1242589,
+    "sha256": "cb6be8b03d88962eb8698a464f9bf2cb3fecc5b29cb91240d3b09f5e20569180"
    },
    "listen": {
     "file": "books/Nilakantha_Commentary_on_the_Aryabhatiya_English_to_listen_to.epub",
     "hours": 24,
-    "bytes": 513218,
-    "sha256": "b6f96f604ce3513fc920959274a4689fffbd4122347b8a1c92cba6649a11a2d9"
+    "bytes": 513818,
+    "sha256": "4b944af4c08ee16f71a9507d9ed7b2335f6aba3e28666acfe15366dd58274381"
    },
    "cover": "covers/nilakantha.jpg",
    "source": "https://github.com/KokunoYumeto/nilakantha",
