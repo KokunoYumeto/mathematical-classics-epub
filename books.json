@@ -16,14 +16,14 @@
    ],
    "read": {
     "file": "books/Nine_Chapters_on_the_Mathematical_Art_original_and_English.epub",
-    "bytes": 393181,
-    "sha256": "459349f0deb3fd25b838fb586b06aebfc3f8ffbdd3223dcd9c8b200cdbcc0cde"
+    "bytes": 396458,
+    "sha256": "a99cbcbc2b679eafb52d5f6d0351ddfe4a28bc3e9eb705192d8488f308791b42"
    },
    "listen": {
     "file": "books/Nine_Chapters_on_the_Mathematical_Art_English_to_listen_to.epub",
     "hours": 9,
-    "bytes": 214797,
-    "sha256": "260916c54e30712449fb2a5ae7c7503c64e9586ac1012ff99c462b2ad00ee801"
+    "bytes": 214808,
+    "sha256": "049a59600257cfb2849c085ff2bdfbe0f428c8b27d70dd95c7dbf1233dcdc7a6"
    },
    "cover": "covers/jiuzhang.jpg",
    "source": "https://github.com/KokunoYumeto/chinese-mathematical-classics/tree/main/jiuzhang-suanshu",
@@ -42,14 +42,14 @@
    ],
    "read": {
     "file": "books/Master_Sun_Mathematical_Classic_original_and_English.epub",
-    "bytes": 172736,
-    "sha256": "22ce1f53b444e298e857ca83d341efcf226af6c917e5311c4f0e5bddd2c4df85"
+    "bytes": 173456,
+    "sha256": "b1a0fecf84b152afc069c0dd4446a021b284c24474b761b8067fd72c7d962891"
    },
    "listen": {
     "file": "books/Master_Sun_Mathematical_Classic_English_to_listen_to.epub",
     "hours": 1,
     "bytes": 107321,
-    "sha256": "b0a6a23a240f5df4a9474c2779c3c68737d2df0e6fc43203c9fd85e7a85e229a"
+    "sha256": "df55e55dabcd2ca3cf425870924723679f864a6b64594cbae099de9507eaaaf6"
    },
    "cover": "covers/sunzi.jpg",
    "source": "https://github.com/KokunoYumeto/chinese-mathematical-classics/tree/main/sunzi-suanjing",
@@ -69,13 +69,13 @@
    "read": {
     "file": "books/Zu_Chongzhi_A_New_Reckoning_of_the_Heavens_Chinese_and_English.epub",
     "bytes": 281522,
-    "sha256": "9051a61754b65cf06e23c8feec0d6d18bcec4997596c1f286075847439b41dcc"
+    "sha256": "4007efe7babfb9b03a1b7eacf02c580c70c7293b5dda466a10da75198ef7e26f"
    },
    "listen": {
     "file": "books/Zu_Chongzhi_A_New_Reckoning_of_the_Heavens_English_to_listen_to.epub",
     "hours": 3,
     "bytes": 164946,
-    "sha256": "919fb0904afce7341c958ccc4975fcdf05bd4bf9745e6cfe5c01d0a67c675e00"
+    "sha256": "3d69251a6aedef03a50c00bb7fab695ed9447ab2ec86704011e2ca0ba6e4b93f"
    },
    "cover": "covers/zu-chongzhi.jpg",
    "source": "https://github.com/KokunoYumeto/chinese-mathematical-classics/tree/main/zu-chongzhi",
@@ -94,14 +94,14 @@
    ],
    "read": {
     "file": "books/Qin_Jiushao_Mathematical_Treatise_in_Nine_Sections_original_and_English.epub",
-    "bytes": 1165144,
-    "sha256": "6f426f56f02dcf95e0b2a65e8f5ef493f978a1cda775354d9c277bdc1c16cd23"
+    "bytes": 1165136,
+    "sha256": "82802b513a1315b9a1abbbf31fbb4b361b15dce6043e68823c496e7fa9c1ca9a"
    },
    "listen": {
     "file": "books/Qin_Jiushao_Mathematical_Treatise_in_Nine_Sections_English_to_listen_to.epub",
     "hours": 14,
-    "bytes": 300028,
-    "sha256": "ef147ee6b79106a2fdd95356e8f8e9c7a63b23fb819ade0c6e411478b94af0d4"
+    "bytes": 300025,
+    "sha256": "95cb44655c1a6047e2db34386d335bf1a6507b85657c5a26d7cad6eaa5e90f4f"
    },
    "cover": "covers/shushu.jpg",
    "source": "https://github.com/KokunoYumeto/chinese-mathematical-classics/tree/main/shushu-jiuzhang",
@@ -120,14 +120,14 @@
    ],
    "read": {
     "file": "books/Li_Ye_Sea_Mirror_of_Circle_Measurements_original_and_English.epub",
-    "bytes": 925935,
-    "sha256": "5c67c038bbb9fb6efc20511219f14c49c6fe8bccca1e906976c6f9eaa4b27007"
+    "bytes": 925915,
+    "sha256": "47970b588a7fa4ffc4b75344e1c97da0aab9dba98a6d9d594a53bd78e4462a98"
    },
    "listen": {
     "file": "books/Li_Ye_Sea_Mirror_of_Circle_Measurements_English_to_listen_to.epub",
     "hours": 10,
-    "bytes": 187765,
-    "sha256": "8f2df9812fa432c7f3a8ff151299674f057c6f5529e81943a03b685c4676e110"
+    "bytes": 187744,
+    "sha256": "858039d4bfbbebc253ad55ea1e3e3a412cb3c29910acfef5ad0e02c28f3559a8"
    },
    "cover": "covers/ceyuan.jpg",
    "source": "https://github.com/KokunoYumeto/chinese-mathematical-classics/tree/main/ceyuan-haijing",
@@ -146,14 +146,14 @@
    ],
    "read": {
     "file": "books/Zhu_Shijie_Introduction_to_Mathematical_Studies_original_and_English.epub",
-    "bytes": 414012,
-    "sha256": "3b594540e88ef3b6db61b29aa6a4750183a48003b6c76bbadba392f866cf7f7f"
+    "bytes": 414101,
+    "sha256": "8558bdc0a20532c23113e025a4866335b9357ed50756320b687a88aa759ff4d8"
    },
    "listen": {
     "file": "books/Zhu_Shijie_Introduction_to_Mathematical_Studies_English_to_listen_to.epub",
     "hours": 5,
-    "bytes": 173213,
-    "sha256": "724929b11b2ebd3ec0e9e75cca9b08cacf6d775aa79d64ad34324476491c1a83"
+    "bytes": 173288,
+    "sha256": "a37a9ee8609670a8d861a5681e634d4ec6befc7adc2cc6f59cb0b73530204404"
    },
    "cover": "covers/qimeng.jpg",
    "source": "https://github.com/KokunoYumeto/chinese-mathematical-classics/tree/main/suanxue-qimeng",
@@ -173,13 +173,13 @@
    "read": {
     "file": "books/Seki_Hatsubi_Sanpo_1674_Kanbun_and_English.epub",
     "bytes": 360982,
-    "sha256": "d3ae07a2483211c4557d81de08a02b31cdfeeca2417da8517451b7614894ddc9"
+    "sha256": "aa8337370af918655b9038f777d032286a25200f7e52ef6f3ff00267f63f0fb2"
    },
    "listen": {
     "file": "books/Seki_Hatsubi_Sanpo_1674_English_to_listen_to.epub",
     "hours": 1,
-    "bytes": 127243,
-    "sha256": "9542b9527f4852bc698a0700a485eca20dd4eb45456b42d27024d0db878933e9"
+    "bytes": 127031,
+    "sha256": "c7b1cf1bdf046b1ba3f3e8823ea421424eacce3c807fa217f1faf9a68da0c71d"
    },
    "cover": "covers/seki.jpg",
    "source": "https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/seki",
@@ -198,14 +198,14 @@
    ],
    "read": {
     "file": "books/Choi_Seok-jeong_Gusuryak_original_and_English.epub",
-    "bytes": 618558,
-    "sha256": "be61584707f9730dab897670a81a6f34f17f9df81b5a7d7bde8a4f5161c8a703"
+    "bytes": 618605,
+    "sha256": "0c3eb36a4f6ab15d375998b5a166296786aadab3d1753518f62b41822d16fc37"
    },
    "listen": {
     "file": "books/Choi_Seok-jeong_Gusuryak_English_to_listen_to.epub",
     "hours": 6,
-    "bytes": 194380,
-    "sha256": "35bafe00bcb89a3758c79accae3c2ce9177b9c7ddca213848805db68bcdc29f9"
+    "bytes": 194424,
+    "sha256": "4bfac5f458bc9e2993dae7635ee8b9cf3dbc168ae41937b8f1f315fc768320d9"
    },
    "cover": "covers/gusuryak.jpg",
    "source": "https://github.com/KokunoYumeto/gusuryak",
@@ -224,14 +224,14 @@
    ],
    "read": {
     "file": "books/Minggatu_Swift_Methods_for_Circle_Division_Chinese_and_English.epub",
-    "bytes": 779807,
-    "sha256": "906aaa5ba26e8ec2246cc8ace13e2808c94e02386f708f90bc5953d15f2b8db0"
+    "bytes": 779799,
+    "sha256": "adaf9a4be2ea7ebb0af7ca81e48a4be869e8044911f6b1b074313ff4d753edb2"
    },
    "listen": {
     "file": "books/Minggatu_Swift_Methods_for_Circle_Division_English_to_listen_to.epub",
     "hours": 7,
-    "bytes": 257313,
-    "sha256": "bbc10488bed9e28143c7f11ca0d6da7e035cd605af459cd3966ca3df1f8d0b06"
+    "bytes": 257301,
+    "sha256": "432b4278c2fc5546187f7755b44814f85e92d4314940a8ccca5ff4c149a33d59"
    },
    "cover": "covers/minggatu.jpg",
    "source": "https://github.com/KokunoYumeto/chinese-mathematical-classics/tree/main/minggatu",
@@ -250,14 +250,14 @@
    ],
    "read": {
     "file": "books/Brahmagupta_Two_Books_of_Astronomy_Sanskrit_and_English.epub",
-    "bytes": 859985,
-    "sha256": "eeb34c0d144ba4aab7876eafebd7311f5ee5c6d22c6624d89993b8c101942162"
+    "bytes": 859992,
+    "sha256": "be8dd3134d2450cb9ac7a742540922f12cdfd8b309b4f9dbc94b13ee440225bd"
    },
    "listen": {
     "file": "books/Brahmagupta_Two_Books_of_Astronomy_English_to_listen_to.epub",
     "hours": 6,
-    "bytes": 194287,
-    "sha256": "b6cbbd56c07650470a1e39fde6a06d7dbe53c24d409c7eece5c00cd6367acfd6"
+    "bytes": 194112,
+    "sha256": "66db77ffb48bb44ec4e6dcb35b41146622c0e1185f6c218cc638cbaffc8d57fc"
    },
    "cover": "covers/brahmagupta.jpg",
    "source": "https://github.com/KokunoYumeto/brahmagupta",
@@ -276,14 +276,14 @@
    ],
    "read": {
     "file": "books/Bhaskara_I_Commentary_on_the_Aryabhatiya_Sanskrit_and_English.epub",
-    "bytes": 1158769,
-    "sha256": "fbc979844f72978579ed97892928c99c261943d50865fdfadfe9cea0ede369f3"
+    "bytes": 1160365,
+    "sha256": "075d9c60b1a85261a8cd3305f9980f4a7f1a09a667338fc3e4f4b4d30c539ed5"
    },
    "listen": {
     "file": "books/Bhaskara_I_Commentary_on_the_Aryabhatiya_English_to_listen_to.epub",
     "hours": 13,
-    "bytes": 393589,
-    "sha256": "1a7eaa32d166feb0cd8d6546615089b14ad28104b96fd359700c3d7a7f620308"
+    "bytes": 393649,
+    "sha256": "450bd68cb8848de2a568d924be55f95b18b323ef3e61aef12cafe0b769af0660"
    },
    "cover": "covers/bhaskara-1.jpg",
    "source": "https://github.com/KokunoYumeto/bhaskara-i",
@@ -302,14 +302,14 @@
    ],
    "read": {
     "file": "books/Nilakantha_Commentary_on_the_Aryabhatiya_Sanskrit_and_English.epub",
-    "bytes": 1242589,
-    "sha256": "cb6be8b03d88962eb8698a464f9bf2cb3fecc5b29cb91240d3b09f5e20569180"
+    "bytes": 1245125,
+    "sha256": "47a390ddcee7db51c653278e1d1bae86828e1cf21e9714e205da20cdc3e81ef6"
    },
    "listen": {
     "file": "books/Nilakantha_Commentary_on_the_Aryabhatiya_English_to_listen_to.epub",
     "hours": 24,
-    "bytes": 513818,
-    "sha256": "4b944af4c08ee16f71a9507d9ed7b2335f6aba3e28666acfe15366dd58274381"
+    "bytes": 514305,
+    "sha256": "d31f5fc9e6feff045ccaafb0972d8575d9852b855480ff6c6699015082f4b69d"
    },
    "cover": "covers/nilakantha.jpg",
    "source": "https://github.com/KokunoYumeto/nilakantha",
@@ -330,14 +330,14 @@
    ],
    "read": {
     "file": "books/al-Khwarizmi_Arithmetic_Algebra_and_Astronomical_Tables_original_and_English.epub",
-    "bytes": 1458535,
-    "sha256": "376dd1af7b95dd5737c9db933eed8e54cecb91aa3664254e2fc82542401e245f"
+    "bytes": 1755128,
+    "sha256": "f8e4cbc9e6ded4a271e4d761ff008928e0dad628dfd9975203fe81be6897b217"
    },
    "listen": {
     "file": "books/al-Khwarizmi_Arithmetic_Algebra_and_Astronomical_Tables_English_to_listen_to.epub",
-    "hours": 20,
-    "bytes": 383460,
-    "sha256": "5d58eba1dfcef0ee9a4251da25d5c7b31ad3f184dc26bde580a901366eebac14"
+    "hours": 24,
+    "bytes": 478939,
+    "sha256": "7425ad61ede4d0e7cb87136b76a556536504edd145b25da9be8abe1c87614908"
    },
    "cover": "covers/al-khwarizmi.jpg",
    "source": "https://github.com/KokunoYumeto/al-khwarizmi-public",
@@ -358,14 +358,14 @@
    ],
    "read": {
     "file": "books/al-Battani_The_Sabian_Zij_Arabic_and_English.epub",
-    "bytes": 6347188,
-    "sha256": "7a4b07e28a4054bddb85ac4cb86503a08c9307df5cca16fe374e2617f467aa21"
+    "bytes": 6347324,
+    "sha256": "0d68a5baeffdeaa6e74d548f9d9bb7961a12d78bb55b8c08adef06ece78763dd"
    },
    "listen": {
     "file": "books/al-Battani_The_Sabian_Zij_English_to_listen_to.epub",
     "hours": 17,
-    "bytes": 339559,
-    "sha256": "8e9831a603ec90eeb1f3ee4c619e1154c63309b68eda449dd9a1613b52b17d49"
+    "bytes": 334481,
+    "sha256": "c3266429c0bd4a330c28b3d0087a22c86a549446c1cc4c64c7f2d1014e36a2f3"
    },
    "cover": "covers/al-battani.jpg",
    "source": "https://github.com/KokunoYumeto/al-battani",
@@ -384,14 +384,14 @@
    ],
    "read": {
     "file": "books/al-Biruni_The_Canon_of_Masud_Arabic_and_English.epub",
-    "bytes": 8326532,
-    "sha256": "e601ecf642bf9cb1155599e80ef308ae9c5bf8678a5789801ddbd4c054a50eef"
+    "bytes": 8328037,
+    "sha256": "75ad9986376ab3f45839584cd314bdb6fd1624beecea8134c09167bae4574cc1"
    },
    "listen": {
     "file": "books/al-Biruni_The_Canon_of_Masud_English_to_listen_to.epub",
     "hours": 35,
-    "bytes": 805396,
-    "sha256": "23e51e1522b6d6a7e2eb7a6649fca4b3f5b4fa24275093c6f1a78cd026f5e404"
+    "bytes": 805801,
+    "sha256": "48dea722999851a36e3a4688cdae81411263dfd8fa20a77725a3350ef72792d7"
    },
    "cover": "covers/al-biruni.jpg",
    "source": "https://github.com/KokunoYumeto/arabic-mathematical-classics/tree/main/biruni-masudi-canon",
@@ -410,14 +410,14 @@
    ],
    "read": {
     "file": "books/al-Kashi_The_Treatise_on_the_Circumference_Arabic_and_English.epub",
-    "bytes": 362262,
-    "sha256": "e28be14799ab132a04abca1a5ca68df738f70509aafe19fb3bd5e65f9c0e9a09"
+    "bytes": 362263,
+    "sha256": "72816f83679fe69885d24b176caa1b82eea58abcca38952e06527f9ab6175111"
    },
    "listen": {
     "file": "books/al-Kashi_The_Treatise_on_the_Circumference_English_to_listen_to.epub",
     "hours": 2,
     "bytes": 146225,
-    "sha256": "91a71703c65710e11e6d7552cdad52c81355f71b17fa9ae76bf4ed409e7fab2a"
+    "sha256": "8fdff03945b928eeed36374be711773f9d5c689a33fb4cec5d6391e4bdc2d854"
    },
    "cover": "covers/al-kashi.jpg",
    "source": "https://github.com/KokunoYumeto/arabic-mathematical-classics/tree/main/kashi-circumference",
@@ -437,13 +437,13 @@
    "read": {
     "file": "books/Bahra_Hasab_The_Sea_of_Reckoning_Geez_and_English.epub",
     "bytes": 211064,
-    "sha256": "6c4e67392aa09ab26c216214d8c88f37700526918f23e098c27e608efee0ba96"
+    "sha256": "b4d56a61e7f5bc2e312639b2af18d7112a9a3048d3ae7df9641b87ea0b12b2d8"
    },
    "listen": {
     "file": "books/Bahra_Hasab_The_Sea_of_Reckoning_English_to_listen_to.epub",
     "hours": 2,
     "bytes": 109759,
-    "sha256": "4379c35bb2b95b1e149d1e5709aa6be60d0317eb1b9073cd549b5d2cc2f4c930"
+    "sha256": "5e8263d505d20fcd102185f62295ad10b44d47ed4452854ed554cfb2d9c6a19a"
    },
    "cover": "covers/bahra-hasab.jpg",
    "source": "https://github.com/KokunoYumeto/bahra-hasab",
@@ -462,14 +462,14 @@
    ],
    "read": {
     "file": "books/al-Tusi_On_the_Cutting_Figure_Arabic_and_English.epub",
-    "bytes": 3198324,
-    "sha256": "3004d13ffe9e05150176bae0b269fb7427f4855758306e66e378b515aa2c5804"
+    "bytes": 3198314,
+    "sha256": "78e3538ff5e82e3d12e93ec648e5130f6f8d6c753091e5f223e1dfcfc25b7315"
    },
    "listen": {
     "file": "books/al-Tusi_On_the_Cutting_Figure_English_to_listen_to.epub",
-    "hours": 7,
-    "bytes": 184138,
-    "sha256": "e4752a92bfd1baffa5060f46a59ea9a9dce4814ea1af7f6e7ea49615c971d5f6"
+    "hours": 6,
+    "bytes": 167772,
+    "sha256": "fe0b836198c2334bab3ba590859c675777247fb563b447d97d9e606b932ccfb4"
    },
    "cover": "covers/al-tusi.jpg",
    "source": "https://github.com/KokunoYumeto/arabic-mathematical-classics",
@@ -488,14 +488,14 @@
    ],
    "read": {
     "file": "books/Dedekind_Continuity_and_Numbers_original_and_English.epub",
-    "bytes": 421000,
-    "sha256": "a6a23cca8e131974b821979bdff4c610b2878af21afa003409e130ecadeecca3"
+    "bytes": 420997,
+    "sha256": "ea9c409fa54fe7fb99ec7b6b3d59802b97f48a13ffd7c7cd182add6fdaee6cec"
    },
    "listen": {
     "file": "books/Dedekind_Continuity_and_Numbers_English_to_listen_to.epub",
     "hours": 4,
-    "bytes": 210222,
-    "sha256": "d4d49ad572d81257ff8c289b80d1dd7fc873462ec403501ba7bbe5a058870fda"
+    "bytes": 210101,
+    "sha256": "4bf638d6fe9afb74ba8b2f849058e7cd9f6a8eb77b8798dc9a9f9f6ef0549911"
    },
    "cover": "covers/dedekind-booklets.jpg",
    "source": "https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/dedekind",
@@ -516,14 +516,14 @@
    ],
    "read": {
     "file": "books/Cantor_Papers_1867-1899_original_and_English.epub",
-    "bytes": 1438293,
-    "sha256": "fdf0dcaba8c311de4f24b599add96c3cffcc2219bbbec124b7c8ca3c27adaacb"
+    "bytes": 1438150,
+    "sha256": "ea88060c14a126f563bc3540e4b5e43369ee20b69ed66bc3c125907f11716ace"
    },
    "listen": {
     "file": "books/Cantor_Papers_1867-1899_English_to_listen_to.epub",
     "hours": 23,
-    "bytes": 428913,
-    "sha256": "4e5271d24408e1943c01e670ea04edb207e26fa9de91df4421881d6b76ed8b73"
+    "bytes": 428033,
+    "sha256": "bbf483a9c6b95bbef7215d66dabdc232d003d247af9aa6b1d9f96d1ffb8f2d03"
    },
    "cover": "covers/cantor.jpg",
    "source": "https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/cantor",
@@ -542,14 +542,14 @@
    ],
    "read": {
     "file": "books/Galois_Works_and_Manuscripts_original_and_English.epub",
-    "bytes": 671617,
-    "sha256": "cf27e91329481afda6b54ca5b93f6ac8327f45a3af7b1314882a13882db414a6"
+    "bytes": 671657,
+    "sha256": "25d63aa19e97651054eed21149830e31c480cf8a932bbf5b321e7589a0b1f1e4"
    },
    "listen": {
     "file": "books/Galois_Works_and_Manuscripts_English_to_listen_to.epub",
     "hours": 4,
-    "bytes": 187981,
-    "sha256": "fab16801e9a643e6bdfec7210416baae185c577378b4469ac0f320529b4cc4b1"
+    "bytes": 188030,
+    "sha256": "22b4b15555506c59e32f5816bafe7a69620acdb76023f76b5853155c3aaf7ad5"
    },
    "cover": "covers/galois.jpg",
    "source": "https://github.com/KokunoYumeto/evariste-galois-en",
@@ -569,14 +569,14 @@
    ],
    "read": {
     "file": "books/Dedekind_Ideals_Fields_Modules_1863-1905_original_and_English.epub",
-    "bytes": 2785582,
-    "sha256": "d7c7805c69fd35a82c6fbfc9082c486d1653e01c46d3a8d76191febffe74387d"
+    "bytes": 2785006,
+    "sha256": "1ad193c736ce9ebd24af96954973c291379c13e0339faa9189bc4143e1adeb4a"
    },
    "listen": {
     "file": "books/Dedekind_Ideals_Fields_Modules_1863-1905_English_to_listen_to.epub",
     "hours": 55,
-    "bytes": 762853,
-    "sha256": "57fe6b486e7b7b44bdc50712a4e66d98a3445234433409439fb69a960907297e"
+    "bytes": 762434,
+    "sha256": "aa5535c1516d08c64d5e8570766d698d248f283273651493af89a6830c8e3d2c"
    },
    "cover": "covers/dedekind-ideals.jpg",
    "source": "https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/dedekind-ideals",
@@ -595,14 +595,14 @@
    ],
    "read": {
     "file": "books/Dedekind_Papers_and_Reviews_1852-1912_original_and_English.epub",
-    "bytes": 606814,
-    "sha256": "0c48fd0b13d851e3fb6c43b48c1f08e3a4c35771293b0b3e1fcd6f83a580ba3f"
+    "bytes": 606979,
+    "sha256": "010ffe4eb86ce98516555df612f4b1ed7400434717795bd6fd3f580dbefe9247"
    },
    "listen": {
     "file": "books/Dedekind_Papers_and_Reviews_1852-1912_English_to_listen_to.epub",
     "hours": 9,
-    "bytes": 211999,
-    "sha256": "e2766eb664aff546df00a6af6ec0a1001a9764b20d6593f3c703bdf3d1d6bcb0"
+    "bytes": 212116,
+    "sha256": "57d6cc34985cdabff5beed2148ed05cc2862ab9e529744f713baf2e576c66cd3"
    },
    "cover": "covers/dedekind-papers.jpg",
    "source": "https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/dedekind-papers",
@@ -623,14 +623,14 @@
    ],
    "read": {
     "file": "books/Kummer_Papers_on_the_Theory_of_Numbers_original_and_English.epub",
-    "bytes": 2463330,
-    "sha256": "9576419813c0347d46dfc0be56ddfe0912ccd19a11c930174560b6a5d8ae8d39"
+    "bytes": 2463812,
+    "sha256": "716ab80a4ce5509600a8c76bd4bcdc0ae8c7dc12591ba869942ab61fb0a2c2a0"
    },
    "listen": {
     "file": "books/Kummer_Papers_on_the_Theory_of_Numbers_English_to_listen_to.epub",
     "hours": 49,
-    "bytes": 639317,
-    "sha256": "31cbdc3c2b7107ade91dbc149e1300af23ad861efa488e5a5b10ba3d2ec18c74"
+    "bytes": 639336,
+    "sha256": "7ef06a3cf5af4b740d1e2dd54000412b40734c535adb8ee19522002439290123"
    },
    "cover": "covers/kummer.jpg",
    "source": "https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/kummer",
@@ -650,14 +650,14 @@
    ],
    "read": {
     "file": "books/Frobenius_Mathematical_Papers_1871-1917_original_and_English.epub",
-    "bytes": 5930381,
-    "sha256": "9eb15f64defb4801fbed043462623327d9f5e523ac2428f8afdbd6cfacb7a8f9"
+    "bytes": 5930962,
+    "sha256": "88efa2a56ec85ec5ca04678798bf7349baaf695a23b1628f6a2e79bef31c755a"
    },
    "listen": {
     "file": "books/Frobenius_Mathematical_Papers_1871-1917_English_to_listen_to.epub",
     "hours": 129,
-    "bytes": 1451265,
-    "sha256": "ba3a425a33860d85e605db45980674efd71590fb72ca5a7eb36454c5f3a1258b"
+    "bytes": 1452273,
+    "sha256": "caa32ead899dc3e5fa08580a8e9cb0fbea190e1a98f742d1ed4cc267a40f1415"
    },
    "cover": "covers/frobenius.jpg",
    "source": "https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/frobenius",
@@ -676,14 +676,14 @@
    ],
    "read": {
     "file": "books/Klein_Fricke_Elliptic_Modular_Functions_original_and_English.epub",
-    "bytes": 15364510,
-    "sha256": "9ba4dad964f41194457e9e40657bcdbeedba4f8ccd797c83a44ca4be5bdcf7be"
+    "bytes": 15363854,
+    "sha256": "4df14fc42c8c3cfcf3394fc5919875d4af49466140af3681d9d40ba4aa1136f3"
    },
    "listen": {
     "file": "books/Klein_Fricke_Elliptic_Modular_Functions_English_to_listen_to.epub",
     "hours": 76,
-    "bytes": 1476259,
-    "sha256": "1716a9b480e5074cef1842cb688dac9eac23ee9879f4cc674905fc97fe178410"
+    "bytes": 1475660,
+    "sha256": "c5cae6a8c4e618c0a368858d4e95391989817021d8d5db85b59fa14718acb01f"
    },
    "cover": "covers/klein-fricke.jpg",
    "source": "https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/klein-fricke",
@@ -702,14 +702,14 @@
    ],
    "read": {
     "file": "books/Steinitz_Mathematical_Papers_original_and_English.epub",
-    "bytes": 2408567,
-    "sha256": "d2a886d50c6ad24e36479a8f7ddb1f44b259239653927fcbe251305ae8ec9a63"
+    "bytes": 2407754,
+    "sha256": "ab5ef44deb06ab3da6b5b75db8ea833b6bceb1b2ae4f2ea4f36e7768a744fa08"
    },
    "listen": {
     "file": "books/Steinitz_Mathematical_Papers_English_to_listen_to.epub",
     "hours": 43,
-    "bytes": 670437,
-    "sha256": "bf54dc2103106b7649d907bf66ee4be449d9bd9547538293d26b5a9f28aaf881"
+    "bytes": 669787,
+    "sha256": "222da26b0771215a3ac49ffaa2b2ff8b6ac8d6da435ca246e4e5ed73d1cc23f5"
    },
    "cover": "covers/steinitz.jpg",
    "source": "https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/steinitz",
@@ -730,14 +730,14 @@
    ],
    "read": {
     "file": "books/Eisenstein_Mathematical_Papers_original_and_English.epub",
-    "bytes": 2452747,
-    "sha256": "f5ccca0b20f54932cc92eb384d882931bfeb08a08415c5bb8032046eaa659101"
+    "bytes": 2452790,
+    "sha256": "afbce108ae5547c97c8c2ff6000df3eba36c9a856dbe5ebc739abb38a6882f27"
    },
    "listen": {
     "file": "books/Eisenstein_Mathematical_Papers_English_to_listen_to.epub",
     "hours": 44,
-    "bytes": 614600,
-    "sha256": "2e0c7754cb748118095c567699107e0d6a569d071476c5bd94f29700211edcd8"
+    "bytes": 614767,
+    "sha256": "2293b63855fcd08f46c3cb6fa9a1645d004fbc39f889ec35e86cdc54b26332b9"
    },
    "cover": "covers/eisenstein.jpg",
    "source": "https://github.com/KokunoYumeto/eisenstein-mathematical-papers",
@@ -756,14 +756,14 @@
    ],
    "read": {
     "file": "books/Abel_Complete_Works_original_and_English.epub",
-    "bytes": 2412864,
-    "sha256": "864a95abad95f62a8500ecf82354cdf63f533b5c44bc524723ae03ed71663874"
+    "bytes": 2414272,
+    "sha256": "3ce2418acc08bd8d8e198c13f92b7b93550eb0c766320e0c4097e391c366954e"
    },
    "listen": {
     "file": "books/Abel_Complete_Works_English_to_listen_to.epub",
-    "hours": 56,
-    "bytes": 620357,
-    "sha256": "dd42304c832e5afbf487c1e9bf2da8f884ff01e3b1a51dfcc00659fc90626808"
+    "hours": 57,
+    "bytes": 621416,
+    "sha256": "e0a118ca2dc8764ab89ba1069d9b40f94ce49f7879833f708447d47b2e56b834"
    },
    "cover": "covers/abel.jpg",
    "source": "https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/abel",
@@ -782,14 +782,14 @@
    ],
    "read": {
     "file": "books/Hausdorff_Set_Theory_1914_original_and_English.epub",
-    "bytes": 1780589,
-    "sha256": "de70ad4a58e112554cbff0812ea13300d16b849b421f3c2bed72cc28a32dc785"
+    "bytes": 1780666,
+    "sha256": "0ab5c34a8adfa7c965435494ac2b5af2250482cb408b9f4942ee656807be0eb3"
    },
    "listen": {
     "file": "books/Hausdorff_Set_Theory_1914_English_to_listen_to.epub",
     "hours": 26,
-    "bytes": 504097,
-    "sha256": "97faa2c4cd0713b1f56db627dccf02a71bca7678f038418e9284c8592bf087e2"
+    "bytes": 504176,
+    "sha256": "895509043daa04255840016b4aeb675ffb8c02eeedc289a2ba1486b6ae8e1db9"
    },
    "cover": "covers/hausdorff.jpg",
    "source": "https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/hausdorff",
@@ -808,14 +808,14 @@
    ],
    "read": {
     "file": "books/Enriques_Algebraic_Surfaces_original_and_English.epub",
-    "bytes": 2321427,
-    "sha256": "20e463492a9d74d82c41f79bd857f282a9666ade49bb02a56c3c90f0485ec446"
+    "bytes": 2321005,
+    "sha256": "56962cde506419b898e84eb2650c2abe455671b389f603ca76845b304eb7f479"
    },
    "listen": {
     "file": "books/Enriques_Algebraic_Surfaces_English_to_listen_to.epub",
     "hours": 48,
-    "bytes": 1066310,
-    "sha256": "9883de3a261673ed0e229422bb93c6c727ab3a2806ded00d2a4e68158f17c0a7"
+    "bytes": 1066042,
+    "sha256": "2f3ca0e0fa196c4cc2ddadd252760e13e1df3883827970ce39faaecd367510a5"
    },
    "cover": "covers/enriques.jpg",
    "source": "https://github.com/KokunoYumeto/enriques-superficie-algebriche",
@@ -836,14 +836,14 @@
    ],
    "read": {
     "file": "books/Riemann_Works_original_and_English.epub",
-    "bytes": 2353519,
-    "sha256": "dbb4687e11b8650b4325c288ee569ee03d0c65b1a31defcfc106f034bdcad533"
+    "bytes": 2353955,
+    "sha256": "c216e33c488f9fe734f136a538d2f7d1eb88db1d059259fa70b59823b66acd0b"
    },
    "listen": {
     "file": "books/Riemann_Works_English_to_listen_to.epub",
     "hours": 37,
-    "bytes": 669258,
-    "sha256": "c342bf94e5695322033291b17b1d1a7383de6b3af350ed8b83768a1e0624bc83"
+    "bytes": 669719,
+    "sha256": "188afd2ccedf988f246dfd11d80139dc02dfdf4c830ce1820963e4dcb0f60319"
    },
    "cover": "covers/riemann.jpg",
    "source": "https://github.com/KokunoYumeto/riemann-collected-works",
@@ -862,14 +862,14 @@
    ],
    "read": {
     "file": "books/Noether_Papers_original_and_English.epub",
-    "bytes": 1605549,
-    "sha256": "c7b8b1660c19d1b706e898f3413b9b111b4bd32cbf681f7737312eff6580cbcb"
+    "bytes": 1605146,
+    "sha256": "b4940f49ce7331b54d27acc194e61da670a30c0a5c0811a6f01c0e97e39c2f17"
    },
    "listen": {
     "file": "books/Noether_Papers_English_to_listen_to.epub",
     "hours": 30,
-    "bytes": 469775,
-    "sha256": "55d30dfb0431b71e1d0b42bfeff6489a64e6f040be98d71c6cde2832b18f8446"
+    "bytes": 469513,
+    "sha256": "72e65a7278ef6d1a3247bd89833a8164e752108ef6197842eb94e271522f4e09"
    },
    "cover": "covers/noether.jpg",
    "source": "https://github.com/KokunoYumeto/emmy-noether",
@@ -888,14 +888,14 @@
    ],
    "read": {
     "file": "books/Kneser_Calculus_of_Variations_original_and_English.epub",
-    "bytes": 1116734,
-    "sha256": "5e095cebb949e86ccb839a16df773248a2b89fd97121e3872c40a00ea8693e22"
+    "bytes": 1116991,
+    "sha256": "5dcc1ecaa65366b4a2324731687fd9961d161b7db43de042b98fe452e2b72091"
    },
    "listen": {
     "file": "books/Kneser_Calculus_of_Variations_English_to_listen_to.epub",
     "hours": 16,
-    "bytes": 349603,
-    "sha256": "a648c64908ab9aaee2419fb47cc78d87a71a9d1da306470ee2336565dd3e087e"
+    "bytes": 349852,
+    "sha256": "222164af30e1823779d983a06347bcb061da6aecc8235d3175a2809383494386"
    },
    "cover": "covers/kneser.jpg",
    "source": "https://github.com/KokunoYumeto/kneser-lehrbuch-der-variationsrechnung",
@@ -914,14 +914,14 @@
    ],
    "read": {
     "file": "books/Bianchi_Continuous_Groups_original_and_English.epub",
-    "bytes": 1695996,
-    "sha256": "c3bde304d0aba723446311b91071dc32e1d96835501ccf889586a7b83c4b1fb7"
+    "bytes": 1695885,
+    "sha256": "990ddf190bcc2656f65dba2d58d230d93b0feeee523329cee7cd690e67e0550f"
    },
    "listen": {
     "file": "books/Bianchi_Continuous_Groups_English_to_listen_to.epub",
     "hours": 22,
-    "bytes": 509956,
-    "sha256": "527cde2c3fab6933827b6a17d7f0e2983cbefcac293c81c35a4c414a51f64aa8"
+    "bytes": 509764,
+    "sha256": "3b5970cafeca7e5a7a7afaa58bac11b9d8e0ee19d8b35001cfb3a19f2ad378ba"
    },
    "cover": "covers/bianchi-gruppi.jpg",
    "source": "https://github.com/KokunoYumeto/bianchi-lezioni",
@@ -940,14 +940,14 @@
    ],
    "read": {
     "file": "books/Bianchi_Differential_Geometry_original_and_English.epub",
-    "bytes": 3878838,
-    "sha256": "86a6e7c24b13b9a7ac3a84f8aa45bd6c2136cc6c70b7b5fedb2f9e5d42e42996"
+    "bytes": 3923912,
+    "sha256": "b9a0bb803d2f597704eb73ee5330d36dafff32e16a05998399632c71c2f066b4"
    },
    "listen": {
     "file": "books/Bianchi_Differential_Geometry_English_to_listen_to.epub",
-    "hours": 74,
-    "bytes": 901754,
-    "sha256": "cc0a177f3cf667ae46da560b564534694087a8d9dd5cec15bd6f45c6922d50b0"
+    "hours": 73,
+    "bytes": 900668,
+    "sha256": "36cb3afe0bfac5cf69b95d17d717ab8c33e8f8db8858a6772d5894e7a1335cc6"
    },
    "cover": "covers/bianchi-lezioni.jpg",
    "source": "https://github.com/KokunoYumeto/bianchi-lezioni",
@@ -966,14 +966,14 @@
    ],
    "read": {
     "file": "books/Weber_Algebra_original_and_English.epub",
-    "bytes": 5475998,
-    "sha256": "292278ffc84aa96b9ff44a2763972accf8cea60362287007da80f9c003efc9a7"
+    "bytes": 5475886,
+    "sha256": "c343d12ee225d1e06b50384aa1132cb776d11bb8194d54f3489a97af69e47b06"
    },
    "listen": {
     "file": "books/Weber_Algebra_English_to_listen_to.epub",
     "hours": 99,
-    "bytes": 1312886,
-    "sha256": "278172fe7e56ea830061800dbcf07ae17eda73790e005d448ed0d6a7f3f21ae7"
+    "bytes": 1312631,
+    "sha256": "f6bb1ce1eb70489b9a778a3aa07d780732c75e0beaae154a5ee80da51ff26ae1"
    },
    "cover": "covers/weber.jpg",
    "source": "https://github.com/KokunoYumeto/weber-lehrbuch-der-algebra",
@@ -992,14 +992,14 @@
    ],
    "read": {
     "file": "books/Hensel_Number_Theory_1913_original_and_English.epub",
-    "bytes": 1270337,
-    "sha256": "3a910a046438251acf641139a172eb76051102b40f6e710e1c12bc38c6eb7717"
+    "bytes": 1269719,
+    "sha256": "409dfa53634c9381e8e605ac3ff3b2ecacc06362df42a794938eb2c89c7918f2"
    },
    "listen": {
     "file": "books/Hensel_Number_Theory_1913_English_to_listen_to.epub",
     "hours": 16,
-    "bytes": 570012,
-    "sha256": "72c4449cdd675aa6081df861b86efd593d431840d25da33c6d5df130df6c2db5"
+    "bytes": 569519,
+    "sha256": "b26c4bd711e7bca10489fd67b44b96cd5524f1e08f499d7fc49b609524724756"
    },
    "cover": "covers/hensel.jpg",
    "source": "https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/hensel",
@@ -1018,14 +1018,14 @@
    ],
    "read": {
     "file": "books/Hecke_Algebraic_Numbers_1923_original_and_English.epub",
-    "bytes": 1221637,
-    "sha256": "5ce824c818a8babea7dd23487ec5c6bdbafde2bb31675a7ec8f735adbf3bf23e"
+    "bytes": 1221835,
+    "sha256": "d660adebbebb51b72f3d863d308df9e9419b98c6ae18c32a914f52f28c1d0087"
    },
    "listen": {
     "file": "books/Hecke_Algebraic_Numbers_1923_English_to_listen_to.epub",
     "hours": 14,
-    "bytes": 533794,
-    "sha256": "05911edfbaa0540a6f4aee15e3a54cf1f2fc189e66f51fcd7d6181a8172be2ab"
+    "bytes": 533872,
+    "sha256": "733743f3951544f6a6cbb26e882362a264c5e240f9343cd71164d7861292c6fe"
    },
    "cover": "covers/hecke.jpg",
    "source": "https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/hecke",
@@ -1044,14 +1044,14 @@
    ],
    "read": {
     "file": "books/Landau_Distribution_of_Primes_1909_original_and_English.epub",
-    "bytes": 2097997,
-    "sha256": "8bd46b536d69563eb098408d5689eeaaf684bcd9c78c8043ee5a90e5d05dc5c0"
+    "bytes": 2098853,
+    "sha256": "7f9e941a1e488a2dfd8c8f828d907fb01ac3bdc94c1af15d3bb29342f0ea9ccb"
    },
    "listen": {
     "file": "books/Landau_Distribution_of_Primes_1909_English_to_listen_to.epub",
     "hours": 43,
-    "bytes": 589504,
-    "sha256": "d80b5d58fd42952f80a9206f3e80103a0bffb1cae06d4e19e453e6cfd236e29e"
+    "bytes": 589971,
+    "sha256": "796b09c3fcc0aa03c6e2e282bd30469cfc2224a0f1e2b7991db32cc59c189456"
    },
    "cover": "covers/landau-handbuch.jpg",
    "source": "https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/landau",
@@ -1070,14 +1070,14 @@
    ],
    "read": {
     "file": "books/Landau_Algebraic_Numbers_1918_original_and_English.epub",
-    "bytes": 693436,
-    "sha256": "0ef116350e97f22d9a9d67927b1700af58b5d1628c869fd4e7f40bc5a8f4580f"
+    "bytes": 693514,
+    "sha256": "7533a3bbe10bced577629f7224428aaf61325b0118466f18bd901db9857ee6d2"
    },
    "listen": {
     "file": "books/Landau_Algebraic_Numbers_1918_English_to_listen_to.epub",
     "hours": 9,
-    "bytes": 267099,
-    "sha256": "b6aca3487f26f30d100655a8c799c5d8ac0424042f880c4baf1d6511b5330966"
+    "bytes": 267155,
+    "sha256": "836275975522edd0852cdf3130b35570240dae8dab8434a19c5d1210ad59dba4"
    },
    "cover": "covers/landau-einfuehrung.jpg",
    "source": "https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/landau-einfuehrung",
@@ -1096,14 +1096,14 @@
    ],
    "read": {
     "file": "books/Minkowski_Geometry_of_Numbers_1910_original_and_English.epub",
-    "bytes": 950206,
-    "sha256": "05e4b9fd8ad183bbac87cd2004fe4d1fc6bb00d918aec82dd84b55c4a84cb889"
+    "bytes": 950258,
+    "sha256": "0fad75996e587cb8bef3f00f6e097833dd012fdc2de41d1fa106543c85665974"
    },
    "listen": {
     "file": "books/Minkowski_Geometry_of_Numbers_1910_English_to_listen_to.epub",
     "hours": 15,
-    "bytes": 297772,
-    "sha256": "531e5527d16f75e6243981ef0ce4508c7d2842b91344c3d6caffe3c55cae6889"
+    "bytes": 297868,
+    "sha256": "2eb93b625c2b13d8f8bea7a9b0e291b085b0c18894f670d0c249e845059a56e2"
    },
    "cover": "covers/minkowski-geometrie.jpg",
    "source": "https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/minkowski-geometrie",
@@ -1122,14 +1122,14 @@
    ],
    "read": {
     "file": "books/Minkowski_Diophantine_Approximation_1907_original_and_English.epub",
-    "bytes": 2135366,
-    "sha256": "b9e55f80b7852461f853e2aee07a134b2d931708664a99ba913fd1c4b871a120"
+    "bytes": 2135375,
+    "sha256": "5a58cfe0c02ac6aab131923e7e2fe095096568d43e691215f035284737a5f948"
    },
    "listen": {
     "file": "books/Minkowski_Diophantine_Approximation_1907_English_to_listen_to.epub",
     "hours": 12,
-    "bytes": 403321,
-    "sha256": "10f791750123132c715bcfb45eca821d10749074409930ba7c70a25cf851b430"
+    "bytes": 403293,
+    "sha256": "69ae5bf6d304c2d733fa192abad8ad9ffcd81970867d0cd4e9c6e6ba53ffd79d"
    },
    "cover": "covers/minkowski-approximationen.jpg",
    "source": "https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/minkowski-approximationen",
@@ -1148,14 +1148,14 @@
    ],
    "read": {
     "file": "books/Hermite_Applications_of_Elliptic_Functions_original_and_English.epub",
-    "bytes": 660396,
-    "sha256": "5f538ffd0667e07441a6512d649a08d6fdcba38f07340ea0ac34495e397feb3f"
+    "bytes": 660747,
+    "sha256": "9926c5e022d9eabbb029f00345dd8ce7e8b8f508a2e39e1cb1de77e05d307c63"
    },
    "listen": {
     "file": "books/Hermite_Applications_of_Elliptic_Functions_English_to_listen_to.epub",
     "hours": 9,
-    "bytes": 227051,
-    "sha256": "ad1dd25221f0468f378274ebbb958dd9c95ca7778331aa520065924d723eea7e"
+    "bytes": 227354,
+    "sha256": "03c7b0927d3ab45495cc17ccca316dc3aef4679131d4d7e9a12f5d8f06c83868"
    },
    "cover": "covers/hermite.jpg",
    "source": "https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/hermite",
@@ -1174,14 +1174,14 @@
    ],
    "read": {
     "file": "books/Lindelof_Calculus_of_Residues_1905_original_and_English.epub",
-    "bytes": 602836,
-    "sha256": "2b94492ee5a127727e014dde6bb2414995c7c7335f84f45a9b26a230a02b20a1"
+    "bytes": 602938,
+    "sha256": "981700600cdeb933ff3d5494e65240090d5f8a705fa6fd38ebb19461dce15b99"
    },
    "listen": {
     "file": "books/Lindelof_Calculus_of_Residues_1905_English_to_listen_to.epub",
     "hours": 7,
-    "bytes": 243648,
-    "sha256": "a31ca39807cf062778985d8647cf066c0238b475e2ec7616c41bfd2e36608270"
+    "bytes": 243729,
+    "sha256": "00c7e9e32f70c83aa620276821f42c2ad15b005625e134d5d05b44e2907678c1"
    },
    "cover": "covers/lindelof.jpg",
    "source": "https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/lindelof",
@@ -1200,14 +1200,14 @@
    ],
    "read": {
     "file": "books/Schottky_Abelian_Functions_of_Three_Variables_original_and_English.epub",
-    "bytes": 751579,
-    "sha256": "d0534173398b80c661e172c4e79d177fe9db5d668e88261dd772e2656f344e15"
+    "bytes": 751307,
+    "sha256": "98c51b62a993a038d5e4f5c3890f5feea3d38c3cc6067b091c7788bb6c561edb"
    },
    "listen": {
     "file": "books/Schottky_Abelian_Functions_of_Three_Variables_English_to_listen_to.epub",
     "hours": 12,
-    "bytes": 260702,
-    "sha256": "1896d630830bf4e69c05f4f5200b1a054836b4ef9e079d9133412f490324b4d9"
+    "bytes": 260591,
+    "sha256": "e50f4c0400dd3e4c73655a8eaeca24c55348d117c8d52044afae44a48a099aa9"
    },
    "cover": "covers/schottky.jpg",
    "source": "https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/schottky",
@@ -1226,14 +1226,14 @@
    ],
    "read": {
     "file": "books/Weierstrass_Abelian_Functions_original_and_English.epub",
-    "bytes": 628234,
-    "sha256": "6b26b52236ce2bffeeb53a699bf4625af9059a0f74dd2467fc3bf1ef242d8ed2"
+    "bytes": 628322,
+    "sha256": "831b324f65391a43c8d0e769b42103a530f6d66453e05c66a6df35779323390e"
    },
    "listen": {
     "file": "books/Weierstrass_Abelian_Functions_English_to_listen_to.epub",
     "hours": 9,
-    "bytes": 223750,
-    "sha256": "ac973453f05ff52e5cdc7836bf8b3b1d0c1ec5c26d0925890683ca9bbc6f3e46"
+    "bytes": 223806,
+    "sha256": "e62191bfa8a227d11aa76e74caf85dd0ee6976db0733a09df0923d39d1ccb2e8"
    },
    "cover": "covers/weierstrass.jpg",
    "source": "https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/weierstrass",
@@ -1254,14 +1254,14 @@
    ],
    "read": {
     "file": "books/Dirichlet_Works_I_original_and_English.epub",
-    "bytes": 3679244,
-    "sha256": "a3c4468a45df8aa12c71a755969f5236e4142db98c4fa8c2f371974fb83cd090"
+    "bytes": 3689158,
+    "sha256": "e14ddf11b0ea0573b767e14de35df27dbdc7d372ba5751e772d2e50befc8d77d"
    },
    "listen": {
     "file": "books/Dirichlet_Works_I_English_to_listen_to.epub",
     "hours": 28,
-    "bytes": 418010,
-    "sha256": "6635c100f7e6849affe7c6ddf4b935f8c1063d47c72e125574810be7333fafdb"
+    "bytes": 418425,
+    "sha256": "513e231bfd1866d6f16c602dfa2ee64debc1c16ee307f17f63e4d233919b0ca8"
    },
    "cover": "covers/dirichlet-1.jpg",
    "source": "https://github.com/KokunoYumeto/dirichlet-collected-works",
@@ -1282,14 +1282,14 @@
    ],
    "read": {
     "file": "books/Dirichlet_Works_II_original_and_English.epub",
-    "bytes": 1019660,
-    "sha256": "663ec6855673d3efb3cfa3bc1c4fe42e037a3e971ac3293aca584179fd7ae951"
+    "bytes": 1019668,
+    "sha256": "f03d23bf35957c75ebf26f543946dd9a4da6958366e44f89cf29cb1d5851db7b"
    },
    "listen": {
     "file": "books/Dirichlet_Works_II_English_to_listen_to.epub",
     "hours": 15,
-    "bytes": 330519,
-    "sha256": "5456bf41e27f9646486f84f8c39a8bdc19d488892224ee05baa31810b88f4d34"
+    "bytes": 330524,
+    "sha256": "283a98a19c06407ff41b6508b76409e3826d146cb3b3d8ba2c49bba9e9b822e2"
    },
    "cover": "covers/dirichlet-2.jpg",
    "source": "https://github.com/KokunoYumeto/dirichlet-collected-works",
@@ -1309,14 +1309,14 @@
    ],
    "read": {
     "file": "books/Kronecker_Arithmetic_Theory_of_Algebraic_Quantities_original_and_English.epub",
-    "bytes": 769786,
-    "sha256": "938ddb1ee130b7558e8d2efee71286c3e43cbeebb1fab8d90cdc772705d6fb09"
+    "bytes": 769600,
+    "sha256": "900abcb23da11a69c0d37109ed089ffefd09545b9eca4e0ba5bb2fa4fae9adb0"
    },
    "listen": {
     "file": "books/Kronecker_Arithmetic_Theory_of_Algebraic_Quantities_English_to_listen_to.epub",
     "hours": 10,
-    "bytes": 335659,
-    "sha256": "1d98f5f831ff103cd1ea13a188084e63413fc5939e06523c56369985f7a375f1"
+    "bytes": 335491,
+    "sha256": "ed549a3d19aeda0ef2d6f43e0d7770b3ea0cc951209e07a04fbab1e2c3f63880"
    },
    "cover": "covers/kronecker.jpg",
    "source": "https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/kronecker",
@@ -1335,14 +1335,14 @@
    ],
    "read": {
     "file": "books/Clebsch_Gordan_Theory_of_Abelian_Functions_original_and_English.epub",
-    "bytes": 1026091,
-    "sha256": "9bb433a7c8194971991c2b013a770dfcb487c9a15110402ca8c6a785509e53c5"
+    "bytes": 1026147,
+    "sha256": "503f17a4284308d3a6e3bee1e3bf40e25156fa021bb2176854d3323e29957f68"
    },
    "listen": {
     "file": "books/Clebsch_Gordan_Theory_of_Abelian_Functions_English_to_listen_to.epub",
     "hours": 18,
-    "bytes": 381092,
-    "sha256": "288483717e210ce7544c41835bb4b0b8390f35a9255507a3474f2bf48839bf50"
+    "bytes": 381213,
+    "sha256": "b3d02ce3dd37c9bc87ab97fe70a0ef84180c4dd3fe55af6524d36647c121c5fd"
    },
    "cover": "covers/clebsch-gordan.jpg",
    "source": "https://github.com/KokunoYumeto/paul-gordan",
@@ -1362,14 +1362,14 @@
    ],
    "read": {
     "file": "books/Gordan_Three_Short_Works_original_and_English.epub",
-    "bytes": 631625,
-    "sha256": "123066a042b268d1b1da44d55d6c20b7bda4c2dde4dbf3769c5850cbeb153f03"
+    "bytes": 631718,
+    "sha256": "3a0d7fedecff699b2b09377c408f644b7b5238812ac4adf575afad924ae28b10"
    },
    "listen": {
     "file": "books/Gordan_Three_Short_Works_English_to_listen_to.epub",
     "hours": 7,
-    "bytes": 324519,
-    "sha256": "eb5044cc3abcca25a486bdae38341dc01dd71b2218d0bd89955aff8b894482c1"
+    "bytes": 324643,
+    "sha256": "2a823aa8dba704861a7ba188879dc6807a7f10f67e3d5f5621e732497c534777"
    },
    "cover": "covers/gordan-short.jpg",
    "source": "https://github.com/KokunoYumeto/paul-gordan",
@@ -1388,14 +1388,14 @@
    ],
    "read": {
     "file": "books/Gordan_Lectures_on_Invariant_Theory_I_original_and_English.epub",
-    "bytes": 714531,
-    "sha256": "c967ac2cb2e8e08dd13e402661c39f9dbeb98a2b1299d0729db6335fd3fcbf89"
+    "bytes": 714271,
+    "sha256": "cd98dc9e5cc0e1de62297c6b49d53a2b1fc18fbf62a515f19e3969c80bca6895"
    },
    "listen": {
     "file": "books/Gordan_Lectures_on_Invariant_Theory_I_English_to_listen_to.epub",
     "hours": 15,
-    "bytes": 228607,
-    "sha256": "aa5906434649ae028b3464460b88c2f4e05f3b65e591ac65f7c6a8bcc4366383"
+    "bytes": 228451,
+    "sha256": "f31dfab3e2567fe07b1d02dfb814686024fca856f6a4a1735d0f670527f90dbd"
    },
    "cover": "covers/gordan-1.jpg",
    "source": "https://github.com/KokunoYumeto/paul-gordan",
@@ -1414,14 +1414,14 @@
    ],
    "read": {
     "file": "books/Gordan_Lectures_on_Invariant_Theory_II_original_and_English.epub",
-    "bytes": 1386407,
-    "sha256": "6fa5ce486ee26a8d3f082faf58a1cab80facea7b82f91fc948495d0fe2f1f949"
+    "bytes": 1386189,
+    "sha256": "2b94abc1676aff8707b227d0662fff2bdf856585ff881c66a21f2b37d72ba373"
    },
    "listen": {
     "file": "books/Gordan_Lectures_on_Invariant_Theory_II_English_to_listen_to.epub",
     "hours": 26,
-    "bytes": 500700,
-    "sha256": "687b3a56958a5e62045ed717b3b6ebf0b05e8d27a76b1438f4ecec4dadabe8c7"
+    "bytes": 500564,
+    "sha256": "9f17a2397ff34fa5c022c01ce381580ac6a48b6918eefeaa6f26a55428827519"
    },
    "cover": "covers/gordan-2.jpg",
    "source": "https://github.com/KokunoYumeto/paul-gordan",
@@ -1440,14 +1440,14 @@
    ],
    "read": {
     "file": "books/Lie_Engel_Theory_of_Transformation_Groups_II_original_and_English.epub",
-    "bytes": 1596031,
-    "sha256": "2ef4c98879e183d770fc895d064e52c1d3d129896942e6b2a44981d155fc3953"
+    "bytes": 1595753,
+    "sha256": "a8de09c2f9277fbecd40c1922a2ba763dd63bb986dd76cab8f7d7ea8c01a41b1"
    },
    "listen": {
     "file": "books/Lie_Engel_Theory_of_Transformation_Groups_II_English_to_listen_to.epub",
     "hours": 32,
-    "bytes": 426759,
-    "sha256": "f26e282758feb256060f020bfba186d2d4c547a0f1d7a87c0f22a8c1b9e6bc07"
+    "bytes": 426563,
+    "sha256": "11fa6ddc7bdf52f927f55bcc06c5c8b67bec09e62f1a5beb5a539b32186859f9"
    },
    "cover": "covers/lie-engel-2.jpg",
    "source": "https://github.com/KokunoYumeto/lie-engel-transformationsgruppen",
@@ -1466,14 +1466,14 @@
    ],
    "read": {
     "file": "books/Lie_Engel_Theory_of_Transformation_Groups_III_original_and_English.epub",
-    "bytes": 2215582,
-    "sha256": "a0671696a1d38b58a6a244598182dfb7fae3d58e96a5b21efbe282b18c99bc00"
+    "bytes": 2215315,
+    "sha256": "a96d66a0dfe5baa4264f21385dd47223025e0ac50ab35bd316e400525ee0b28a"
    },
    "listen": {
     "file": "books/Lie_Engel_Theory_of_Transformation_Groups_III_English_to_listen_to.epub",
     "hours": 43,
-    "bytes": 639092,
-    "sha256": "aef70f3abce1af26b78272e0e746e5f943943863f29fd8ad3d0165dc62213914"
+    "bytes": 638864,
+    "sha256": "e142ec3d91c7a1a413e2927977ebb0731ce1a183f90017ede10992050d43d10d"
    },
    "cover": "covers/lie-engel-3.jpg",
    "source": "https://github.com/KokunoYumeto/lie-engel-transformationsgruppen",
@@ -1492,14 +1492,14 @@
    ],
    "read": {
     "file": "books/Picard_Treatise_on_Analysis_I_original_and_English.epub",
-    "bytes": 1302809,
-    "sha256": "6b7ed51939d11e6cca1c66e23dbbdec82426aca6891d36c74881d476ebce9f11"
+    "bytes": 1302925,
+    "sha256": "0b0f6ddb15ebad439397bf6fcf6515bbb1023676de2ac83c25d8637143df8d8b"
    },
    "listen": {
     "file": "books/Picard_Treatise_on_Analysis_I_English_to_listen_to.epub",
     "hours": 18,
-    "bytes": 366512,
-    "sha256": "385987a65834c64d579fe103575eb8958e16bcaf2afc99c75b947505a35a0516"
+    "bytes": 366570,
+    "sha256": "c2fb3f49103948fc728bc1745a13eb858146686c6834450c535c0b9e1bb7be5c"
    },
    "cover": "covers/picard-1.jpg",
    "source": "https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/picard",
@@ -1518,14 +1518,14 @@
    ],
    "read": {
     "file": "books/Poincare_Works_I_original_and_English.epub",
-    "bytes": 1890032,
-    "sha256": "a3e6b53da595cde5ed348b3dc769f0af566a27653bb714aea26f2bd59b0b61a2"
+    "bytes": 1889910,
+    "sha256": "0f0d1838d70e6faf2e89297df135c38280d934a879bc706d9ff8a7a6ddd203f6"
    },
    "listen": {
     "file": "books/Poincare_Works_I_English_to_listen_to.epub",
     "hours": 21,
-    "bytes": 409464,
-    "sha256": "f794a0f61b71a931d331fa5187ae512b491f12df0011898b827113f9aca4777c"
+    "bytes": 409348,
+    "sha256": "cb492363398c040bdc393c35f5f1180baaefc963056d5f9bd70892d2a76c7f5b"
    },
    "cover": "covers/poincare-1.jpg",
    "source": "https://github.com/KokunoYumeto/poincare-oeuvres-tome-1",
@@ -1543,14 +1543,14 @@
    ],
    "read": {
     "file": "books/Gibbs_Scientific_Papers_1906.epub",
-    "bytes": 2636452,
-    "sha256": "8dfb8fff41af050ada7103018c43f4409f0c5971d7784acf21293c456a9c4c82"
+    "bytes": 2636364,
+    "sha256": "9ac03cc607f4eb4badfb64df00eafa82fd6744681d4f7ec85a1f0a4262c239f6"
    },
    "listen": {
     "file": "books/Gibbs_Scientific_Papers_1906_English_to_listen_to.epub",
     "hours": 41,
-    "bytes": 650572,
-    "sha256": "dfee80242c1ca0edf95bd01197b0bf8884a8c0391a3b7debab611a6b2474ad83"
+    "bytes": 650533,
+    "sha256": "d1c98a760d59ae1989f144b703a4a20a54e1fd90ed13bb6e4561a1f76f2d0ad4"
    },
    "cover": "covers/gibbs.jpg",
    "source": "https://github.com/KokunoYumeto/gibbs-scientific-papers",
@@ -1568,14 +1568,14 @@
    ],
    "read": {
     "file": "books/Maxwell_Treatise_on_Electricity_and_Magnetism_1873.epub",
-    "bytes": 8585874,
-    "sha256": "5658529ec77aade179fb8950d2f47e0df53f8eb4fc74a11f76d017312579d4af"
+    "bytes": 8585906,
+    "sha256": "b47f830b1b62168571eea619770c83798f914830e6d0a680f117a91f58585179"
    },
    "listen": {
     "file": "books/Maxwell_Treatise_on_Electricity_and_Magnetism_1873_English_to_listen_to.epub",
     "hours": 41,
-    "bytes": 741528,
-    "sha256": "eb7961569969c23dfeeb04924b117e585eb19565d5c4cb148b417c8c70d48335"
+    "bytes": 741607,
+    "sha256": "9f8ef0702039a5014f89535b1d3ce0959865306a36cacf37e3e09d2295eb419e"
    },
    "cover": "covers/maxwell.jpg",
    "source": "https://github.com/KokunoYumeto/maxwell-treatise-electricity-magnetism",
@@ -1593,14 +1593,14 @@
    ],
    "read": {
     "file": "books/Mikami_Mathematics_in_China_and_Japan_1913.epub",
-    "bytes": 4205507,
-    "sha256": "7db34601f41ef5e519dc919b59b83856207f4e510929c367a88a4f78e18de6d3"
+    "bytes": 4205629,
+    "sha256": "6d17b06605a3d44478fbb33dafcefc1a2d5d9b1799b38a577cdc2701a9662c04"
    },
    "listen": {
     "file": "books/Mikami_Mathematics_in_China_and_Japan_1913_English_to_listen_to.epub",
-    "hours": 21,
-    "bytes": 498484,
-    "sha256": "93f421431a281862dc7c742f49b2ebec4b1414cfb5b28586d0259df9f874a78e"
+    "hours": 17,
+    "bytes": 423736,
+    "sha256": "e557bfa96b9791b37e2cd0326e22105012a4bd16529586816ea4251351a16f36"
    },
    "cover": "covers/mikami.jpg",
    "source": "https://github.com/KokunoYumeto/mikami-development-of-mathematics-in-china-and-japan",
@@ -1621,14 +1621,14 @@
    ],
    "read": {
     "file": "books/Steiner_Collected_Works_original_and_English.epub",
-    "bytes": 6511734,
-    "sha256": "6cb048e0ef5c28f5048f53c925808180b18ae6582b80037a2becc64f13bdf361"
+    "bytes": 6538417,
+    "sha256": "68ebcf2e0029e7f97bd042dbaea85d9c229c0fd9f1b6d6ecacb31fa2bb125b30"
    },
    "listen": {
     "file": "books/Steiner_Collected_Works_English_to_listen_to.epub",
     "hours": 57,
-    "bytes": 848946,
-    "sha256": "fe3a78be37b9edab6c18720ffb9b51651dc22cd509ead4e1ba7aecf3cdf81210"
+    "bytes": 849035,
+    "sha256": "4d4ca45bb5b7cb9be897e44b72cec57c7725161daef7df1c54105ccaf12f391a"
    },
    "cover": "covers/steiner.jpg",
    "source": "https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/steiner-werke",
@@ -1647,14 +1647,14 @@
    ],
    "read": {
     "file": "books/Poincare_Seven_Papers_original_and_English.epub",
-    "bytes": 1528979,
-    "sha256": "d0a7f5b4d8f9a2213d91836e0f291cba6426666652ecc1beae799e5edcecec31"
+    "bytes": 1530974,
+    "sha256": "70ae1760569fda97c461a87ee1cffc00d6e7ae8ca9d574f79281337995064458"
    },
    "listen": {
     "file": "books/Poincare_Seven_Papers_English_to_listen_to.epub",
     "hours": 16,
-    "bytes": 472282,
-    "sha256": "3b26dac0868f9488e8c1a4e06f9fe91dd82d964205cf1335969777ef656ac0b4"
+    "bytes": 472386,
+    "sha256": "671317e47a806a842c8c91653ea605708e62d2c1563ef9fbbe236b6210add8bc"
    },
    "cover": "covers/poincare-papers.jpg",
    "source": "https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/poincare-papers",
@@ -1673,14 +1673,14 @@
    ],
    "read": {
     "file": "books/Hensel_p-adic_Numbers_original_and_English.epub",
-    "bytes": 1491563,
-    "sha256": "13d13b27d711bdc04a514ca5855708e3d2c51c91cd5fb203c1f0006e579fc344"
+    "bytes": 1491753,
+    "sha256": "3d03a0cf90fca3355f3ff7859b1a79ad056d982400af2bdca36e795d69479d5d"
    },
    "listen": {
     "file": "books/Hensel_p-adic_Numbers_English_to_listen_to.epub",
-    "hours": 25,
-    "bytes": 505079,
-    "sha256": "17c9022896541fd81eba1414554f16493c805ab698009fe5b5a40fa80c835a23"
+    "hours": 24,
+    "bytes": 504367,
+    "sha256": "425f2bc6bb881b069a7f88a850a6946a3bfd6cdab5d74aa47584761d3aeaf619"
    },
    "cover": "covers/hensel-papers.jpg",
    "source": "https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/hensel-papers",
@@ -1699,14 +1699,14 @@
    ],
    "read": {
     "file": "books/Hecke_Zeta_Functions_and_Modular_Forms_original_and_English.epub",
-    "bytes": 930618,
-    "sha256": "d0a19713969077607673abfe68ad6e7bd191b9e8a155b2b885445d7af15f7a1a"
+    "bytes": 931350,
+    "sha256": "90872d1e01db973b04737993becf6172e4c3a63907f5bbe3846d3b9fc93de168"
    },
    "listen": {
     "file": "books/Hecke_Zeta_Functions_and_Modular_Forms_English_to_listen_to.epub",
     "hours": 11,
-    "bytes": 371094,
-    "sha256": "c62edec3da2fcc7e11a5ad0827dea13166bf75e85267682f18c5467c3f003682"
+    "bytes": 371124,
+    "sha256": "298824cd6237fec95a87c9f093d61622fad4a93486bf84abf0a0a15b6b3abbc2"
    },
    "cover": "covers/hecke-papers.jpg",
    "source": "https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/hecke-papers",
@@ -1725,14 +1725,14 @@
    ],
    "read": {
     "file": "books/Floquet_Periodic_Coefficients_original_and_English.epub",
-    "bytes": 533109,
-    "sha256": "147a5bbc4dc36ccb8f812aa7226b93f72e3b4ad28d43bf07ffdd6a227ac795fd"
+    "bytes": 534889,
+    "sha256": "64e0d1191a74b6acb0c558bb4d407aceabc982ab3b496536fb90df0584999a84"
    },
    "listen": {
     "file": "books/Floquet_Periodic_Coefficients_English_to_listen_to.epub",
     "hours": 5,
-    "bytes": 281032,
-    "sha256": "a971d95f4a02a4a3d73a956172539508d4af192a26514c8296ee0f9c28e74aa9"
+    "bytes": 281040,
+    "sha256": "b4e4d111065ab0b893864d5e3778d1d0cd179622bbc0a8bc671cdeeda6073ea4"
    },
    "cover": "covers/floquet-papers.jpg",
    "source": "https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/floquet-papers",
@@ -1751,14 +1751,14 @@
    ],
    "read": {
     "file": "books/Landau_Four_Papers_original_and_English.epub",
-    "bytes": 338330,
-    "sha256": "99c9eb14b16d33f1fc1c5b9d6516bf7a54657fb4e95424e141efc1c1dd9047de"
+    "bytes": 338400,
+    "sha256": "084474422ec56b6dbb055fcdeb7e7923d743f057d23c43c2827685dcaa5f9f90"
    },
    "listen": {
     "file": "books/Landau_Four_Papers_English_to_listen_to.epub",
     "hours": 4,
-    "bytes": 144045,
-    "sha256": "068d244c97991772bf35316614cf429025bb8dcd9472e970f9fd28d3836b663a"
+    "bytes": 144072,
+    "sha256": "fd526b7f3c68c43ca3d0328efa465da82657f83c926ab85666961782e9d0651e"
    },
    "cover": "covers/landau-papers.jpg",
    "source": "https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/landau-papers",
@@ -1777,14 +1777,14 @@
    ],
    "read": {
     "file": "books/Lindelof_Three_Papers_original_and_English.epub",
-    "bytes": 359126,
-    "sha256": "382ff30e6a8269d1242a8b30596448ed4888328d62cec103433c294a3ae23aa5"
+    "bytes": 360003,
+    "sha256": "f54c416e25c7209b98482c507133cea61705ed679cdef74dbb5c9d899cc35b05"
    },
    "listen": {
     "file": "books/Lindelof_Three_Papers_English_to_listen_to.epub",
     "hours": 2,
-    "bytes": 206506,
-    "sha256": "c5a5f7902551093384dcc88bf80813da3cc0161562dfe32be34a02da5c98b938"
+    "bytes": 206501,
+    "sha256": "1b9d770e4417b255cf842d14de0da9baf985d8ec95778203227f2d7c789dbd02"
    },
    "cover": "covers/lindelof-papers.jpg",
    "source": "https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/lindelof-papers",
@@ -1804,18 +1804,18 @@
    ],
    "read": {
     "file": "books/Minkowski_Twenty_Papers_original_and_English.epub",
-    "bytes": 1726454,
-    "sha256": "2a35811d5ce2ea2c07a7b33972aea9708dd608e82acbfec172e7772e3f7f0a0e"
+    "bytes": 1809336,
+    "sha256": "2d7a984be8fd057b039c99c76d958d3c91eb4d5cd230ee1a93d127292b5b9af7"
    },
    "listen": {
     "file": "books/Minkowski_Twenty_Papers_English_to_listen_to.epub",
     "hours": 25,
-    "bytes": 514101,
-    "sha256": "776b23a44f9a752ec76d49f629c8c21e79bea913b6330e62d47be781d534deec"
+    "bytes": 516728,
+    "sha256": "55c4227b239301284b767caab26c2d7d2d352083089b3afc60fd5a2831e6ce0c"
    },
    "cover": "covers/minkowski-papers.jpg",
    "source": "https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/minkowski-papers",
-   "hexagon": ""
+   "hexagon": "2612.11796"
   },
   {
    "key": "schottky-papers",
@@ -1830,14 +1830,14 @@
    ],
    "read": {
     "file": "books/Schottky_Jung_Eight_Papers_original_and_English.epub",
-    "bytes": 848029,
-    "sha256": "f0e20152cc875dbb13e9794c48038c986cab0547dc180727d0daacb817600ff7"
+    "bytes": 848576,
+    "sha256": "d1a41a0a5d1e52bec2a4b6fcc22e2b0e72289f1e05d8f485df27b23fbf135495"
    },
    "listen": {
     "file": "books/Schottky_Jung_Eight_Papers_English_to_listen_to.epub",
     "hours": 11,
-    "bytes": 338458,
-    "sha256": "b63e2ea403e90ff32d5f5b7a3f6e92b86f3ab1ea383f7b0db2240d97c58d8026"
+    "bytes": 338430,
+    "sha256": "e0cb723da86ffdf093b10260dac7110fa17b933201b58c72abc7f343edf2fbda"
    },
    "cover": "covers/schottky-papers.jpg",
    "source": "https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/schottky-papers",
@@ -1856,14 +1856,14 @@
    ],
    "read": {
     "file": "books/Weierstrass_Eleven_Papers_original_and_English.epub",
-    "bytes": 1014795,
-    "sha256": "daf08230f4ff9fb9f289fd147d104ed45c806a5c21fc5c2850bd91a4cd2c8b28"
+    "bytes": 1016964,
+    "sha256": "0b316dd87f5551593875bf45881cef32c8cd24c49e2d35d5d98a2d459ff35e20"
    },
    "listen": {
     "file": "books/Weierstrass_Eleven_Papers_English_to_listen_to.epub",
     "hours": 16,
-    "bytes": 362864,
-    "sha256": "172136a48b2eff0e6eaf4e6e0bf2931a27531e47b5315dddff848365dac5bd88"
+    "bytes": 362887,
+    "sha256": "605c84b939cf83c9c4b3fa646ed2e5538971b989282706cedcf9b5ed934c36cc"
    },
    "cover": "covers/weierstrass-papers.jpg",
    "source": "https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/weierstrass-papers",
@@ -1882,14 +1882,14 @@
    ],
    "read": {
     "file": "books/Hermite_Sixteen_Papers_and_Letters_original_and_English.epub",
-    "bytes": 1011392,
-    "sha256": "c6ccae99f30e060ebf10a6eb6cc79283c4cc6cebf94de2f67e5f18ccaa2f962f"
+    "bytes": 1012108,
+    "sha256": "c307fca743cbdbf279a57091423d523907cb7c93dceb4acb34c61c703915f909"
    },
    "listen": {
     "file": "books/Hermite_Sixteen_Papers_and_Letters_English_to_listen_to.epub",
     "hours": 16,
-    "bytes": 309728,
-    "sha256": "9e976a620fbc341617334b190156e570a7d5e96c74912b1631e273104345980e"
+    "bytes": 309746,
+    "sha256": "86a8106ce3ec8ef3f7682097bb6d38383669245681063b81e98f109f61e904c7"
    },
    "cover": "covers/hermite-papers.jpg",
    "source": "https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/hermite-papers",
@@ -1908,14 +1908,14 @@
    ],
    "read": {
     "file": "books/Fricke_Algebra_original_and_English.epub",
-    "bytes": 6262928,
-    "sha256": "1f556cc00a55e2df9a90631ba3616be30418205ae6352fa4ff48912a8fab8b18"
+    "bytes": 6262733,
+    "sha256": "502880789e78382fde92dac0e357bb6a0410b89b6838de3a10eaa7ae6b112b1c"
    },
    "listen": {
     "file": "books/Fricke_Algebra_English_to_listen_to.epub",
     "hours": 94,
-    "bytes": 1312724,
-    "sha256": "f5854f8fd3fbcc54d0c9194fb5011ac599a49934b2a81b53ed798600f49e9eeb"
+    "bytes": 1312521,
+    "sha256": "2d07ae73459c631b260e1b3d320f0201a9985fd260f3115e1bbb0499df1ef3b9"
    },
    "cover": "covers/fricke-algebra.jpg",
    "source": "https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/fricke-algebra",
@@ -1935,18 +1935,121 @@
    ],
    "read": {
     "file": "books/Moebius_Collected_Works_original_and_English.epub",
-    "bytes": 10579655,
-    "sha256": "ba7e44477e6abc51bcc015bb4060ed54b40b57ca703d437b0d83a9e4eaf0c72c"
+    "bytes": 10591700,
+    "sha256": "3d4ecca51565ecc28ad63a4d3e7c15c83e582f71c7782206b5129242aeeddf5e"
    },
    "listen": {
     "file": "books/Moebius_Collected_Works_English_to_listen_to.epub",
-    "hours": 118,
-    "bytes": 1640433,
-    "sha256": "b86772ebf28df527ea9b00b56ab51415b4d9b4c05517aaeff5875409f5ae6f59"
+    "hours": 119,
+    "bytes": 1641931,
+    "sha256": "8bd4be88aa2335f14ded2e9a758868d0bb304937633c3bc1828032b7210af19f"
    },
    "cover": "covers/moebius-werke.jpg",
    "source": "https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/moebius-werke",
    "hexagon": ""
+  },
+  {
+   "key": "sylvester-1",
+   "author": "James Joseph Sylvester",
+   "title": "Collected Mathematical Papers, Volume I",
+   "original_title": "1837–1853",
+   "years": "1837–1853",
+   "about": "The first volume of his papers: elimination, invariants, the law of inertia.",
+   "languages": [
+    "English"
+   ],
+   "read": {
+    "file": "books/Sylvester_Papers_1_original_and_English.epub",
+    "bytes": 1249456,
+    "sha256": "53a8b9553cbcfaf4deafd37f87b8f48606501aa11f09e3e57aa7958d44c2724f"
+   },
+   "listen": {
+    "file": "books/Sylvester_Papers_1_English_to_listen_to.epub",
+    "hours": 39,
+    "bytes": 644129,
+    "sha256": "f34f2724cbdc84b03caf5e2aab5e3b78dca871520de5b2aa6a01a5c118171c72"
+   },
+   "cover": "covers/sylvester-1.jpg",
+   "source": "https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/sylvester",
+   "hexagon": "2612.10139"
+  },
+  {
+   "key": "sylvester-2",
+   "author": "James Joseph Sylvester",
+   "title": "Collected Mathematical Papers, Volume II",
+   "original_title": "1854–1873",
+   "years": "1854–1873",
+   "about": "The second volume: partitions, the theory of equations, and the lectures on them.",
+   "languages": [
+    "English",
+    "French"
+   ],
+   "read": {
+    "file": "books/Sylvester_Papers_2_original_and_English.epub",
+    "bytes": 2247916,
+    "sha256": "8f9934687c6c15318a1e9d8d9ca0f5c072783595dc40655f77b76e2e962ae94c"
+   },
+   "listen": {
+    "file": "books/Sylvester_Papers_2_English_to_listen_to.epub",
+    "hours": 44,
+    "bytes": 807481,
+    "sha256": "ab966e512c250d79764575867b32925a876b297465eb6f0727f3a814ba9cb18b"
+   },
+   "cover": "covers/sylvester-2.jpg",
+   "source": "https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/sylvester",
+   "hexagon": "2612.10139"
+  },
+  {
+   "key": "sylvester-3",
+   "author": "James Joseph Sylvester",
+   "title": "Collected Mathematical Papers, Volume III",
+   "original_title": "1870–1883",
+   "years": "1870–1883",
+   "about": "The third volume: linkages, invariants and their trees, and the years in Baltimore.",
+   "languages": [
+    "English",
+    "French"
+   ],
+   "read": {
+    "file": "books/Sylvester_Papers_3_original_and_English.epub",
+    "bytes": 1936580,
+    "sha256": "d64450adcf10eced96db19e19905e3e1d79579ef21bf9c8746e8ea92e65ae653"
+   },
+   "listen": {
+    "file": "books/Sylvester_Papers_3_English_to_listen_to.epub",
+    "hours": 44,
+    "bytes": 745816,
+    "sha256": "1f5671e62a6d7c1d248efc1152cab9c4ecce911c81ebfb044dfa9c89243e42af"
+   },
+   "cover": "covers/sylvester-3.jpg",
+   "source": "https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/sylvester",
+   "hexagon": "2612.10139"
+  },
+  {
+   "key": "sylvester-4",
+   "author": "James Joseph Sylvester",
+   "title": "Collected Mathematical Papers, Volume IV",
+   "original_title": "1882–1897",
+   "years": "1882–1897",
+   "about": "The fourth volume: universal algebra, matrices, reciprocants, and prime numbers.",
+   "languages": [
+    "English",
+    "French"
+   ],
+   "read": {
+    "file": "books/Sylvester_Papers_4_original_and_English.epub",
+    "bytes": 2239361,
+    "sha256": "d96391790cb77b82d3fcbb6046b59c5999d2ba7a736bc94179a0fdd3e46de27e"
+   },
+   "listen": {
+    "file": "books/Sylvester_Papers_4_English_to_listen_to.epub",
+    "hours": 48,
+    "bytes": 772016,
+    "sha256": "ab39709f9a9e56b9804c053b8bf661538fde4bad08c6dbc5a5c790d4838c4aa5"
+   },
+   "cover": "covers/sylvester-4.jpg",
+   "source": "https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/sylvester",
+   "hexagon": "2612.10139"
   }
  ]
 }
