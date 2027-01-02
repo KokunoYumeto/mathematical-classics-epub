@@ -276,14 +276,14 @@
    ],
    "read": {
     "file": "books/Bhaskara_I_Commentary_on_the_Aryabhatiya_Sanskrit_and_English.epub",
-    "bytes": 1160365,
-    "sha256": "075d9c60b1a85261a8cd3305f9980f4a7f1a09a667338fc3e4f4b4d30c539ed5"
+    "bytes": 1161778,
+    "sha256": "029fce4b834f6e496ea97dca57ebf7e32a58919d71b69a359fd4bc260ce7bca2"
    },
    "listen": {
     "file": "books/Bhaskara_I_Commentary_on_the_Aryabhatiya_English_to_listen_to.epub",
     "hours": 13,
-    "bytes": 393649,
-    "sha256": "450bd68cb8848de2a568d924be55f95b18b323ef3e61aef12cafe0b769af0660"
+    "bytes": 394011,
+    "sha256": "b36a6c6830f329c714afc61acf924d9add16b018568d439ad56cf104503fe2db"
    },
    "cover": "covers/bhaskara-1.jpg",
    "source": "https://github.com/KokunoYumeto/bhaskara-i",
@@ -462,14 +462,14 @@
    ],
    "read": {
     "file": "books/al-Tusi_On_the_Cutting_Figure_Arabic_and_English.epub",
-    "bytes": 3198314,
-    "sha256": "78e3538ff5e82e3d12e93ec648e5130f6f8d6c753091e5f223e1dfcfc25b7315"
+    "bytes": 3198994,
+    "sha256": "b533ecfd82e13457ba7dc4360d20b8be5a777acffbef26b7eff1ed2fee086966"
    },
    "listen": {
     "file": "books/al-Tusi_On_the_Cutting_Figure_English_to_listen_to.epub",
     "hours": 6,
-    "bytes": 167772,
-    "sha256": "fe0b836198c2334bab3ba590859c675777247fb563b447d97d9e606b932ccfb4"
+    "bytes": 167776,
+    "sha256": "f3396e3c094620c7a9bc801a34da76cba9c9417e2f21306300b8f443997c542e"
    },
    "cover": "covers/al-tusi.jpg",
    "source": "https://github.com/KokunoYumeto/arabic-mathematical-classics",
