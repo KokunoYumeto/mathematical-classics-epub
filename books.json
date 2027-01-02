@@ -79,7 +79,7 @@
    },
    "cover": "covers/zu-chongzhi.jpg",
    "source": "https://github.com/KokunoYumeto/chinese-mathematical-classics/tree/main/zu-chongzhi",
-   "hexagon": ""
+   "hexagon": "2612.12748"
   },
   {
    "key": "shushu",
@@ -235,7 +235,7 @@
    },
    "cover": "covers/minggatu.jpg",
    "source": "https://github.com/KokunoYumeto/chinese-mathematical-classics/tree/main/minggatu",
-   "hexagon": ""
+   "hexagon": "2612.12774"
   },
   {
    "key": "brahmagupta",
@@ -250,14 +250,14 @@
    ],
    "read": {
     "file": "books/Brahmagupta_Two_Books_of_Astronomy_Sanskrit_and_English.epub",
-    "bytes": 859992,
-    "sha256": "be8dd3134d2450cb9ac7a742540922f12cdfd8b309b4f9dbc94b13ee440225bd"
+    "bytes": 861453,
+    "sha256": "846ac32008d6ee52ad7d1ef246ad0e853c81e73c6d581f55225915e15c709f4f"
    },
    "listen": {
     "file": "books/Brahmagupta_Two_Books_of_Astronomy_English_to_listen_to.epub",
     "hours": 6,
-    "bytes": 194112,
-    "sha256": "66db77ffb48bb44ec4e6dcb35b41146622c0e1185f6c218cc638cbaffc8d57fc"
+    "bytes": 194123,
+    "sha256": "49257564b5fbdf358e6db7775536cdf419ee9c6f218da48b1093150ea2dcb866"
    },
    "cover": "covers/brahmagupta.jpg",
    "source": "https://github.com/KokunoYumeto/brahmagupta",
@@ -313,7 +313,7 @@
    },
    "cover": "covers/nilakantha.jpg",
    "source": "https://github.com/KokunoYumeto/nilakantha",
-   "hexagon": ""
+   "hexagon": "2612.11696"
   },
   {
    "key": "al-khwarizmi",
@@ -330,14 +330,14 @@
    ],
    "read": {
     "file": "books/al-Khwarizmi_Arithmetic_Algebra_and_Astronomical_Tables_original_and_English.epub",
-    "bytes": 1755128,
-    "sha256": "f8e4cbc9e6ded4a271e4d761ff008928e0dad628dfd9975203fe81be6897b217"
+    "bytes": 1791207,
+    "sha256": "772d6b949aa6153af9973528b881f7a33b55f99780dbad42b1dc204f6b951c90"
    },
    "listen": {
     "file": "books/al-Khwarizmi_Arithmetic_Algebra_and_Astronomical_Tables_English_to_listen_to.epub",
-    "hours": 24,
-    "bytes": 478939,
-    "sha256": "7425ad61ede4d0e7cb87136b76a556536504edd145b25da9be8abe1c87614908"
+    "hours": 25,
+    "bytes": 494456,
+    "sha256": "cd63be6675d423bcf623884ec8fb65113b1d620e0a838c715c455bdf4f93c70a"
    },
    "cover": "covers/al-khwarizmi.jpg",
    "source": "https://github.com/KokunoYumeto/al-khwarizmi-public",
@@ -358,18 +358,122 @@
    ],
    "read": {
     "file": "books/al-Battani_The_Sabian_Zij_Arabic_and_English.epub",
-    "bytes": 6347324,
-    "sha256": "0d68a5baeffdeaa6e74d548f9d9bb7961a12d78bb55b8c08adef06ece78763dd"
+    "bytes": 6370444,
+    "sha256": "6afcff660a060ebb641d79aac40b1c4402b5b2e11ed936b07b9527611231b439"
    },
    "listen": {
     "file": "books/al-Battani_The_Sabian_Zij_English_to_listen_to.epub",
     "hours": 17,
-    "bytes": 334481,
-    "sha256": "c3266429c0bd4a330c28b3d0087a22c86a549446c1cc4c64c7f2d1014e36a2f3"
+    "bytes": 334694,
+    "sha256": "50172af66f58931caaf6acc367529d3fed8f967b28b36ff4b6f70e03a6c554b5"
    },
    "cover": "covers/al-battani.jpg",
    "source": "https://github.com/KokunoYumeto/al-battani",
    "hexagon": "2612.06036"
+  },
+  {
+   "key": "amili-essence",
+   "author": "al-ʿĀmilī",
+   "title": "The Essence of Arithmetic",
+   "original_title": "خلاصة الحساب",
+   "years": "before 1586",
+   "about": "The arithmetic and algebra from which students from Istanbul to India learned for three centuries, and seven problems that nobody had solved.",
+   "languages": [
+    "English",
+    "Arabic"
+   ],
+   "read": {
+    "file": "books/al-Amili_The_Essence_of_Arithmetic_Arabic_and_English.epub",
+    "bytes": 604563,
+    "sha256": "aa440db409b02c2293869ce3227863fd433c6c3dd4052ab063bcd58853b8a17b"
+   },
+   "listen": {
+    "file": "books/al-Amili_The_Essence_of_Arithmetic_English_to_listen_to.epub",
+    "hours": 3,
+    "bytes": 155129,
+    "sha256": "3ee8c13b97a51805765a60ea0fdc2274931c8f654f3917306322695812df62eb"
+   },
+   "cover": "covers/amili-essence.jpg",
+   "source": "https://github.com/KokunoYumeto/arabic-mathematical-classics/tree/main/bahai-essence-of-arithmetic",
+   "hexagon": ""
+  },
+  {
+   "key": "karaji",
+   "author": "al-Karajī",
+   "title": "What Suffices in Arithmetic",
+   "original_title": "الكافي في الحساب",
+   "years": "about 1012",
+   "about": "How to reckon without writing down a single figure, for the secretaries of Baghdad: fractions, roots, wages, fields, canals and algebra.",
+   "languages": [
+    "English",
+    "Arabic"
+   ],
+   "read": {
+    "file": "books/al-Karaji_What_Suffices_in_Arithmetic_Arabic_and_English.epub",
+    "bytes": 542448,
+    "sha256": "e164e29b67061bea1a91c542785b40c7e786f0f8004b4b8f210dfd6f82e71583"
+   },
+   "listen": {
+    "file": "books/al-Karaji_What_Suffices_in_Arithmetic_English_to_listen_to.epub",
+    "hours": 5,
+    "bytes": 208688,
+    "sha256": "48a39880e539216c396cd1fc33e0fbd77ee3e280848b95485a19d4f63404a2f1"
+   },
+   "cover": "covers/karaji.jpg",
+   "source": "https://github.com/KokunoYumeto/arabic-mathematical-classics/tree/main/karaji-what-suffices",
+   "hexagon": ""
+  },
+  {
+   "key": "biruni-chords",
+   "author": "al-Bīrūnī",
+   "title": "On Finding the Chords in the Circle",
+   "original_title": "استخراج الأوتار في الدائرة",
+   "years": "1027",
+   "about": "One theorem on a bent line in a circle, with more than twenty proofs, and what it can do, up to the chords from which the astronomers’ tables begin.",
+   "languages": [
+    "English",
+    "Arabic"
+   ],
+   "read": {
+    "file": "books/al-Biruni_On_Finding_the_Chords_in_the_Circle_Arabic_and_English.epub",
+    "bytes": 1161688,
+    "sha256": "b6a57dcb4a136fdd9a9749ee17900e1f4726d1ac8ef87f79796e0d118fc70397"
+   },
+   "listen": {
+    "file": "books/al-Biruni_On_Finding_the_Chords_in_the_Circle_English_to_listen_to.epub",
+    "hours": 4,
+    "bytes": 219738,
+    "sha256": "48859552dd4f9835d2dbe27495c5b9d03e41de4c33457902c7b46378f5d3a711"
+   },
+   "cover": "covers/biruni-chords.jpg",
+   "source": "https://github.com/KokunoYumeto/arabic-mathematical-classics/tree/main/biruni-chords",
+   "hexagon": ""
+  },
+  {
+   "key": "dharmakirti",
+   "author": "Dharmakīrti",
+   "title": "Pramāṇavārttika",
+   "original_title": "प्रमाणवार्त्तिकम्",
+   "years": "7th century",
+   "about": "What smoke tells us about fire: the verses on the means of knowledge, on inference, perception and proof, in four chapters.",
+   "languages": [
+    "English",
+    "Sanskrit"
+   ],
+   "read": {
+    "file": "books/Dharmakirti_Pramanavarttika_Sanskrit_and_English.epub",
+    "bytes": 814359,
+    "sha256": "74cd628c1cb83d557defb78cbedff8815bb618c62409f37f671aa2fcf0768bab"
+   },
+   "listen": {
+    "file": "books/Dharmakirti_Pramanavarttika_English_to_listen_to.epub",
+    "hours": 14,
+    "bytes": 306481,
+    "sha256": "61ee7cc7371fe91bae50280554344891f93fdec7e26bbc72a5e876259cda020d"
+   },
+   "cover": "covers/dharmakirti.jpg",
+   "source": "https://github.com/KokunoYumeto/dharmakirti",
+   "hexagon": ""
   },
   {
    "key": "al-biruni",
@@ -410,14 +514,14 @@
    ],
    "read": {
     "file": "books/al-Kashi_The_Treatise_on_the_Circumference_Arabic_and_English.epub",
-    "bytes": 362263,
-    "sha256": "72816f83679fe69885d24b176caa1b82eea58abcca38952e06527f9ab6175111"
+    "bytes": 362276,
+    "sha256": "89a147aaf251a0fd813f3e71ee88691bab87337a92adf3b703ae64b575a7d325"
    },
    "listen": {
     "file": "books/al-Kashi_The_Treatise_on_the_Circumference_English_to_listen_to.epub",
     "hours": 2,
     "bytes": 146225,
-    "sha256": "8fdff03945b928eeed36374be711773f9d5c689a33fb4cec5d6391e4bdc2d854"
+    "sha256": "43abf4a48f288f0eb4bb437f6a39e8fa52b5c272f630b6212a0fb592a43c5a00"
    },
    "cover": "covers/al-kashi.jpg",
    "source": "https://github.com/KokunoYumeto/arabic-mathematical-classics/tree/main/kashi-circumference",
@@ -447,7 +551,7 @@
    },
    "cover": "covers/bahra-hasab.jpg",
    "source": "https://github.com/KokunoYumeto/bahra-hasab",
-   "hexagon": ""
+   "hexagon": "2612.12764"
   },
   {
    "key": "al-tusi",
@@ -462,14 +566,14 @@
    ],
    "read": {
     "file": "books/al-Tusi_On_the_Cutting_Figure_Arabic_and_English.epub",
-    "bytes": 3198994,
-    "sha256": "b533ecfd82e13457ba7dc4360d20b8be5a777acffbef26b7eff1ed2fee086966"
+    "bytes": 3207568,
+    "sha256": "9d81bab0de78c9e729e15088f0816ff5db97c589d3607bc2faec381463f500de"
    },
    "listen": {
     "file": "books/al-Tusi_On_the_Cutting_Figure_English_to_listen_to.epub",
-    "hours": 6,
-    "bytes": 167776,
-    "sha256": "f3396e3c094620c7a9bc801a34da76cba9c9417e2f21306300b8f443997c542e"
+    "hours": 7,
+    "bytes": 170039,
+    "sha256": "872a0c399865070fa75b1c63a6e07e4541b80415ff43c3094c97329b33657973"
    },
    "cover": "covers/al-tusi.jpg",
    "source": "https://github.com/KokunoYumeto/arabic-mathematical-classics",
