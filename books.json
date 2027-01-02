@@ -372,6 +372,32 @@
    "hexagon": "2612.06036"
   },
   {
+   "key": "yanghui",
+   "author": "Yang Hui",
+   "title": "Mathematical Methods of the Nine Chapters Explained in Detail",
+   "original_title": "詳解九章算法",
+   "years": "1261",
+   "about": "The classic of Chinese mathematics gone through again, problem by problem, with drawings that show why the rules are right, counting boards, and the triangle of Jia Xian.",
+   "languages": [
+    "English",
+    "Chinese"
+   ],
+   "read": {
+    "file": "books/Yang_Hui_The_Nine_Chapters_Explained_in_Detail_Chinese_and_English.epub",
+    "bytes": 1197920,
+    "sha256": "8543086a967a8335c7972b7d576e3bf6cafc4c02ccfa37e921b10c3ca60c7995"
+   },
+   "listen": {
+    "file": "books/Yang_Hui_The_Nine_Chapters_Explained_in_Detail_English_to_listen_to.epub",
+    "hours": 9,
+    "bytes": 364789,
+    "sha256": "d535f31bf3e6550acf37dbe428fb1ac616be568f9bbee319c5c42fd667d9bc0c"
+   },
+   "cover": "covers/yanghui.jpg",
+   "source": "https://github.com/KokunoYumeto/chinese-mathematical-classics/tree/main/yang-hui",
+   "hexagon": ""
+  },
+  {
    "key": "amili-essence",
    "author": "al-ʿĀmilī",
    "title": "The Essence of Arithmetic",
